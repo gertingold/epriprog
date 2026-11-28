@@ -2,7 +2,7 @@
 
 ## Gert-Ludwig Ingold
 
-Die Quellen zu diesem Manuskript stehen in einem [Github Repository](https://github.com/gertingold/epriprog.git)
+Die Quellen zu diesem Manuskript stehen in einem [Github-Repository](https://github.com/gertingold/epriprog.git)
 zur Verfügung.
 
 ```{figure} ../CC-BY_icon.svg

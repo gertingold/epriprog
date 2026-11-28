@@ -76,7 +76,7 @@ Excel öffnen und bearbeiten.
 
 Wir wollen nun durch einzelne Schritte der Datenanalyse gehen, die man gut in
 einem Jupyter-Notebook durchführen kann. Da wir auf frei verfügbare Programmpakete
-zurückgreifen wollen, um Daten graphisch darzustellen und die Daten an eine
+zurückgreifen wollen, um Daten grafisch darzustellen und die Daten an eine
 Funktion zu fitten, importieren wir zunächst Namensräume von drei Bibliotheken.
 ```
 import numpy as np
@@ -98,7 +98,7 @@ Beim Einlesen der Daten mit `loadtxt` aus der
 dafür, dass die erste Zeile nicht als Datenzeile behandelt wird. Zudem legen
 wir mit Hilfe des Arguments `delimiter` das Komma als Trennzeichen fest.
 
-Damit sind wir schon in der Lage, uns einen graphischen Überblick über die
+Damit sind wir schon in der Lage, uns einen grafischen Überblick über die
 Daten zu verschaffen, indem wir beispielsweise die gemessene Winkelgeschwindigkeit
 über der Zeit auftragen. Damit die Bedeutung der Achsen klar wird, sehen wir auch
 eine entsprechende Beschriftung vor.
@@ -153,7 +153,7 @@ dies lediglich der Wert `popt[0]`, der den Abstand zwischen Sensor und
 Drehachse angibt. 
 
 Um die Qualität des Fits optisch beurteilen zu können, ist es sinnvoll,
-die gefundene Funktion graphisch mit den Daten zusammen aufzutragen.
+die gefundene Funktion grafisch mit den Daten zusammen aufzutragen.
 ```
 plt.xlabel(r"$\omega$")
 plt.ylabel("$a$")
@@ -164,7 +164,7 @@ plt.plot(xvalues, yvalues)
 ```
 Dazu wird in den drei letzten Zeilen zunächst ein Vektor mit $x$-Werten
 und anschließend unter Verwendung der Fitfunktion die zugehörigen $y$-Werte
-erzeugt, die abschließend graphisch gemeinsam mit den Messdaten dargestellt
+erzeugt, die abschließend grafisch gemeinsam mit den Messdaten dargestellt
 werden.
 ```{figure} images/vorschau/datenanalyse_3.png
 ---
@@ -211,7 +211,7 @@ Winkelgeschwindigkeit größer als 1 1/s berücksichtigen wollen. Dazu definiere
 uns zunächst eine Variable `validdata`, die die betreffenden Messpunkte identifiziert.
 Mit ihrer Hilfe können wir die Messdaten auf die gewünschten Daten reduzieren. Zur
 Kontrolle stellen wir die so erhaltene Untermenge an Daten gleich noch einmal
-graphisch dar.
+grafisch dar.
 ```
 validdata = angular_velocity > 1
 angular_velocity_1 = angular_velocity[validdata]
@@ -298,14 +298,13 @@ Auftragung zusammen mit einem linearen Fit
 Damit haben wir an einem Beispiel vorgeführt, wie eine einfache Datenanalyse
 mit Hilfe von Python unter Verwendung einiger wissenschaftlicher Programmbibliotheken
 vorgenommen werden kann. Die hier zusammengestellte Information, also Code, Abbildungen
-und Beschreibung würde man in der Praxis in einem einzigen Jupyter-Notebook 
+und Beschreibung, würde man in der Praxis in einem einzigen Jupyter-Notebook 
 zusammenfassen und damit die Strategie der Datenanalyse sowie die Ergebnisse
 in einer Datei dokumentieren.
 
 ## Ein erstes Python-Skript
 
-Unser zweites Beispiel implementiert das Spiel [»Schere, Stein,
-Papier«](https://de.wikipedia.org/wiki/Schere,_Stein,_Papier), wobei der
+Unser zweites Beispiel implementiert das [»Schere-Stein-Papier-Spiel«](https://de.wikipedia.org/wiki/Schere,_Stein,_Papier), wobei der
 Benutzer gegen den Computer spielt. Bei der folgenden Realisierung spielen
 [psychologische Aspekte des
 Spiels](https://de.wikipedia.org/wiki/Schere,_Stein,_Papier#Logik_und_Psychologie_des_Spiels)
@@ -313,7 +312,7 @@ keine Rolle. Bevor wir das Programm ausführen und dann anschließend einen
 genaueren Blick auf den Code werfen, wollen wir kurz an die Spielregeln erinnern.
 Spieler und Computer wählen eines der drei Objekte Schere, Stein oder Papier.
 Die Schere schneidet das Papier, das Papier wickelt den Stein ein und der Stein
-macht die Schere stumpf. Daher gewinnt die Schere gegen dem Papier, das Papier gegen
+macht die Schere stumpf. Daher gewinnt die Schere gegen das Papier, das Papier gegen
 den Stein und der Stein wiederum gegen die Schere.
 
 ````{margin}
@@ -359,12 +358,12 @@ while True:
         print('\n*** ungültige Eingabe\n')
 ```
 
-Bevor wir uns mit dem Programmcode beschäftigen, sehen wir uns zunächst eine
+Bevor wir uns mit dem Programmcode beschäftigen, sehen wir uns zunächst einen
 Beispiellauf an. Das Programm sei in einer Datei `schere_stein_papier.py`
 abgespeichert, die jetzt unter der Kontrolle des Python-Interpreters ausgeführt
 wird. Nach einem Informationstext kann der Benutzer durch Eingabe einer Zahl
 zwischen 0 und 2 ein Objekt auswählen. Anschließend wählt der Computer ein
-Objekt und gibt das Spielergebnis aus. Danach sind weitere Spielrunden möglich
+Objekt und gibt das Spielergebnis aus. Danach sind weitere Spielrunden möglich,
 bis der Benutzer die Zahl -1 eingibt.
 
 ```
@@ -408,7 +407,7 @@ Eingabe häufig nicht über die Tastatur und die Ausgabe über den Bildschirm
 erfolgen. Gerade umfangreichere Eingaben erfolgen durch das Einlesen einer oder
 auch mehrerer Dateien, die beispielsweise experimentelle Daten enthalten. Auch
 die Ausgabe wird häufig in Dateien erfolgen, zum Beispiel um die Daten für weitere
-Schritte wie eine graphische Aufbereitung zur Verfügung zu haben.
+Schritte wie eine grafische Aufbereitung zur Verfügung zu haben.
 
 Sehen wir uns an, wo in unserem Beispielprogramm die Ein- und Ausgabe erfolgt.
 Die relevanten Zeilen sind farblich hervorgehoben.
@@ -451,7 +450,7 @@ while True:
 
 Die {func}`input`-Funktion erlaubt das Einlesen von Information von der Tastatur.
 Hinter dem Befehl steht hier in Klammern ein Argument, wie wir das von mathematischen
-Funktion kennen. Dieses Argument, das hier `info_text` genannt wurde, enthält den Text,
+Funktionen kennen. Dieses Argument, das hier `info_text` genannt wurde, enthält den Text,
 der als Eingabeaufforderung ausgegeben wird. Nach einer Umwandlung der Texteingabe
 in eine ganze Zahl wird die Eingabe hier der Variablen `n_benutzer` zugewiesen.
 
@@ -460,19 +459,19 @@ die Ausgabe von Information verantwortlich sind. Wie man die genaue Formatierung
 Ausgabe steuern kann, werden wir in einem späteren Kapitel sehen.
 
 Weiter fällt bei der Ausführung des Programms auf, dass sich das Spiel wiederholen
-lässt, im Prinzip beliebig oft bis der Benutzer -1 eingibt. Die Ausführung von
-so genannten Schleifen ist in Programmen sehr häufig anzutreffen. Dabei kann die
+lässt, im Prinzip beliebig oft, bis der Benutzer -1 eingibt. Die Ausführung von
+sogenannten Schleifen ist in Programmen sehr häufig anzutreffen. Dabei kann die
 Zahl der Schleifendurchläufe vorgegeben sein, wie es in Python bei einer `for`-Schleife
-der Fall ist oder von einer Bedingung abhängen, wie in Python durch eine `while`-Schleife
+der Fall ist,  oder von einer Bedingung abhängen, wie in Python durch eine `while`-Schleife
 realisiert.
 
 In unserem Programm ist ab der Zeile 17 eine `while`-Schleife implementiert, die
 eine etwas ungewöhnliche Form annimmt. Nach dem `while`-Befehl steht immer eine
-Bedingung, die je nachdem ob sie erfüllt ist oder nicht, über die Fortsetzung der
+Bedingung, die, je nachdem, ob sie erfüllt ist oder nicht, über die Fortsetzung der
 Schleifendurchläufe entscheidet. Hier sorgt der Wahrheitswert `True` immer dafür,
 dass die Bedingung erfüllt ist. Die Schleife wird also im Prinzip unendlich oft
 durchlaufen. Allerdings haben wir in den Zeilen 26 und 27 eine Vorkehrung getroffen,
-dass die Schleifendurchläufe bei einer Eingabe von -1 abgebrochen wird.
+dass die Schleifendurchläufe bei einer Eingabe von -1 abgebrochen werden.
 
 ```{code-block} python
 ---
@@ -523,7 +522,7 @@ while True:
 ```
 
 In Zeile 19 wird überprüft, ob die Eingabe durch den Benutzer im vorgegebenen
-Intervall, also zwischen 0 und 2 liegt. In diesem Fall wird eine Spielrunde
+Intervall, also zwischen 0 und 2, liegt. In diesem Fall wird eine Spielrunde
 durchgeführt, die durch die Einrückung verdeutlicht ist. Während andere
 Programmiersprachen zur Begrenzung eines solchen Blocks häufig Klammern
 verwenden, erwartet Python eine Einrückung. 
@@ -533,17 +532,17 @@ Fall der Eingabe -1 überprüfen. `elif` in Zeile 26 steht als Abkürzung für
 `else if`.  Falls also die Eingabe nicht zwischen 0 und 2 liegt, aber gleich -1
 ist, so wird die `while`-Schleife in Zeile 27 abgebrochen. 
 
-Ist keiner der beiden vorgehenden Fälle erfüllt, wird der `else`-Block ab
-Zeile 28 relevant, der in unserem in einer Ausgabe darauf hinweist, dass keine
+Ist keiner der beiden vorhergehenden Fälle erfüllt, wird der `else`-Block ab
+Zeile 28 relevant, der in einer Ausgabe darauf hinweist, dass keine
 gültige Eingabe gemacht wurde.
 
-Eine entsprechende Verzweigungsstrukturen findet man auch in den Zeilen 4 bis
-9, wo auch drei Alternativen zu unterscheiden sind, nämlich gewonnen,
+Eine entsprechende Verzweigungsstruktur findet man auch in den Zeilen 5 bis
+9, wo ebenfalls drei Alternativen zu unterscheiden sind, nämlich gewonnen,
 unentschieden und verloren. Es kann aber auch vorkommen, dass ein `if`-Block
 alleine vorkommt oder nur in Kombination mit einem `else`-Block. Mehr hierzu
 werden wir später noch erfahren.
 
-Werfen wir ein genaueren Blick auf den ersten Teil des Programmcodes.
+Werfen wir einen genaueren Blick auf den ersten Teil des Programmcodes.
 
 ```{code-block} python
 ---
@@ -584,19 +583,19 @@ while True:
 In den Zeilen 3 bis 9 ist eine Funktion definiert, die in Abhängigkeit der
 von Benutzer und Computer gewählten Objekte entscheidet, wer das Spiel gewonnen
 hat. Diese Funktion wird in Zeile 24 aufgerufen und dorthin wird mit Hilfe einer
-der `return`-Anweisungen in den Zeilen 6, 8 und 10 auch das Ergebnis der Funktion
+der `return`-Anweisungen in den Zeilen 6, 8 und 9 auch das Ergebnis der Funktion
 zurückgegeben. Im Prinzip könnte der Code im Funktionsblock auch direkt weiter
-unten im Programm stehen. Hier wird vor durch die Definition einer Funktion vor
+unten im Programm stehen. Hier wird durch die Definition einer Funktion vor
 allem mehr Übersichtlichkeit erreicht.
 
 Häufig kann man auch auf Funktionen zurückgreifen, die von einem anderen
-Programmpaket bereitgestellt wird. In Python kann dies die sehr umfangreiche
+Programmpaket bereitgestellt werden. In Python kann dies die sehr umfangreiche
 [Standardbibliothek](https://docs.python.org/3/library/index.html) sein oder
 ein anderes der unzähligen verfügbaren Programmpakete. In unserem Beispiel haben
 wir zur Bestimmung der zufälligen Wahl des Objekts durch den Computer auf die
 Python-Standardbibliothek zurückgegriffen. Dies ist sinnvoll, da die Berechnung
 guter Zufallszahlen nicht ganz einfach ist. Daher ist es besser, auf bewährten und
-gut geschriebenen Code zurückgreifen statt das Rad neu zu erfinden. In der Zeile
+gut geschriebenen Code zurückzugreifen, statt das Rad neu zu erfinden. In der Zeile
 20 benutzen wir die {func}`randrange`-Funktion, um eines der drei Objekte zufällig
 auszuwählen. Dies ist möglich, nachdem wir in Zeile 1 das {mod}`random`-Modul
 importiert haben, das diese Funktion definiert.
@@ -637,14 +636,14 @@ while True:
         print('\n*** ungültige Eingabe\n')
 ```
 
-Bereits in diese relativ kurzen Programm haben wir viele Aspekte einer
+Bereits in diesem relativ kurzen Programm haben wir viele Aspekte einer
 Programmiersprache verwendet, die wir im Folgenden genauer besprechen werden.
-Dadurch dass das Beispiel nicht aus dem naturwissenschaftlichen Bereich gewählt
+Dadurch, dass das Beispiel nicht aus dem naturwissenschaftlichen Bereich gewählt
 war, kam allerdings ein Thema nicht zur Sprache, das uns ebenfalls noch
 beschäftigen wird. In den Natur- und Ingenieurwissenschaften haben die meisten
 Problemstellungen mit Zahlen zu tun, so dass sich Fragen stellen wie zum Beispiel
 wie groß der Bereich der Zahlen ist, die in einem Computer verarbeitet werden 
-kann, oder ob die gewählte Programmiersprache komplexe Zahlen zulässt. Auch
+können, oder ob die gewählte Programmiersprache komplexe Zahlen zulässt. Auch
 Vektoren oder Matrizen könnten von Interesse sein. In unserem Beispiel sieht man
 in Zeile 11 ein Objekt, das an einen Vektor erinnert.
 
@@ -663,7 +662,7 @@ info_text = ('\n[0] Stein\n'
 
 Hierbei handelt es sich um eine Liste und es ist im Prinzip auch möglich,
 Listen von Zahlen zu verwenden. Allerdings sind Listen nicht geeignet, um
-Vektoren darzustellen und obwohl man Listen von Listen verwenden kann, eignen
+Vektoren darzustellen, und obwohl man Listen von Listen verwenden kann, eignen
 sich diese nicht zur Darstellung von Matrizen. An dieser Stelle greift man
 lieber auf das bereits in der {ref}`einleitung` erwähnte NumPy-Paket zurück,
 das einem beispielsweise vielfältige Anwendungsmöglichkeiten im Bereich der

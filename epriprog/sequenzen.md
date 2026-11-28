@@ -11,7 +11,7 @@ kernelspec:
 ## Listen
 
 Bei der Lösung numerischer Probleme spielen die Zahlentypen, die wir im {numref}`datentypen`
-kennengelernt haben, also Integers, Gleitkommazahlen oder Floats sowie komplexe Zahlen eine
+kennengelernt haben, also Integers, Gleitkommazahlen oder Floats sowie komplexe Zahlen, eine
 zentrale Rolle. Insbesondere in den Natur- und Ingenieurwissenschaften sind diese Daten aber
 Bestandteile von komplexeren Datentypen wie Vektoren oder Matrizen. Man spricht in diesem
 Zusammenhang von zusammengesetzten Datentypen, die wir im Folgenden behandeln wollen. Dabei
@@ -22,9 +22,9 @@ Bei den zusammengesetzten Datentypen ist es sinnvoll, eine Unterscheidung vorzun
 die Art der einzelnen Bestandteile betrifft. In Programmiersprachen wie Fortran oder C
 kennt man den Datentyp des Arrays, das eine ein- oder mehrdimensionale Ansammlung von
 Zahlen des gleichen Datentyps umfasst. Jedes Element nimmt im Speicher gleich viel Platz
-in Anspruch und die aufeinanderfolgende Elemente schließen im Speicher nahtlos aneinander
+in Anspruch und die aufeinanderfolgenden Elemente schließen im Speicher nahtlos aneinander
 an. Da die Anordnung der Elemente im Speicher immer eindimensional ist, gibt es für die
-Speicherung mehrdimensionaler Array unterschiedliche Zugänge und tatsächlich unterscheiden
+Speicherung mehrdimensionaler Arrays unterschiedliche Zugänge und tatsächlich unterscheiden
 sich Fortran und C in dieser Hinsicht. Die homogene Struktur von Arrays hat zur Folge,
 dass der Ort eines durch einen Index oder auch mehrere Indizes adressierten Elements im
 Speicher ausgehend von der Startadresse unmittelbar berechnet werden kann. Dadurch kann
@@ -61,7 +61,7 @@ liste2 = ['Stein', 'Papier', 'Schere']
 print(f'Länge der zweiten Liste: {len(liste2)} Elemente')
 ```
 
-Eine wichtige Eigenschaft von Listen besteht darin, dass man einzelne Listenelement oder auch
+Eine wichtige Eigenschaft von Listen besteht darin, dass man einzelne Listenelemente oder auch
 Ausschnitte aus der Liste adressieren kann und diese auch verändern kann. Wir demonstrieren
 dies zunächst an einem einzelnen Listenelement.
 ```{code-cell} python
@@ -108,14 +108,14 @@ Listeneinträgen versteht.
 ```
 
 Da man in diesem Bild die Liste praktisch wie einen Brotlaib in Scheiben schneidet,
-spricht man bei der Adressierung von *slices*. Wie {numref}`fig:slices` mit den *slices*
+spricht man bei der Adressierung von Slices. Wie {numref}`fig:slices` mit den Slices
 `[0:5]` und `[5:8]` zeigt, ist die von Python benutzte Indizierungskonvention auch
-insofern praktisch als aufeinanderfolgende *slices* den gleichen End -bzw. Anfangsindex
+insofern praktisch, als aufeinanderfolgende Slices den gleichen End- bzw. Anfangsindex
 haben.
 
-Wie bei der {func}`range`-Funktion gibt es auch bei den *slices* die Möglichkeit, die
+Wie bei der {func}`range`-Funktion gibt es auch bei den Slices die Möglichkeit, die
 Schrittweite zu wählen. Die Bedeutung der Argumente ist in beiden Fällen gleich, nur dass
-in der *slice*-Notation die Argumente jeweils durch einen Doppelpunkt getrennt sind.
+in der Slice-Notation die Argumente jeweils durch einen Doppelpunkt getrennt sind.
 ```{code-cell} python
 print(primzahlen[1:8:2])
 ```
@@ -123,18 +123,18 @@ Hierbei wird aus der obigen Primzahlliste ausgehend vom zweiten Eintrag bis zum 
 Eintrag jedes zweite Element ausgewählt.
 
 Wie würde man vorgehen, wenn man ausgehend vom ersten Element jedes dritte Element der
-Primzahlliste ausgeben möchte. Für die vollständige Indexangabe wird man zunächst einmal
+Primzahlliste ausgeben möchte? Für die vollständige Indexangabe wird man zunächst einmal
 die Länge der Liste bestimmen müssen, wenn man diese nicht schon kennt.
 ```{code-cell} python
 print(primzahlen[0:len(primzahlen):3])
 ```
 Alternativ kann man aber das Ende der Liste dadurch spezifizieren, dass man den
 entsprechenden Eintrag leer lässt. Das Fehlen des Index ist dabei anhand der Doppelpunkte
-erkenntlich.
+erkennbar.
 ```{code-cell} python
 print(primzahlen[0::3])
 ```
-Entsprechend könnten man den ersten Index weglassen.
+Entsprechend könnte man den ersten Index weglassen.
 ```{code-cell} python
 print(primzahlen[::3])
 ```
@@ -148,12 +148,12 @@ print(primzahlen[:])
 ```
 Alle Listenelemente kann man zwar auch einfach durch die Angabe des Listennamens ausgeben.
 Allerdings werden wir später noch sehen, dass es einen Unterschied macht, ob man nur den
-Listennamen verwendet oder ein *slice* `[:]`.
+Listennamen verwendet oder ein Slice `[:]`.
 ```{code-cell} python
 print(primzahlen)
 ```
 
-Insbesondere wenn die Indizes in einem *slice* durch Programmcode erzeugt werden, kann es 
+Insbesondere wenn die Indizes in einem Slice durch Programmcode erzeugt werden, kann es 
 passieren, dass ein Index irrtümlich außerhalb des erlaubten Bereichs liegt. In einer solchen
 Situation können verschiedene Dinge passieren. Manche Programmiersprachen berechnen, zumindest
 unter bestimmten Bedingungen, einfach den entsprechenden Ort im Speicher und verwenden die dort
@@ -174,7 +174,7 @@ print(primzahlen[20])
 Dagegen sind negative Indizes in einem gewissen Rahmen erlaubt, nämlich von `-1` bis `-N`,
 wobei `N` die Zahl der Listenelemente ist. Die Zuordnung der Listenindizes ist in
 {numref}`fig:negativeindices` dargestellt. Mit negativen Indizes ist es also möglich,
-Listenelemente vom Ende her zu adressieren ohne die Länge der Liste kennen zu müssen.
+Listenelemente vom Ende her zu adressieren, ohne die Länge der Liste kennen zu müssen.
 
 ```{figure} images/sequenzen/listnumbering2.png
 ---
@@ -199,7 +199,7 @@ print(primzahlen[::-1])
 ```
 
 Bei der Arbeit mit Listen in Python ist zu beachten, dass sich diese nicht immer so
-verhalten, wie man es vielleicht erwarten würde. So erzeugt die Zuweisung einer Liste zu
+verhalten, wie man es vielleicht erwarten würde. So führt die Zuweisung einer Liste zu
 einer anderen Liste nicht zu einer unabhängigen Liste, sondern nur zu einem zweiten Namen,
 unter dem die ursprüngliche Liste angesprochen werden kann. Man spricht hier auch von
 einem *Alias*.
@@ -211,7 +211,7 @@ print(a)
 print(b)
 ```
 Offenbar wurde hier nicht nur die Liste `a` verändert. Tatsächlich zeigen die beiden Namen
-`a` und `b` auf das gleiche Pythonobjekt.
+`a` und `b` auf das gleiche Python-Objekt.
 ```{code-cell} python
 print(id(a), id(b))
 ```
@@ -223,7 +223,7 @@ a[1] = 2
 print(a)
 print(b)
 ```
-Nun handelt es sich bei den beiden Listen in der Tat auch um verschiedene Pythonobjekte.
+Nun handelt es sich bei den beiden Listen in der Tat auch um verschiedene Python-Objekte.
 ```{code-cell} python
 print(id(a), id(b))
 ```
@@ -247,7 +247,7 @@ Wie wir eingangs dieses Kapitels schon besprochen hatten, lassen Listen in Pytho
 Gegensatz zu den homogenen Arrays anderer Programmiersprachen auch unterschiedliche
 Datentypen als Elemente einer Liste zu. Dies wollen wir an einer Liste demonstrieren, die
 eine mathematische Aufgabe in einer Liste spezifiziert, indem das erste Element ein
-Funktionsobjekt enthält während das zweite Element das zugehörige Argument enthält.
+Funktionsobjekt enthält, während das zweite Element das zugehörige Argument enthält.
 ```{code-cell} python
 from math import sin, pi
 aufgabe = [sin, pi/6]
@@ -272,7 +272,7 @@ können, ist dies nicht wirklich der Fall. Zum einen ist es zwar leicht möglich
 Zeilenvektor aus der Matrix zu extrahieren, wie wir an unserem Beispiel gesehen haben.
 Es ist aber nicht möglich, in entsprechender Weise einen Spaltenvektor zu erhalten. Zudem
 sind keine Matrixoperationen wie zum Beispiel eine Matrixmultiplikation für Listen von 
-Listen definiert. Stattdessen verwendet man für diese Zwecke die Numpy-Arrays, die wir in
+Listen definiert. Stattdessen verwendet man für diese Zwecke die NumPy-Arrays, die wir in
 {numref}`scipy` besprechen werden.
 
 Andererseits können Listen in `for`-Schleifen nützlich sein. So kann man über die
@@ -281,14 +281,14 @@ einzelnen Listenelemente der Matrix `a` iterieren.
 for liste in a:
     print(liste)
 ```
-Häufig ist es in solchen Fälle sinnvoll, die einzelnen Listenelemente gleich zu entpacken.
+Häufig ist es in solchen Fällen sinnvoll, die einzelnen Listenelemente gleich zu entpacken.
 ```{code-cell} python
 for x, y in a:
     print(f"{x} * {y} = {x*y}")
 ```
 
 Wie wir bereits gesehen hatten, können wir Listenelemente verändern. Es ist uns allerdings
-nicht möglich, auf die gleiche Weise Listenelemente hinzufügen. Das folgende Beispiel kann
+nicht möglich, auf die gleiche Weise Listenelemente hinzuzufügen. Das folgende Beispiel kann
 nicht funktionieren, da versucht wird, auf ein nicht existierendes Listenelement
 zuzugreifen.
 ```{code-cell} python
@@ -305,7 +305,7 @@ a = [1, 2, 3]
 a.append(4)
 print(a)
 ```
-Zu beachten ist hier, dass die Liste verändert wird ohne dass eine Zuweisung notwendig
+Zu beachten ist hier, dass die Liste verändert wird, ohne dass eine Zuweisung notwendig
 wäre. Würde man das Ergebnis der {func}`append`-Methode der Variable `a` zuweisen, so
 würde die Liste mit dem Wert `None` überschrieben werden.
 ```{code-cell} python
@@ -438,10 +438,10 @@ print(zufallsliste)
 (tupel)=
 ## Tupel
 
-Tupel sind Listen insofern ähnlich als sie als Elemente Objekte beliebigen Typs enthalten
+Tupel sind Listen insofern ähnlich, als sie als Elemente Objekte beliebigen Typs enthalten
 können.  Andererseits sind sie nicht veränderlich. Man sagt auch, dass Listen veränderlich
 (*mutable*) seien, während Tupel unveränderlich (*immutable*) sind. Dies bedeutet, dass
-man auf Elemente von Tupeln mit *slices* wie bei Listen zugreifen kann. Es ist jedoch
+man auf Elemente von Tupeln mit Slices wie bei Listen zugreifen kann. Es ist jedoch
 nicht möglich, diese Elemente zu verändern, und es existiert beispielsweise auch keine
 {func}`append`-Methode, mit der man Elemente an ein Tupel anhängen könnte. Man kann zwar
 Tupel mit Hilfe des Additionsoperators aneinanderhängen, was von der Funktionalität an die
@@ -479,14 +479,14 @@ werden wir später noch sehen, dass Tupel, im Gegensatz zu Listen, auch als Schl
 Listen auch noch die unveränderlichen Tupel gibt.
 
 Während Listen durch eckige Klammern eingeschlossen werden, verwendet man für Tupel runde Klammern. Dies
-ändert jedoch nichts daran, dass bei der Indizierung mit *slices* eckige Klammern zu verwenden sind.
+ändert jedoch nichts daran, dass bei der Indizierung mit Slices eckige Klammern zu verwenden sind.
 ```{code-cell} python
 primzahlen = (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31)
 print(primzahlen[4])
 print(primzahlen[1:8:3])
 print(primzahlen[::-1])
 ```
-Wie schon erwähnt ist es nicht möglich, Einträge in Tupeln zu verändern.
+Wie schon erwähnt, ist es nicht möglich, Einträge in Tupeln zu verändern.
 ```{code-cell} python
 ---
 tags: [raises-exception]
@@ -495,7 +495,7 @@ mein_tupel = (1, 17, 3)
 mein_tupel[1] = 2
 ```
 Möchte man ein Tupel mit nur einem einzigen Element erzeugen, so muss nach dem ersten Element ein
-Komma angegeben werden obwohl kein zweites Element folgt. Dies ist erforderlich, da sonst das Objekt
+Komma angegeben werden, obwohl kein zweites Element folgt. Dies ist erforderlich, da sonst das Objekt
 den Datentyp des eingeklammerten Elements besitzen würde.
 ```{code-cell} python
 kein_tupel = (1)
@@ -503,7 +503,7 @@ print(type(kein_tupel))
 ein_tupel = (1,)
 print(type(ein_tupel))
 ```
-Im ersten Fall erhält man also einen Integer und nur im zweiten Fall ein Tupel.
+Im ersten Fall erhält man also eine Integer und nur im zweiten Fall ein Tupel.
 
 In {numref}`variablen` und {numref}`fdef` hatten wir Situationen kennengelernt, in denen
 Tupel verwendet werden ohne dass dies durch eine Klammerung explizit ersichtlich ist. Das
@@ -523,7 +523,7 @@ for n in range(15):
 In der ersten Zeile des Funktionskörpers wird ein Tupel einem anderen Tupel zugewiesen, wobei
 die einzelnen Werte gleich entpackt werden. In {numref}`variablen` hatten wir eine entsprechende
 Konstruktion verwendet, um die Werte zweier Variablen zu vertauschen. Die Rückgabe der beiden
-Funktionsresultate geschieht letztlich auch mit Hilfe eines Tupels ohne dass eine Klammerung
+Funktionsresultate geschieht letztlich auch mit Hilfe eines Tupels, ohne dass eine Klammerung
 erforderlich wäre. 
 
 Die Funktionalitäten, die wir von Listen her kennen und die nicht zu einer Modifikation der
@@ -567,7 +567,7 @@ Unicodezeichen und sind wie die Tupel, die wir gerade kennengelernt haben, *immu
 also unveränderlich.
 
 Zeichenketten werden in Python wahlweise von Hochkommas (`'`) oder Anführungszeichen (`"`,
-aber keine typographischen Anführungszeichen wie “”„‟), wobei am Anfang und am Ende das
+aber keine typografischen Anführungszeichen wie “”„‟) begrenzt, wobei am Anfang und am Ende das
 gleiche Zeichen verwendet werden muss. Während Python die Art der Begrenzer egal ist, kann
 diese Wahl beim Programmieren praktisch sein, wenn das andere Zeichen im Text selbst
 vorkommt.
@@ -593,7 +593,7 @@ print(s)
 Einige weitere Steuerzeichen findet man in {numref}`table:steuerzeichen`.
 
 Soll der Backslash nicht dazu dienen, ein Steuerzeichen anzudeuten, muss man seine
-Spezialfunktion entweder mit einem weiteren Backshlash außer Kraft setzen oder die
+Spezialfunktion entweder mit einem weiteren Backslash außer Kraft setzen oder die
 Zeichenkette durch Voranstellen des Zeichens `r` als *raw string* kennzeichnen.
 ```{code-cell} python
 s1 = "Eine Zeile\\nund noch eine Zeile"
@@ -603,9 +603,9 @@ s1, s2
 Aus der Ausgabe kann man entnehmen, dass beide Varianten für Python vollkommen äquivalent
 sind.
 
-Wir wir in {numref}`dokumentation` gesehen haben, ist es in Python auch möglich,
+Wie wir in {numref}`dokumentation` gesehen haben, ist es in Python auch möglich,
 mehrzeilige Zeichenketten direkt als solche zu definieren. Dazu muss man am Anfang und
-am Ende der Zeichenkette statt nur einem Begrenzer, also `'` oder `"`, jeweils drei
+am Ende der Zeichenkette statt nur eines Begrenzers, also `'` oder `"`, jeweils drei
 dieser Begrenzer setzen.
 ```{code-cell} python
 s = '''Eine Zeile
@@ -632,9 +632,9 @@ print('\u210f \N{PLANCK CONSTANT OVER TWO PI}')
 ```
 
 ```{admonition} Weiterführender Hinweis
-Zur Darstellung einer Zeichenkette verwendet Python standardmäßig die UTF8-Kodierung,
-was in vielen Fällen die richtige Wahl sein wird. Benötigt man eine andere Kodierung,
-so muss je nach Anwendungfall die Kodierung spezifiziert werden oder die
+Zur Darstellung einer Zeichenkette verwendet Python standardmäßig die UTF-8-Codierung,
+was in vielen Fällen die richtige Wahl sein wird. Benötigt man eine andere Codierung,
+so muss je nach Anwendungsfall die Codierung spezifiziert werden oder die
 Unicode-Zeichenkette unter Angabe des `encoding`-Arguments in die entsprechende
 Byte-Darstellung umgewandelt werden.
 ```
@@ -654,7 +654,7 @@ Ein besseres Verfahren besteht darin, die zusammenzusetzenden Zeichenketten in e
 Liste zu sammeln, und sie anschließend mit der {func}`join`-Methode zusammenzufügen.
 Dabei handelt es sich um die Methode einer Zeichenkette, die zwischen die in der Liste
 aufgeführten Zeichenketten gesetzt wird. Es kann sich dabei um eine leere Zeichenkette
-handeln, wenn man die einzelnen Zeichenketten nahtlos aneinander fügen möchte. Im
+handeln, wenn man die einzelnen Zeichenketten nahtlos aneinanderfügen möchte. Im
 folgenden Beispiel ist dagegen eine Zeichenkette sinnvoll, die aus einem Leerzeichen
 besteht, aber im Prinzip könnte die Zeichenkette auch mehrere Zeichen umfassen.
 ```{code-cell} python
@@ -665,15 +665,15 @@ print('--'.join(stringlist))
 ```
 
 Neben dem Additionsoperator ist auch der Multiplikationsoperator zwischen einer
-Zeichenkette und einem Integer definiert ähnlich wie wir das bereits bei Listen
-gesehen hatten. Die ist beispielsweise praktisch, wenn man in einer Ausgabe
+Zeichenkette und einer Integer definiert, ähnlich wie wir das bereits bei Listen
+gesehen hatten. Dies ist beispielsweise praktisch, wenn man in einer Ausgabe
 einen Trennstrich einer bestimmten Länge setzen möchte.
 ```{code-cell} python
 print('-'*40)
 ```
 
 Für Zeichenketten gibt es die gleichen Möglichkeiten des *slicing*, die wir auch von den
-Tupeln her kennen. Eine Veränderung einzelner oder mehrere Zeichen analog zu den Listen
+Tupeln her kennen. Eine Veränderung einzelner oder mehrerer Zeichen analog zu den Listen
 ist dagegen nicht möglich.
 ```{code-cell} python
 s = 'Einführung in Prinzipien der Programmierung'
@@ -709,7 +709,7 @@ Dokumentation unter dem Stichwort
 [String Methods](https://docs.python.org/3/library/stdtypes.html#string-methods).
 
 Häufig steht man vor der Aufgabe, überschüssige Leerzeichen um eine Zeichenkette herum oder 
-einen Zeilenumbruch am Ende einer Zeichenkette zu entfernen. Die geht mit den Methoden {func}`strip`
+einen Zeilenumbruch am Ende einer Zeichenkette zu entfernen. Dies geht mit den Methoden {func}`strip`
 für beide Seiten, {func}`lstrip` für die linke und {func}`rstrip` für die rechte Seite der
 Zeichenkette. Ohne Argumente werden dabei Leerzeichen entfernt. Alternativ kann man eine Zeichenkette
 angeben, die die zu entfernenden Zeichen enthält.
@@ -737,7 +737,7 @@ print(s.upper(), s.lower())
 ```
 
 Das abschließende Beispiel demonstriert, wie man einen Bruch formatiert darstellen kann. Die perfekte
-Ausrichtung funktioniert natürlich nur, wenn beide Zahlen eine gerade oder eine beide eine
+Ausrichtung funktioniert natürlich nur, wenn beide Zahlen eine gerade oder beide eine
 ungerade Anzahl von Stellen haben.
 ```{code-cell} python
 zaehler = 12345678
@@ -753,7 +753,7 @@ print(s_nenner.center(maxlaenge))
 (dictionaries)=
 ## Dictionaries
 
-Den letzten zusammengesetzten Datentyp, den wir in diesem Kapitel besprechen
+Der letzte zusammengesetzte Datentyp, den wir in diesem Kapitel besprechen
 wollen, sind Dictionaries oder auch *hash tables*, die Schlüsseln (*key*) Werte
 (*value*) zuordnen. Man kann sich diese Objekte wie Telefonbücher oder Wörterbücher
 vorstellen, in denen man unter geordneten Schlüsseln schnell den richtigen Eintrag
@@ -777,10 +777,10 @@ Doppelpunkt getrennt sind.
 Welche Objekte sind nun als Schlüssel und Wert zugelassen? Für Schlüssel muss
 sich ein sogenannter Hashwert berechnen lassen, also eine ganze Zahl, die den
 Schlüssel charakterisiert. Da sich ein Hashwert nur für unveränderliche Objekte 
-wie numerische Datentypen, Tupel oder Zeichenketten definieren lassen, sind Listen
-und Dictionaries selbst nicht für Schlüssel zulässig. An dieser Stellen erkennen wir
+wie numerische Datentypen, Tupel oder Zeichenketten definieren lässt, sind Listen
+und Dictionaries selbst nicht für Schlüssel zulässig. An dieser Stelle erkennen wir
 einen Vorteil, den Tupel gegenüber Listen bieten. Andererseits können die Werte sowohl
-unveränderliche als auch unveränderliche Objekte sein. Das bedeutet zum Beispiel, dass
+veränderliche als auch unveränderliche Objekte sein. Das bedeutet zum Beispiel, dass
 eine Liste ein Wert sein könnte und diese Liste im Programmlauf potentiell auch verändert
 werden kann. Im Übrigen ist es nicht notwendig, dass alle Schlüssel vom gleichen Datentyp
 sein müssen und auch für die Werte ist dies nicht erforderlich.
@@ -788,7 +788,7 @@ sein müssen und auch für die Werte ist dies nicht erforderlich.
 Wie wir gerade schon angedeutet haben, sind Dictionaries veränderbar, also *mutable*. Zu
 einem Dictionary kann man weitere Schlüssel-Wert-Paare hinzufügen. Dazu verwendet man wie
 schon beim Auslesen von Werten in unserem ersten Beispiel eckige Klammern, die den Schlüssel
-einschließen. Diese Notation ist analog zur Indizierung von Listen mit Hilfe von *slices*.
+einschließen. Diese Notation ist analog zur Indizierung von Listen mit Hilfe von Slices.
 ```{code-cell} python
 atommasse['B'] = 10.81
 print(atommasse)
@@ -840,7 +840,7 @@ bilden und die zugehörigen Werte die Zähler darstellen, die sukzessive hochgez
 werden. Dazu beginnen wir mit einem leeren Dictionary `counter`. Bei der Iteration
 über die Zeichen des Textes inkrementieren wir immer den entsprechenden Eintrag.
 Allerdings wird bei jedem neuen Zeichen ein `KeyError` auftreten, da der entsprechende
-Eintrag noch nicht vorhanden ist. Wir können dieses Problem mit in einer
+Eintrag noch nicht vorhanden ist. Wir können dieses Problem mit einer
 `try…except`-Konstruktion behandeln oder aber einfach den Wert zu dem neuen Schlüssel
 initialisieren.
 ```{code-cell} python
@@ -858,8 +858,8 @@ for c, n in sorted(occurrences, key=lambda x: -x[1]):
 Im unteren Teil der Lösung konstruieren wir uns zunächst eine Liste aus Tupeln, die
 jeweils den Schlüssel und den zugehörigen Wert enthalten. Um in der Ausgabe die
 häufigsten Buchstaben zuerst auflisten zu können, verwenden wir hier eine Lambda-Funktion,
-die nach dem zweiten Element des Tuples, also dem Wert im Dictionary, sortiert. Das
-Minuszeichen sorgt dabei dafür, dass die höheren Wert zuerst kommen. 
+die nach dem zweiten Element des Tupels, also dem Wert im Dictionary, sortiert. Das
+Minuszeichen sorgt dabei dafür, dass die höheren Werte zuerst kommen. 
 
 ````{admonition} Weiterführender Hinweis
 Die drei Zeilen in der ersten `for`-Schleife lassen sich in Python einfacher schreiben,
@@ -872,7 +872,7 @@ existiert. In der `for`-Schleife könnte man also einfach
 schreiben.
 
 Wenn man öfters Objekte zählen muss, lohnt ein Blick in die Standardbibliothek von
-Python. Unter Verwendung des `collections`-Modul lässt sich unser Beispiel noch
+Python. Unter Verwendung des `collections`-Moduls lässt sich unser Beispiel noch
 einfacher realisieren.
 ```{code-block} python
 from collections import Counter
@@ -884,13 +884,13 @@ Aber wir wollten ja eigentlich lernen, wie man mit Dictionaries umgeht.
 ````
 
 Um die Verwendung von Listen als Werten von Dictionaries zu illustrieren, wollen wir nun
-eine Liste von Worten nach ihrer Länge in Gruppen einteilen. Das Vorgehen ist ähnlich
-wie im vorigen Beispiel. Allerdings müssen wir hier zunächst den Schlüssel bestimmen
+eine Liste von Wörtern nach ihrer Länge in Gruppen einteilen. Das Vorgehen ist ähnlich
+wie im vorigen Beispiel. Allerdings müssen wir hier zunächst den Schlüssel bestimmen,
 was wir einmal zu Beginn jedes Durchlaufs durch die `for`-Schleife erledigen. Wie wir
 am Ende der Schleife sehen, können wir den neuen Eintrag direkt an die betreffende Liste
 im Dictionary anhängen. Es ist also nicht nötig, eine neue Liste zu erzeugen und diese
 im Dictionary dem entsprechenden Eintrag zuzuweisen. Die Ausgabe des Dictionaries vereinfachen
-wir dadurch, dass wir {func}`pprint`-Funktion aus dem [pprint-Modul der Standardbibliothek](https://docs.python.org/3/library/pprint.html) verwenden.
+wir dadurch, dass wir die {func}`pprint`-Funktion aus dem [pprint-Modul der Standardbibliothek](https://docs.python.org/3/library/pprint.html) verwenden.
 ```{code-cell} python
 from pprint import pprint
 
@@ -937,7 +937,7 @@ case i of
   4: x := ln(x);
 end
 ```
-Hierbei wird abhängig vom Wert des Integers `i` eine von verschiedenen mathematischen
+Hierbei wird abhängig vom Wert der Integervariablen `i` eine von verschiedenen mathematischen
 Funktionen ausgeführt. Diese Problemstellung könnten wir in Python mit einer `if…elif`-Konstruktion
 realisieren. Besser ist aber die Lösung mit Hilfe eines Dictionaries, wobei als Schlüssel
 die Zahlen 0 bis 4 verwendet werden und die zugehörigen Werte die gewünschten Funktionen sind.
@@ -957,7 +957,7 @@ for i in range(5):
 Hier haben wir ausgenutzt, dass Funktionen in Python Bürger erster Klasse sind,
 die somit auch als Werte in Dictionaries in Frage kommen. Außerdem haben wir es
 im ersten Eintrag des Dictionaries mit einer Lambda-Funktion vermieden, extra
-eine Funktion zu definieren, die nichts anderes tut als den Wert Null
+eine Funktion zu definieren, die nichts anderes tut, als den Wert Null
 zurückzugeben. Betrachten wir noch die letzte Zeile, die auf den ersten Blick
 vielleicht etwas verwirrend aussieht. Hier wird mit `funktion[i]` zunächst das
 benötigte Funktionsobjekt beschafft, wobei die Variable `i` den entsprechenden

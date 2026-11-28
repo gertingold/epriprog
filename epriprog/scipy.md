@@ -9,7 +9,7 @@ kernelspec:
 
 In den bisherigen Kapiteln hatten wir immer wieder Gelegenheit, auf
 Möglichkeiten hinzuweisen, die die Python-Standardbibliothek bietet. Wenn man
-die dort zur Verfügung gestellten Module verwendet, kann man sich Einiges an
+die dort zur Verfügung gestellten Module verwendet, kann man sich einiges an
 Arbeit sparen und dabei auch den Code effizienter und übersichtlicher
 gestalten.  Neben der Python-Standardbibliothek gibt es aber auch noch viele
 interessante Programmpakete, die häufig über den [Python Package
@@ -26,14 +26,14 @@ Listen in {numref}`listen` vermisst hatten.
 Ein weiteres wichtiges Paket ist [SciPy](https://docs.scipy.org/doc/scipy/reference/), das vielfältige numerische Werkzeuge zur Verfügung stellt, beispielsweise
 zur numerischen Integration oder der Lösung von Differentialgleichungssystemen,
 zur Lösung von Optimierungsproblemen oder zur Berechnung von speziellen 
-Funktion sowie vielem Anderem mehr. In diesem Kapitel werden wir einen
+Funktion sowie vielem anderen mehr. In diesem Kapitel werden wir einen
 ersten Eindruck von den Möglichkeiten geben, die NumPy und SciPy bereitstellen.
 
 Weitere zentrale Pakete, die in diesem Zusammenhang zu nennen sind, wären
-[Matplotlib](http://matplotlib.org/) zur graphischen Darstellung von Daten,
+[Matplotlib](http://matplotlib.org/) zur grafischen Darstellung von Daten,
 [IPython](http://ipython.org/), eine interaktive Python-Konsole, die für das
-[Projekt Jupyter](https://jupyter.org/), das unter anderem die Jupyter
-Notebooks zur Verfügung stellt, von zentraler Bedeutung war und ist,
+[Projekt Jupyter](https://jupyter.org/), das unter anderem die
+Jupyter-Notebooks zur Verfügung stellt, von zentraler Bedeutung war und ist,
 [SymPy](http://sympy.org/) für das symbolische Rechnen sowie das im
 {numref}`readfile` bereits erwähnte [pandas](http://pandas.pydata.org/),
 das fortgeschrittene Datenstrukturen und vielfältige Methoden zu einer
@@ -43,8 +43,8 @@ Auf der Basis dieser Pakete haben einzelne wissenschaftliche Disziplinen
 umfangreiche, auf ihre speziellen Bedürfnisse zugeschnittene Programmpakete
 entwickelt. So kann [Astropy](https://www.astropy.org/) als Standard in der
 Astronomie angesehen werden. [QuTiP](http://qutip.org/), die *Quantum Toolbox
-in Python* erlaubt die Simulation von Quantensystemen. Für Problemstellungen,
-die sich mit finite-Elemente-Methoden lösen lassen, steht
+in Python*, erlaubt die Simulation von Quantensystemen. Für Problemstellungen,
+die sich mit Finite-Elemente-Methoden lösen lassen, steht
 [FEniCS](https://fenicsproject.org/) zur Verfügung. Diese Aufzählung könnte
 fast beliebig fortgesetzt werden und soll nur dazu dienen, einen allerersten
 Eindruck von der Vielfalt der zur Verfügung stehenden
@@ -62,7 +62,7 @@ Nachdem die Benutzung professioneller Programmpakete gelegentlich mit hohen
 Kosten verbunden sein kann, ist es erwähnenswert, dass die hier aufgeführten
 Pakete frei verfügbar, aber dennoch von sehr hoher Qualität sind. Zwei Beispiele
 prominenter Forschungsprojekte, deren Arbeit wesentlich auf einigen der hier
-genannten Pakete, sind in {numref}`warumpython` genannt. Darüber hinaus ist
+genannten Pakete beruht, sind in {numref}`warumpython` erwähnt. Darüber hinaus ist
 der Quellcode der Pakete verfügbar, so dass man sich bei Bedarf auch die
 konkrete Implementierung ansehen sowie zur Weiterentwicklung beitragen kann.
 
@@ -116,7 +116,7 @@ sich also Vektoren und Matrizen von im Prinzip beliebiger Dimension darstellen,
 wobei alle Einträge vom gleichen Datentyp sind.
 
 Es gibt eine ganze Reihe von Möglichkeiten, solche Arrays zu konstruieren. Wir
-beginnen damit eine Matrix aus einer Liste oder im Allgemeinen Listen von Listen
+beginnen damit, eine Matrix aus einer Liste oder im Allgemeinen Listen von Listen
 zu erzeugen.
 ```{code-cell} python
 matrixA = np.array([[1.3, 2.5], [-1.7, 3.9]])
@@ -154,8 +154,8 @@ Wie bei Listen kann die Adressierung auch mit Hilfe von Slices erfolgen, so dass
 man bequem Untermatrizen extrahieren kann. Wichtig dabei ist, dass hier kein neues
 Array erzeugt wird, sondern nur eine andere Sicht auf das bereits existierende Array
 bereitgestellt wird. Dadurch ist ein solcher Zugriff sehr effizient. In diesem
-Beispiel verwenden wird zur schnellen Erzeugung eines etwas größeren Arrays die
-{func}`arange`-Funktion, die mit mit {func}`range` vergleichbar ist, aber eben ein
+Beispiel verwenden wir zur schnellen Erzeugung eines etwas größeren Arrays die
+{func}`arange`-Funktion, die mit {func}`range` vergleichbar ist, aber eben ein
 zunächst eindimensionales Array erzeugt. Dieses können wir dann mit der
 {func}`reshape`-Methode beispielsweise in ein zweidimensionales Array umwandeln.
 ```{code-cell} python
@@ -176,7 +176,7 @@ print(matrixC[3:, :3])
 print()
 print(matrixC[3:, 3:])
 ```
-Zudem kann die Möglichkeit eines Slices, die Schrittweite anzugeben, verwenden.
+Zudem kann man die Möglichkeit eines Slices, die Schrittweite anzugeben, verwenden.
 ```{code-cell} python
 print(matrixC[::2, ::3])
 ```
@@ -200,7 +200,7 @@ findet man in der [NumPy-Dokumentation zu Datentypen](https://numpy.org/doc/stab
 
 Statt NumPy-Arrays im Detail zu diskutieren, wollen wir im Folgenden einen Eindruck von
 einigen Möglichkeiten geben, die dieser Datentyp bietet. Für die Arbeit mit `ndarray`s
-sollten man sich aber auf jeden Fall genauer mit diesen vertraut machen. Wir verweisen
+sollte man sich aber auf jeden Fall genauer mit diesen vertraut machen. Wir verweisen
 hierzu zum Beispiel auf die [NumPy-Dokumentation](https://numpy.org/doc/stable/), aber auch
 auf [Teil 1](https://youtu.be/R2rCYf3pv-M) und [Teil 2](https://youtu.be/sunNXIxIGV8) eines
 Videotutorials.
@@ -258,7 +258,7 @@ zunächst ihre Determinante.
 a = np.array([[1, 3], [2, 5]])
 print(LA.det(a))
 ```
-Als nächstes berechnen wir die Inverse und obwohl bei diesem Wert der Determinante die Korrektheit
+Als Nächstes berechnen wir die Inverse, und obwohl bei diesem Wert der Determinante die Korrektheit
 des Ergebnisses mehr oder weniger offensichtlich ist, berechnen wir gleich noch das Produkt
 aus der Matrix und ihrer Inversen, das erwartungsgemäß die Einheitsmatrix ergibt.
 ```{code-cell} python
@@ -275,40 +275,40 @@ print(eigenwerte)
 print(eigenwerte[0]*eigenwerte[1])
 print(eigenvektoren)
 ```
-der zweiten Ausgabezeile entnehmen als ersten Test, dass das Produkt der Eigenwerte, bis auf
-Rundungsfehler, gleich der oben erhaltenen Determinanten ist. Überprüfen wir zum Abschluss noch
+Der zweiten Ausgabezeile entnehmen wir als ersten Test, dass das Produkt der Eigenwerte, bis auf
+Rundungsfehler, gleich der oben erhaltenen Determinante ist. Überprüfen wir zum Abschluss noch
 die Korrektheit der Eigenvektoren.
 ```{code-cell} python
 for idx in range(2):
     print(a @ eigenvektoren[:, idx],
           eigenwerte[idx] * eigenvektoren[:, idx])
 ```
-Da der erste Index des Array `eigenvektoren` der Zeilenindex ist, während der zweite Index der
+Da der erste Index des Arrays `eigenvektoren` der Zeilenindex ist, während der zweite Index der
 Spaltenindex ist, sehen wir, dass die Eigenvektoren in diesem Array in den Spalten stehen.
 
 ## Numerische Integration
 
 SciPy ist eine umfangreiche numerische Bibliothek, die wesentlich auf dem gerade besprochenen
-NumPy-Paket basiert. Sie deckt vielfältige Problemstellungen ab wie zum Beispiel numerische
+NumPy-Paket basiert. Sie deckt vielfältige Problemstellungen ab, wie zum Beispiel numerische
 Integration und Lösung von gewöhnlichen Differentialgleichungen, Interpolation, Fouriertransformation,
 Lösung von Optimierungsproblemen und Nullstellensuche, Signalverarbeitung oder spezielle
 mathematische Funktionen. Hier wird es uns nur möglich sein, einen ersten Eindruck davon zu geben,
 wie man mit Hilfe von SciPy numerische Problemstellungen lösen kann. Wir wollen dies anhand der
 numerischen Auswertung von Integralen sowie der Lösung einer gewöhnlichen Differentialgleichung tun.
 
-In diesem Kapitel wollen wir an zwei Beispielen die Auswertung von Integralen und zeigen und betrachten
+In diesem Kapitel wollen wir an zwei Beispielen die Auswertung von Integralen zeigen und betrachten
 zunächst das Integral
 
 $$J_0(1) = \frac{1}{\pi}\int_0^\pi\cos\!\big(\!\cos(x)\big)\text{d}x\,.$$
 
 Das Ergebnis lässt sich durch eine spezielle Funktion, nämlich die Besselfunktion erster Gattung und
-nullter Ordnung $J_0$, an der Stelle angeben. Mit Hilfe des SciPy-Pakets können wir sowohl das
+nullter Ordnung $J_0$, an der Stelle 1 angeben. Mit Hilfe des SciPy-Pakets können wir sowohl das
 Integral auf der rechten Seite als auch die Besselfunktion auf der linken Seite unabhängig voneinander
 auswerten lassen und die beiden Ergebnisse miteinander vergleichen. Betrachten wir zunächst die
 numerische Integration. Hierfür steht im `integrate`-Modul die Funktion {func}`quad` zur Verfügung,
 die als wesentliche Argumente den Integranden und die Integrationsgrenzen erwartet. Darüber hinaus
 gibt es noch weitere Argumente, die wir hier einfach auf ihren Defaultwerten belassen. Den Integranden
-stellen wir mit Hilfe einer Lambdafunktion zur Verfügung.
+stellen wir mit Hilfe einer Lambda-Funktion zur Verfügung.
 ```{code-cell} python
 from math import cos, pi
 from scipy.integrate import quad
@@ -316,7 +316,7 @@ from scipy.integrate import quad
 resultat, fehler = quad(lambda x: cos(cos(x))/pi, 0, pi)
 print(resultat, fehler)
 ```
-Wir erhalten sowohl das Resultat des numerischen Fehlers als auch eine Abschätzung für den absoluten
+Wir erhalten sowohl das Resultat der numerischen Integration als auch eine Abschätzung für den absoluten
 Integrationsfehler.
 
 Zum Vergleich werten wir die Besselfunktion $J_0$ nun direkt an der Stelle 1 aus. Dazu importieren
@@ -348,9 +348,9 @@ print(pi)
 Auch in diesem Fall ist die Übereinstimmung perfekt, so dass wir nochmals betonen wollen, dass dies
 im Allgemeinen keineswegs zu erwarten ist.
 
-Neben der Funktion {func}`quad` stellt noch weitere Funktionen zur Verfügung, in denen zum Beispiel
-andere Integrationsverfahren verwendet werden oder mit denen auch mehrdimensionale Integrale 
-berechnet werden können. Weitere Informationen findet man in der [Dokumentation des
+Neben der Funktion {func}`quad` stellt das {mod}`integrate`-Modul noch weitere Funktionen zur Verfügung,
+in denen zum Beispiel andere Integrationsverfahren verwendet werden oder mit denen auch mehrdimensionale
+Integrale berechnet werden können. Weitere Informationen findet man in der [Dokumentation des
 `scipy.integrate`-Moduls](https://docs.scipy.org/doc/scipy/reference/integrate.html#integrating-functions-given-function-object).
 
 ## Integration gewöhnlicher Differentialgleichungen
@@ -399,7 +399,7 @@ Differentialgleichungen dagegen eine vektorwertige Funktion. Entsprechend ist $y
 oder ein Vektor.
 
 Damit sind wir nun in der Lage, {func}`solve_ivp` zur Lösung unserer Differentialgleichung einzusetzen.
-Um hinreichend viele Datenpunkte für eine graphische Darstellung zu erhalten, wollen wir außerdem die
+Um hinreichend viele Datenpunkte für eine grafische Darstellung zu erhalten, wollen wir außerdem die
 gewünschten Zeitpunkte festlegen, zu denen die Lösung ausgegeben wird.
 ```{code-cell} python
 import numpy as np
@@ -411,13 +411,13 @@ sol = solve_ivp(lambda t, y: -y*y, t_span, y0, t_eval=t_eval)
 ```
 An dieser Stelle sind noch ein paar Anmerkungen sinnvoll. Der Anfangswert `y0` muss laut Hilfetext immer
 Array-artig sein, und wir verwenden daher hier einfach eine Liste mit einem Element. `t_eval` enthält die
-uns interessierenden Zeitpunkte, wobei im ersten Argument der {func}`linspace` der Stern bedeutet, dass
-das Tupel `t_span` ausgepackt wird. Dies erspart es uns, explizit `t_span[0]` und `t_span[1]` anzugeben.
+uns interessierenden Zeitpunkte, wobei im ersten Argument der {func}`linspace`-Funktion der Stern bedeutet,
+dass das Tupel `t_span` ausgepackt wird. Dies erspart es uns, explizit `t_span[0]` und `t_span[1]` anzugeben.
 Das Argument `t_eval` können wir hier nicht über die Position übergeben, da sonst als viertes Argument
-zunächst die Lösungsmethode angegeben werden müssen. Wir belassen es hier bei der defaultmäßig vorgesehenen
+zunächst die Lösungsmethode angegeben werden müsste. Wir belassen es hier bei der defaultmäßig vorgesehenen
 Runge-Kutta-Methode. Schließlich entnehmen wir dem Hilfetext, dass `sol` eine ganze Reihe von Informationen
 über die Lösung enthält. Uns interessiert natürlich besonders die Lösung, die in `sol.y` enthalten ist.
-Damit können wir nun die numerische Lösung graphisch darstellen und mit der analytischen Lösung vergleichen.
+Damit können wir nun die numerische Lösung grafisch darstellen und mit der analytischen Lösung vergleichen.
 ```{code-cell} python
 import matplotlib.pyplot as plt
 
@@ -485,7 +485,7 @@ plt.plot(t_eval, sol.y[0]-y_analytisch(t_eval, alpha))
 plt.show()
 ```
 Auch in diesem Fall erhalten wir einen Fehler von einigen Promille. Benötigt man eine genauere Lösung,
-so kann die Parameter `atol` für den absoluten Fehler und `rtol` für den relativen Fehler entsprechend
+so kann man die Parameter `atol` für den absoluten Fehler und `rtol` für den relativen Fehler entsprechend
 anpassen. Weitere Informationen hierzu finden sich in obigem Hilfetext zu {func}`solve_ivp`.
 
 Zum Abschluss dieses Kapitels betonen wir noch einmal, dass wir hier nur einen

@@ -28,11 +28,11 @@ Funktionen eignen sich auch sehr gut dazu, Programmcode, der an mehreren Stellen
 auftreten würde, an einer einzigen Stelle unterzubringen. Auch dieser Aspekt trägt, zusammen
 mit einem gut gewählten Funktionsnamen, dazu bei, ein Programm lesbarer zu machen. Zum 
 anderen verbessert sich die Wartbarkeit des Codes erheblich, da Korrekturen nur an einer 
-Stelle vorgenommen werden müssen. Ohne die Verwendung von Funktionen müssten man darauf achten,
-Korrekturen zum Code an verschiedenen Stellen der Programms in konsistenter Weise vorzunehmen.
+Stelle vorgenommen werden müssen. Ohne die Verwendung von Funktionen müsste man darauf achten,
+Korrekturen zum Code an verschiedenen Stellen des Programms in konsistenter Weise vorzunehmen.
 
 Stellt man beim Programmieren fest, dass sich Code wiederholt, so sollte man sich also überlegen,
-ob es nicht sinnvoll wäre, für die betreffende Aufgabe eine Funktion zu definieren. Auch dann
+ob es nicht sinnvoll wäre, für die betreffende Aufgabe eine Funktion zu definieren. Auch dann,
 wenn Code nicht identisch wiederholt wird, sondern nur in ähnlicher Weise, ist eine Auslagerung
 in eine Funktion denkbar, wenn man geeignete Funktionsargumente einführt. Grundsätzlich sollte
 man beim Programmieren daran denken, sich nicht unnötig zu wiederholen und stattdessen entweder
@@ -58,22 +58,22 @@ f()
 print("** Ende")
 ```
 In diesem einfachen Beispiel ist die Funktion durch die ersten beiden Zeilen definiert. Dabei 
-besitzt die erste Zeile eine Struktur wie wir sie ähnlich von Schleifen und Verzweigungen kennen.
+besitzt die erste Zeile eine Struktur, wie wir sie ähnlich von Schleifen und Verzweigungen kennen.
 Die Zeile beginnt nämlich ebenfalls mit einem Schlüsselwort, das in diesem Fall `def` heißt und andeutet,
 dass hier eine Funktion definiert wird. Des Weiteren wird die erste Zeile mit einem Doppelpunkt
-beendet. Der Funktionsname ist hier `f`, wobei hier im Allgemeinen eine Name gewählt werden sollte,
+beendet. Der Funktionsname ist hier `f`, wobei hier im Allgemeinen ein Name gewählt werden sollte,
 der besser beschreibt, was die Funktion tut. Wichtig ist das Klammerpaar, das auch dann nicht
 weggelassen werden darf, wenn die Funktion überhaupt keine Argumente besitzt.
 
 Der Funktionscode ist wie üblich in Python durch eine Einrückung kenntlich zu machen. Die dritte,
 leere Zeile dient hier nur zur optischen Absetzung und ist für den Python-Interpreter völlig
-irrelevant. Durch die Beendung der Einrückung sind die letzten drei Zeilen nicht mehr Bestandteil
+irrelevant. Durch das Ende der Einrückung sind die letzten drei Zeilen nicht mehr Bestandteil
 der Funktion. Funktionsdefinitionen benötigen genauso wie Schleifen und Verzweigungen zwingend
 einen eingerückten Codeblock. Wie schon bei den `for`-Schleifen in {numref}`forloop` kann auch hier
 bei Bedarf der Befehl `pass` eingerückt verwendet werden.
 
 Wenn der Python-Interpreter den Code des obigen Beispiels verarbeitet, wird zunächst die Funktion
-`f` definiert. Sie wird zu diesem Zeitpunkt jedoch nicht ausgeführt. Es erfolgt als insbesondere
+`f` definiert. Sie wird zu diesem Zeitpunkt jedoch nicht ausgeführt. Es erfolgt also insbesondere
 zu diesem Zeitpunkt nicht die Ausgabe des Textes `Hallo!`. Die Anweisung in Zeile 4 führt nun dazu,
 dass der Text `** Anfang` ausgegeben wird. Anschließend wird die Funktion `f` ohne Argumente aufgerufen.
 An dieser Stelle ein Argument anzugeben, das in der Funktionsdefinition nicht vorgesehen ist, würde
@@ -95,8 +95,8 @@ direkt nach dem Funktionsaufruf fortgesetzt. Im Beispiel wird somit abschließen
 ausgegeben.
 
 In den meisten Fällen wird man die Funktion flexibler gestalten wollen und zu diesem Zweck ein oder
-mehrere Argument übergeben wollen. Um den ursprünglichen Autor von Python,
-[Guido von Rossum](https://de.wikipedia.org/wiki/Guido_van_Rossum), zu grüßen, können wir den Namen der
+mehrere Argumente übergeben wollen. Um den ursprünglichen Autor von Python,
+[Guido van Rossum](https://de.wikipedia.org/wiki/Guido_van_Rossum), zu grüßen, können wir den Namen der
 zu grüßenden Person als Argument übergeben.
 ```{code-cell} python
 def f(name):
@@ -118,7 +118,7 @@ def f(name, lang):
 f("Guido", "en")
 ```
 
-Das gewählte Beispiel ist insofern untypisch als die Funktion anscheinend keinen Rückgabewert zurückliefert.
+Das gewählte Beispiel ist insofern untypisch, als die Funktion anscheinend keinen Rückgabewert zurückliefert.
 Normalerweise würde man die sich ergebende Zeichenkette an den aufrufenden Programmteil übergeben, wo dann
 entschieden werden kann, was mit dem Ergebnis zu tun ist. Eine alternative Variante unserer Funktion mit
 einem Argument würde dann folgendermaßen aussehen.
@@ -130,11 +130,11 @@ def f(name):
 print(f("Guido"))
 ```
 Das Ergebnis wird mit Hilfe der `return`-Anweisung zurückgegeben, wobei hier keine Klammern zu setzen sind.
-Alternativ wäre es möglich, auf die Variable `s` zu verzichten und die sich ergebene Zeichenkette direkt
+Alternativ wäre es möglich, auf die Variable `s` zu verzichten und die sich ergebende Zeichenkette direkt
 in die `return`-Anweisung zu schreiben.
 
 Auch wenn man den Eindruck haben könnte, dass das Fehlen einer `return`-Anweisung dazu führt, dass überhaupt
-kein Ergebnis zurückgibt, ist dies nicht ganz richtig.
+kein Ergebnis zurückgegeben wird, ist dies nicht ganz richtig.
 ```{code-cell} python
 def f(name):
     print(f"Hallo, {name}!")
@@ -144,7 +144,7 @@ print(f"Rückgabewert: {x}")
 ```
 Die erste Ausgabezeile ergibt sich aus der `print`-Anweisung in der Funktion `f`. Der Rückgabewert aufgrund
 des Funktionsaufrufs wird in der Variable `x` gespeichert, die anschließend ausgegeben wird. Wie wir sehen,
-wird in diesem Fall als Ergebnis `None` zurückgegeben. Das gleiche Result hätten wir erhalten, wenn wir als
+wird in diesem Fall als Ergebnis `None` zurückgegeben. Das gleiche Resultat hätten wir erhalten, wenn wir als
 letzte Zeile explizit `return None` geschrieben hätten.
 ```{code-cell} python
 def f(name):
@@ -157,7 +157,7 @@ print(f"Rückgabewert: {x}")
 ```{admonition} Tipp
 :class: tip
 Eine vergessene `return`-Anweisung und der sich daraus ergebende Rückgabewert `None` können gelegentlich
-zu überraschenden Fehlermeldung führen. Es lohnt sich daher bei Fehlern in Zusammenhang mit Funktionen zu
+zu überraschenden Fehlermeldungen führen. Es lohnt sich daher, bei Fehlern in Zusammenhang mit Funktionen zu
 überprüfen, ob die `return`-Anweisung vorhanden ist.
 ```
 
@@ -212,7 +212,7 @@ Variablen im Funktionsaufruf auch direkt numerische Werte angeben könnte. Zudem
 wäre es sonst erforderlich, die Variablennamen in Funktionen zu kennen, die man
 aus einem Modul importiert. In unserem Beispiel erfolgt die Zuordnung der Argumente
 und der Rückgabewerte einfach nach der Position. Die Möglichkeit, mit Hilfe von
-Schlüsselworten eine Zuordnung der Funktionsargumente vorzunehmen, werden wir in
+Schlüsselwörtern eine Zuordnung der Funktionsargumente vorzunehmen, werden wir in
 {numref}`kwargs` besprechen.
 
 (dokumentation)=
@@ -223,7 +223,7 @@ ausreichende Dokumentation zu denken. Dies könnte mit Hilfe von Kommentaren
 erfolgen, die in Python mit einem `#` eingeleitet werden. Andere
 Programmiersprachen verwenden hierfür häufig auch andere Markierungen. In
 Python gibt es für Funktionen jedoch eine geeignetere Art der Dokumentation,
-nämlich einen Dokumentationstext, den so genannten *docstring*, der direkt auf
+nämlich einen Dokumentationstext, den sogenannten *docstring*, der direkt auf
 die erste Zeile der Funktionsdefinition folgt.
 ```{code-cell} python
 from math import sqrt
@@ -250,9 +250,9 @@ help(mitternacht)
 ```
 Hier wird man also in Python belohnt, wenn man sich einer guten Dokumentationspraxis bedient.
 
-Weitere Hinweis zu *docstrings* sind in {pep}`257` zu finden.
+Weitere Hinweise zu *docstrings* sind in {pep}`257` zu finden.
 
-## Lokale und globale Variable
+## Lokale und globale Variablen
 
 Nicht selten kommt es vor, dass Variablen inner- und außerhalb einer Funktion den gleichen
 Namen haben. Insbesondere bei Funktionen, die aus fremden Modulen, zum Beispiel aus der 
@@ -310,9 +310,9 @@ dem Wert 5 bekannt, auf die aber nicht unter dem Namen `x` direkt zugegriffen we
 Schließlich gibt es noch die globale Variable `y`, die den Wert 2 besitzt.
 
 ```{admonition} Hinweis
-Die meisten globale Objekte können innerhalb einer Funktion nicht verändert werden. Eine 
+Die meisten globalen Objekte können innerhalb einer Funktion nicht verändert werden. Eine 
 Ausnahme sind Listen, so dass bei deren Modifikation innerhalb einer Funktion besondere
-Vorsicht geboten ist. Auf die Besonderheiten von Listen werden in {numref}`zusgdatentypen`
+Vorsicht geboten ist. Auf die Besonderheiten von Listen werden wir in {numref}`zusgdatentypen`
 genauer eingehen.
 ```
 
@@ -325,7 +325,7 @@ Betrachten wir abschließend noch eine abgewandelte Form des vorigen Beispiels, 
 Variablen `x` auch die Variable `y` inkrementiert wird. Durch diesen Umstand wird `y` zu einer
 lokalen Variablen, und zwar in der gesamten Funktion. Dies hat insbesondere zur Folge, dass
 auf der rechten Seite der zweiten Zeile des Funktionskörpers der Wert der lokalen Variablen `y`
-benötigt wird. Da diese aber nicht existiert, kommt es hierzu zu einem `UnboundLocalError`.
+benötigt wird. Da diese aber nicht existiert, kommt es hier zu einem `UnboundLocalError`.
 
 ```{code-cell} python
 ---
@@ -390,7 +390,7 @@ def fakultaet_rekursiv(n):
 for n in range(1, 10):
     print(n, fakultaet_rekursiv(n))
 ```
-Sehen wir uns diese Implementierung etwas genauer an. So lange das Argument `n` größer als Eins ist,
+Sehen wir uns diese Implementierung etwas genauer an. Solange das Argument `n` größer als Eins ist,
 wird einfach die Rekursionsformel implementiert. Es wird als Ergebnis also einfach `n` mal die Fakultät
 von `n-1` zurückgegeben. Dabei muss aber zunächst diese Fakultät berechnet werden. Auf diese Weise
 arbeitet man sich sukzessive zu immer kleineren Argumenten bis `n` den Wert `1` erreicht. In diesem Fall
@@ -450,7 +450,7 @@ In diesem Kapitel haben wir bis jetzt Funktionen definiert und diese aufgerufen.
 wurde dann ausgeführt, und wir haben ein Ergebnis erhalten. Diese Möglichkeiten, mit Funktionen
 zu arbeiten, kann man für alle Programmiersprachen erwarten. Es gibt jedoch Programmiersprachen,
 zu denen auch Python gehört, in denen mit Funktionen genauso wie mit anderen Objekten, also zum
-Beispiel Variablen umgegangen werden kann. Man spricht dann davon, dass Funktionen *first class
+Beispiel Variablen, umgegangen werden kann. Man spricht dann davon, dass Funktionen *first class
 citizens*, also Bürger erster Klasse, sind, die im Vergleich zu anderen Objekten nicht in ihren
 Möglichkeiten eingeschränkt sind.
 
@@ -467,7 +467,7 @@ print(funktion)
 print(sin)
 ```
 Hier wird der Variablen `funktion` die Sinusfunktion `sin` aus dem {mod}`math`-Modul zugewiesen.
-Wichtig ist an dieser Stelle, dass keine Klammer gesetzt werden, wie man es bei einem
+Wichtig ist an dieser Stelle, dass keine Klammern gesetzt werden, wie man es bei einem
 Funktionsaufruf tun müsste. Nur dann bezieht man sich auf das Funktionsobjekt. Die Variable
 `funktion` kann nun mit Argumenten genauso aufgerufen werden, wie das für `sin` möglich ist, und
 wir stellen fest, dass sich erwartungsgemäß auch das gleiche Ergebnis ergibt. Übergibt man das
@@ -504,23 +504,23 @@ print(f"{ableitung(sin, 0) = }")
 print(f"{ableitung(cos, 0) = }")
 ```
 Hier wird der Differenzenquotient für eine kleine, aber fest vorgegebene Schrittweite ausgewertet.
-Als Argumente werden sowohl die Funktion, hier Sinus und Kosinus, sowie die Stelle, an der die
+Als Argumente werden sowohl die Funktion, hier Sinus und Kosinus, als auch die Stelle, an der die
 Ableitung auszuwerten ist, übergeben. Es sei noch einmal betont, dass bei der Übergabe des
 Funktionsobjekts keine Klammern gesetzt werden dürfen.
 
 Natürlich kann der Code für die Ableitung noch verbessert werden, zum Beispiel weil die Wahl einer
-festen Schrittweite nicht unbedingt ideal ist. Immerhin kommen alle Verbesserung des Codes der
+festen Schrittweite nicht unbedingt ideal ist. Immerhin kommen alle Verbesserungen des Codes der
 Auswertung der Ableitung von im Prinzip beliebigen Funktionen zugute. Im {numref}`kwargs` werden
 wir dieses Beispiel noch weiter entwickeln.
 
 (lambdafunktionen)=
 ## Lambda-Funktionen
 
-Im {numref}`fdef` hatten wir Beispiele für Funktionen kennengelernt, bei denen die Bestimmung der
-Ergebnisses in einer einzelnen Codezeile erfolgte. Bei machen Gelegenheiten erscheint dann die
+Im {numref}`fdef` hatten wir Beispiele für Funktionen kennengelernt, bei denen die Bestimmung des
+Ergebnisses in einer einzelnen Codezeile erfolgte. Bei manchen Gelegenheiten erscheint dann die
 vollständige Definition einer Funktion als unnötig aufwändig. Tatsächlich erlauben es die
 sogenannten Lambda-Funktionen, eine Funktion in einer einzigen Zeile zu definieren. Der Name dieser
-Funktionen stammt aus dem Lambda-Kalkül, in dem die Lambda-Funktionen einen wichtige Rolle spielen.
+Funktionen stammt aus dem Lambda-Kalkül, in dem die Lambda-Funktionen eine wichtige Rolle spielen.
 Dies erklärt auch, warum `lambda` zu den reservierten Schlüsselwörtern in Python gehört und nicht
 als Variablenname verwendet werden kann. Ein Beispiel soll die Definition einer Lambda-Funktion 
 illustrieren.
@@ -529,7 +529,7 @@ quadrat = lambda x: x**2
 potenz = lambda x, y: x**y
 print(quadrat(9), potenz(3, 4))
 ```
-Nach dem Schlüsselwort `lambda` folgt ein oder mehrere Argumente gefolgt von einem Doppelpunkt.
+Nach dem Schlüsselwort `lambda` folgen ein oder mehrere Argumente gefolgt von einem Doppelpunkt.
 Der letzte Ausdruck gibt an, wie der Rückgabewert zu bestimmen ist. 
 
 Lambda-Funktionen werden auch als anonyme Funktionen bezeichnet, da sie nicht unbedingt einen
@@ -564,14 +564,14 @@ Auf diese Weise erhalten wir hier eine numerische Näherung für die Ableitung d
 der Stelle $1$.
 
 (kwargs)=
-## Schlüsselworte und Defaultwerte
+## Schlüsselwörter und Defaultwerte
 
 Am Ende von {numref}`fdef` hatten wir gezeigt, dass bei Funktionsaufrufen mit mehreren Argumenten
 die Zuordnung nicht nach dem Namen erfolgt, sondern zunächst einmal nach der Position der jeweiligen
-Argumente.  Dies ist jedoch insbesondere in Fällen, in denen die Argumentliste sehr lange wird,
-nicht praktisch und daher gibt es auch andere Möglichkeiten, Argumente zu übergeben.  Zur
+Argumente.  Dies ist jedoch insbesondere in Fällen, in denen die Argumentliste sehr lang wird,
+nicht praktisch, und daher gibt es auch andere Möglichkeiten, Argumente zu übergeben.  Zur
 Illustration dieser Problematik stellen wir uns eine Funktion vor, die es ermöglicht, vorgegebene
-Daten graphisch darzustellen. Eine solche Funktion wird typischerweise relativ viele Argumente
+Daten grafisch darzustellen. Eine solche Funktion wird typischerweise relativ viele Argumente
 haben, da man beispielsweise die Strichfarbe, die Strichdicke und die Strichart festlegen möchte.
 Andererseits möchte man nicht unbedingt alle Argumente explizit angeben müssen, wenn man nur eine
 schwarze durchgezogene Linie mittlerer Dicke darstellen möchte. Es sollte auch nicht so sein, dass
@@ -593,7 +593,7 @@ ableitung(lambda x: x**3, 1)
 ```
 wird das erste Argument der Variable `f` und das zweite Argument der Variable `x` in der Funktion 
 zugeordnet. Alternativ kann man die Argumente mit den in der Funktion verwendeten Namen bezeichnen.
-Ein mögliche Form des Funktionsaufrufs wäre dann
+Eine mögliche Form des Funktionsaufrufs wäre dann
 ```{code-cell} python
 ableitung(f=lambda x: x**3, x=1)
 ```
@@ -606,10 +606,10 @@ ableitung(x=1, f=lambda x: x**3)
 ```{admonition} Hinweis zur Formatierung
 {pep}`8` empfiehlt, um Gleichheitszeichen in Zuweisungen Leerzeichen zu setzen. Anders
 ist dies bei Schlüsselwortargumenten. Hier sollen um das Gleichheitszeichen keine Leerzeichen
-gesetzt.
+gesetzt werden.
 ```
-Beim den letzten beiden Funktionsaufrufen ist es wichtig, die verschiedenen `x` voneinander zu
-unterscheiden. Die beiden `x` in der Lambdafunktion haben dabei nichts mit dem Schlüsselwort `x`
+Bei den letzten beiden Funktionsaufrufen ist es wichtig, die verschiedenen `x` voneinander zu
+unterscheiden. Die beiden `x` in der Lambda-Funktion haben dabei nichts mit dem Schlüsselwort `x`
 zu tun. Noch sorgfältiger muss man in dem folgenden Funktionsaufruf die verschiedenen `x`
 unterscheiden.
 ```{code-cell} python
@@ -619,7 +619,7 @@ ableitung(x=x, f=lambda x: x**3)
 Im Funktionsaufruf bezeichnet das erste `x` ein Schlüsselwort, das mit einem Argumentbezeichner in 
 der Funktionsdefinition übereinstimmen muss. Das zweite `x` verweist auf die Variable `x`, die nach
 der Zuweisung in der ersten Zeile den Wert 1 besitzt. Die `x` im zweiten Argument bezeichnen eine
-lokale Variable in der Lambdafunktion und haben nichts mit dem beiden `x` im ersten Argument zu tun.
+lokale Variable in der Lambda-Funktion und haben nichts mit den beiden `x` im ersten Argument zu tun.
 
 Gerade bei längeren Argumentlisten kann es sinnvoll sein, einen Teil der Argumente über ihre
 Position in der Liste zuzuordnen und andere Argumente über das zugehörige Schlüsselwort. In einem
@@ -651,8 +651,8 @@ zu verwenden.
 Ein Nachteil unserer Ableitungsfunktion, wie sie momentan implementiert ist, besteht darin, dass die
 Schrittweite `h` in der Funktion fest vorgegeben ist. Der Wert von $10^{-7}$ mag zwar vernünftig 
 gewählt sein, aber es wäre sinnvoll, wenn man diesen Wert bei Bedarf anpassen könnte. In einem
-solchen Fall ist es möglich, einen so genannten Defaultwert zu definieren, der dann zum Tragen
-kommt, wenn nichts anderes gesagt wird. Ein verbesserte Variante der Ableitungsfunktion könnte also
+solchen Fall ist es möglich, einen sogenannten Defaultwert zu definieren, der dann zum Tragen
+kommt, wenn nichts anderes gesagt wird. Eine verbesserte Variante der Ableitungsfunktion könnte also
 wie folgt aussehen.
 ```{code-cell} python
 def ableitung(f, x, h=1e-7):
@@ -686,7 +686,7 @@ ableitung(lambda x: x**3, h=10**-n, 1)
 ```
 
 Abschließend sehen wir uns zur Illustration noch ein Beispiel aus der
-Scipy-Bibliothek an, auf die wir im {numref}`scipy` einen Blick werfen
+SciPy-Bibliothek an, auf die wir im {numref}`scipy` einen Blick werfen
 werden. Diese Bibliothek stellt neben vielem anderem eine Funktion zur
 numerischen Integration zur Verfügung, die 14 Argumente besitzt. Die ersten
 drei Argumente werden typischerweise über ihre Position übergeben, was sich
@@ -695,7 +695,7 @@ den Integranden und die Integrationsgrenzen handelt. Für diese Argumente gibt
 es keine sinnvollen Defaultwerte. Anders ist dies bei den restlichen elf
 Argumenten, für die Defaultwerte definiert sind, die bei Bedarf abgeändert
 werden können. Da diese Argumente mit Hilfe der Namen übergeben werden können,
-ist es problemlos möglich, nur eines der Argumente zu modifizieren ohne 
+ist es problemlos möglich, nur eines der Argumente zu modifizieren, ohne 
 die in der Argumentliste davor stehenden Argumente angeben zu müssen.
 ```{code-cell} python
 ---
