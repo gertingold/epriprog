@@ -7,7 +7,7 @@ kernelspec:
 (anhang_zahlensysteme)=
 # Anhang: Zahlensysteme
 
-Im Alltag sind wir es gewohnt, Zahlen im Dezimalsystems anzugeben, das zehn
+Im Alltag sind wir es gewohnt, Zahlen im Dezimalsystem anzugeben, das zehn
 Ziffern benötigt. Da ein Computer Information nur in Form von Bits, die die
 Werte Null oder Eins annehmen können, speichern kann, stehen zunächst nur zwei
 Ziffern zur Verfügung. Dann ist es besser, im Dualsystem zu arbeiten, das wir
@@ -19,9 +19,9 @@ Bits durch eine von insgesamt sechzehn Ziffern dargestellt werden. Dem
 Hexadezimalsystem werden wir uns im {numref}`hexadezimalsystem` zuwenden. 
 
 Häufig beschränken Programmiersprachen die Zahl der Bits, die verwendet werden,
-um ein Integer darzustellen. Dadurch wird der darstellbare Zahlenbereich mehr
+um eine Integer darzustellen. Dadurch wird der darstellbare Zahlenbereich mehr
 oder weniger eingeschränkt, und es kann durch eine Überschreitung des zulässigen
-Zahlenbereichs zu Problemen durch einen so genannten *overflow* kommen. Obwohl
+Zahlenbereichs zu Problemen durch einen sogenannten *overflow* kommen. Obwohl
 Python diese Problematik bei Integers im Prinzip nicht kennt, muss man
 sich ihrer bewusst sein, wenn man in Python Programmpakete wie NumPy oder SciPy
 verwendet, die auch auf in C oder Fortran geschriebenen Programmen basieren.
@@ -52,7 +52,7 @@ $$\begin{align}
 Um diese Zerlegung zu erhalten, sucht man zunächst die höchste Zweierpotenz, die kleiner
 gleich der vorgegebenen Zahl ist. Im Beispiel ist dies $64 = 2^6$. Nachdem man diese
 Zahl abgezogen hat, geht man sukzessive zu kleineren Potenzen und erhält als Ziffer eine
-0 oder 1 je nachdem ob die jeweilige Zweierpotenz größer als die betreffende Zahl ist oder
+0 oder 1, je nachdem, ob die jeweilige Zweierpotenz größer als die betreffende Zahl ist oder
 nicht. Man kann diese Aufgabe aber auch einfach Python überlassen. Die Umrechnung einer
 Dezimalzahl in eine Dualzahl erfolgt mit Hilfe der {func}`bin`-Funktion. Unser Beispiel
 würde man dann folgendermaßen umrechnen:
@@ -60,7 +60,7 @@ würde man dann folgendermaßen umrechnen:
 ```{code-cell} python
 bin(123)
 ```
-Im Ergebnis deutet die führenden Null an, dass es sich um eine Zahl handelt, während das
+Im Ergebnis deutet die führende Null an, dass es sich um eine Zahl handelt, während das
 `b` darauf hinweist, dass die Zahl im Dual- oder Binärsystem zu interpretieren ist. Gibt
 man eine Binärzahl in die Codezelle eines Jupyter-Notebooks ein, so wird als Ausgabe die
 entsprechende Dezimaldarstellung erzeugt.
@@ -77,7 +77,7 @@ $$3{,}14 = 3\cdot10^0+1\cdot10^{-1}+4\cdot10^{-2} = 3\cdot1+1\cdot0{,}1+4\cdot0{
 
 Entsprechend haben wir im Dualsystem
 
-$$0{,}11_2 = 1\cdot2^{-1}+1\cdot2^{-2} = 1\cdot 0{,}5+1\cdot0{,}25 = 0.75_{10}$$
+$$0{,}11_2 = 1\cdot2^{-1}+1\cdot2^{-2} = 1\cdot 0{,}5+1\cdot0{,}25 = 0{,}75_{10}$$
 
 Zu beachten ist, dass eine endliche Zahl von Nachkommastellen im Dezimalsystem im Allgemeinen
 nicht bedeutet, dass auch im Dualsystem die Zahl der Nachkommastellen endlich ist, wie dieses
@@ -87,7 +87,7 @@ $$0{,}1_{10} = 0{,}0\overline{0011}_2$$
 
 Hier deutet der Überstrich eine periodische Wiederholung der letzten vier Ziffern an. Da der
 Computer nicht beliebig viele Stellen berücksichtigen kann, führt das Abschneiden von
-Nachkommastellen zu Fehlern, den so genannten Rundungsfehlern, wie wir an anderer Stelle
+Nachkommastellen zu Fehlern, den sogenannten Rundungsfehlern, wie wir an anderer Stelle
 noch sehen werden.
 
 ```{admonition} Aufgabe
@@ -134,7 +134,7 @@ Beispiel
 $$11110011_2 = \mathrm{F}3_{16} = 15\cdot16^1 + 3\cdot16^0 = 243_{10}$$
 
 Die Umwandlung von einer Dezimal- in eine Hexadezimalzahl kann man in Python mit Hilfe der 
-{func}`hex`-Funktion vorgenommen werden.
+{func}`hex`-Funktion vornehmen.
 
 ```{code-cell} python
 hex(243)
@@ -151,7 +151,7 @@ int(0b11110011)
 geht dies auch für eine Hexadezimalzahl
 
 ```{code-cell} python
-int(0xf3)
+int(0xF3)
 ```
 
 Die Art der Zahl wird an dem `b` bzw. `x` erkannt. Dabei ist es irrelevant,
@@ -174,9 +174,9 @@ verschiedenen Arten von Integers und den von ihnen abgedeckten Zahlenbereichen z
 
 Zunächst kann man sich fragen, warum nicht alle Programmiersprachen zumindest
 im Prinzip beliebig große Integers zulassen. Hierfür gibt es zwei wesentliche
-Gründe. Ältere Programmiersprachen wurden zu einer Zeit entwickelt als Speicher
+Gründe. Ältere Programmiersprachen wurden zu einer Zeit entwickelt, als Speicher
 in Computern eine knappe Ressource war. Man hat damals also versucht, mit so wenig
-Speicher auszukommen wie es von der entsprechenden Anwendung erfordert wurde.
+Speicher auszukommen, wie es von der entsprechenden Anwendung erfordert wurde.
 
 Ein weiterer Grund wird vor allem dann relevant, wenn man eine ganze Reihe von Objekten
 verarbeiten will. Gerade bei numerischen Problemen hat man es ja oft mit Vektoren oder
@@ -226,7 +226,7 @@ Ergebnisse liefert.
 Neben dem gerade besprochenen Integerformat »unsigned char« gibt es auch
 »signed char«, das auch negative Zahlen zulässt. Dabei wird das Vorzeichen im
 höchsten Bit, in unserer Darstellung also ganz links, gespeichert.
-Dementsprechend sind positive Zahlen von $0$ mit $2^{7}-1$ darstellbar.
+Dementsprechend sind positive Zahlen von $0$ bis $2^{7}-1$ darstellbar.
 ```{code-cell} python
 pack('>b', 2**7-1).hex()
 ```
@@ -234,7 +234,7 @@ Hier ist das vordere Bit gleich $0$, während alle anderen Bits gleich $1$ sind.
 $2^7$ würde dazu führen, dass das erste Bit gleich $1$ wird, was aber eine
 negative Zahl anzeigen würde.
 
-Um die Darstellung negativer Zahlen besser zu verstehen, vergleichen wir die Art wie $1$ und $-1$
+Um die Darstellung negativer Zahlen besser zu verstehen, vergleichen wir die Art, wie $1$ und $-1$
 abgespeichert werden.
 ```{code-cell} python
 pack('>b', 1).hex(), pack('>b', -1).hex()
@@ -248,12 +248,12 @@ Bit. Vielmehr ist die Darstellung so gewählt, dass sich beim Zusammenzählen ta
     1 0000 0000 
 
 Hier muss man bei der Addition berücksichtigen, dass im Dualsystem $1+1 = 10_2$
-gibt, also $0$ mit einem Übertrag von $1$. Die letzte Übertrag wird durch die
+ergibt, also $0$ mit einem Übertrag von $1$. Der letzte Übertrag wird durch die
 Beschränkung auf ein Byte einfach ignoriert, und wir erhalten somit als Ergebnis
 Null, wie es auch sein muss.
 
 Wie erhält man nun aus einer positiven Zahl die zugehörige negative Zahl? Die
-Antwort ist das so genannte Zweierkomplement. Hierbei werden zunächst alle
+Antwort ist das sogenannte Zweierkomplement. Hierbei werden zunächst alle
 Nullen durch Einsen ersetzt und umgekehrt. Dieses Zwischenergebnis wird
 Einserkomplement genannt. Anschließend wird zu dem Ergebnis noch $1$ addiert.
 Sehen wir uns das an einem Beispiel an. Betrachten wir als Beispiel die Zahl
@@ -273,7 +273,7 @@ Die Addition der beiden Zahlen ergibt erwartungsgemäß Null
     -----------
     1 0000 0000
 
-Dass wir das Zweierkomplement richtig bestimmt haben, sieht man mit Hilfe von Python
+Dass wir das Zweierkomplement richtig bestimmt haben, sieht man mit Hilfe von Python,
 wenn man in der folgenden Ausgabe entsprechend unserer vorigen Beschränkung auf
 ein einziges Byte das vordere Byte ignoriert.
 ```{code-cell} python
@@ -313,7 +313,7 @@ zeigt. Die dort gezeigten Bezeichnungen werden so im
 verwendet. Die einzelnen Bezeichnungen können in anderen Programmiersprachen
 unter Umständen abweichend definiert sein.
 
-```{list-table} Integerformate wie sie von Pythons [struct-Modul](https://docs.python.org/3/library/struct.html) verwendet werden
+```{list-table} Integerformate, wie sie von Pythons [struct-Modul](https://docs.python.org/3/library/struct.html) verwendet werden
 :header-rows: 1
 :name: table:ints
 

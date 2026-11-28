@@ -14,7 +14,7 @@ Benutzereingabe in eine ganze Zahl oder als Ergebnis der
 vor. Ganz explizit war dies bei `True` der Fall, das zur Konstruktion einer
 Dauerschleife verwendet wurde.
 
-Diese beiden Datentypen, ganze Zahlen und Wahrheitswerte gehören zu den
+Diese beiden Datentypen, ganze Zahlen und Wahrheitswerte, gehören zu den
 einfachen Datentypen. Daneben gibt es auch zusammengesetzte Datentypen, für die
 wir in {numref}`vorschau` ebenfalls schon Beispiele gesehen hatten. Dazu
 gehören die Zeichenketten, zum Beispiel in den Zeilen 12 bis 15 des
@@ -48,7 +48,7 @@ etwas genauer damit zu beschäftigen. Zahlen werden, wie andere Objekte auch, im
 Computer intern immer mit Hilfe von Nullen und Einsen dargestellt. Begrenzt man
 den Speicherplatz je Zahl, so ist der darstellbare Zahlenbereich eingeschränkt.
 Daher werden wir im Folgenden statt von »ganzen Zahlen«, die wir für das mathematische
-Objekt verwenden wollen, lieber von »Integers« sprechen, die sich auf die im
+Objekt verwenden wollen, lieber von Integern sprechen, die sich auf die im
 Computer realisierbaren Zahlen beziehen.
 
 Die Frage nach den im Computer darstellbaren Zahlen ist insofern wichtig, als
@@ -57,14 +57,14 @@ Gleitkommazahlen, die wir im nächsten Kapitel besprechen werden, führt eine
 begrenzte Zahl von Nachkommastellen zusätzlich zu dem Problem von
 Rundungsfehlern.
 
-Doch kommen wir zurück zu den Integers. Wenn Python im Prinzip betragsmäßig
+Doch kommen wir zurück zu den Integern. Wenn Python im Prinzip betragsmäßig
 beliebig große Zahlen erlaubt, könnte man meinen, dass man sich um die Größe
 des Zahlenbereichs nicht weiter kümmern muss. Das ist allerdings nicht ganz
 richtig.  Zum einen ist jeder reale Computerspeicher begrenzt, so dass der
 Zahlenbereich letztlich doch eingeschränkt ist. In der Praxis spielt diese
 Einschränkung kaum eine Rolle, sondern eher die Zeit, die eine Rechenoperation
-mit sehr großen Integers benötigt. In anderen Programmiersprachen dagegen ist
-der Bereich der möglichen Integers eingeschränkt. Da die für uns wichtigen
+mit sehr großen Integern benötigt. In anderen Programmiersprachen dagegen ist
+der Bereich der möglichen Integerwerte eingeschränkt. Da die für uns wichtigen
 numerischen Programmbibliotheken NumPy und SciPy zu großen Teilen auf in C oder
 Fortran geschriebenen Programmen basieren, werden dort auch unter Python die
 Einschränkungen des Zahlenbereichs wichtig. Zu erwähnen wäre noch, dass die Integers,
@@ -77,9 +77,9 @@ größenmäßige Einschränkung des Zahlenbereichs bedeutet, werden wir in einem
 Anhang in {numref}`anhang_zahlensysteme` diskutieren.  Dort werden auch die
 Grundlagen des Dualsystems erklärt, das der Darstellung von Zahlen mit Hilfe
 von Nullen und Einsen zugrunde liegt. Hier wollen wir uns nun stärker der
-praktischen Arbeit mit Integers zuwenden.
+praktischen Arbeit mit Integern zuwenden.
 
-Als erstes wollen wir zeigen, dass Integers in Python tatsächlich sehr groß werden
+Als Erstes wollen wir zeigen, dass Integers in Python tatsächlich sehr groß werden
 können, indem wir die tausendste Potenz von 2 ausrechnen lassen. Der doppelte Stern
 `**` steht dabei für den Exponentierungsoperator.
 
@@ -94,7 +94,7 @@ und würde dann ein Ergebnis mit 30103 Stellen erhalten.
 :class: tip
 Bei der Ausgabe von so großen Zahlen existiert in neueren Python-Versionen eine
 Beschränkung auf 4300 Stellen. Dies beeinträchtigt jedoch nicht die Möglichkeit,
-mit sehr große Zahlen zu rechnen. Zudem lässt sich die Grenze für die 
+mit sehr großen Zahlen zu rechnen. Zudem lässt sich die Grenze für die 
 Umwandlung in eine Zeichenkette bei Bedarf erhöhen.
 ```
 
@@ -103,11 +103,11 @@ Natürlich gibt es neben positiven Integers auch solche mit negativem Vorzeichen
 ```{code-cell} python
 2**100 - 2**101
 ```
-Die Leerzeichen um das Minuszeichen der Eingabe spielen für den Pythoninterpreter
+Die Leerzeichen um das Minuszeichen der Eingabe spielen für den Python-Interpreter
 keine Rolle, sondern dienen hier der besseren Lesbarkeit.
 
 In Python kann man auch mit Dual-, Oktal- und Hexadezimalzahlen arbeiten. Eine
-Einführung in Zahlensysteme, insbesondere das Dual- und das Hexadezimalsystem
+Einführung in Zahlensysteme, insbesondere das Dual- und das Hexadezimalsystem,
 wird in {numref}`anhang_zahlensysteme` gegeben. Um zwischen den verschiedenen
 Zahlensystemen unterscheiden zu können, werden Präfixe verwendet, und zwar
 `0b` oder `0B` für das Dualsystem, `0o` oder `0O` für das Oktalsystem
@@ -186,7 +186,7 @@ als Ergebnis
 ```
 2 -2
 ```
-Im Gegensatz zu Python 3 führt in C die Division zweier Integers wieder auf einen
+Im Gegensatz zu Python 3 führt in C die Division zweier Integers wieder auf eine
 Integer. Zudem wird hier zur Null hin abgeschnitten. Im zweiten Fall ergibt sich also
 nicht -3 wie bei Python 3, sondern -2. Genauso verhält sich auch der entsprechende
 Fortran-Code
@@ -329,7 +329,7 @@ erzeugt die Ausgabe
            2   2.00000000
 ```
 Gemäß der Deklaration zu Beginn des Programms handelt es sich bei der Variable `n` um
-einen Integer, während `x` ein Float ist, der in Fortran mit `real` bezeichnet wird. In
+eine Integer, während `x` ein Float ist, der in Fortran mit `real` bezeichnet wird. In
 der hervorgehobenen Zeile findet bei der Zuweisung automatisch die Umwandlung zwischen
 den beiden Datentypen statt.
 
@@ -344,7 +344,7 @@ Den Typ einer Variable kann man in Python mit Hilfe der {func}`type`-Funktion he
 n = 2
 print(type(n))
 ```
-Eine Umwandlung von einem Integer zu einem Float lässt sich in Python mit Hilfe der 
+Eine Umwandlung von einer Integer zu einem Float lässt sich in Python mit Hilfe der 
 {func}`float`-Funktion vornehmen, wobei wir in diesem Beispiel gleich überprüfen, ob
 die Umwandlung tatsächlich stattgefunden hat.
 ```{code-cell} python
@@ -365,7 +365,7 @@ interpretiert:
 print(type(2.))
 ```
 
-Für Floats gibt es zwei mögliche Schreibweisen. Zum einen die kann man die
+Für Floats gibt es zwei mögliche Schreibweisen. Zum einen kann man die
 Dezimalbruchschreibweise verwenden, bei der ein Dezimalpunkt erwartet wird.
 Stehen vor oder nach dem Dezimalpunkt keine Ziffern, so wird der entsprechende
 Anteil gleich Null gesetzt.
@@ -418,7 +418,7 @@ die Folge eines Rundungsfehlers.
 
 Wie bereits gesagt, sind Floats in ihrer Größe begrenzt und sie können auch
 nicht beliebig dicht liegen. Informationen hierzu lassen sich in Python abfragen.
-Die größtmögliche Zahl, die sich als Float darstellen lässt lautet
+Die größtmögliche Zahl, die sich als Float darstellen lässt, lautet
 ```{code-cell} python
 import sys
 sys.float_info.max
@@ -437,7 +437,7 @@ der Eins und der darauf folgenden Zahl.
 
 ```{admonition} Hinweis
 :class: tip
-Seit Python 3.9 lässt sich die kleinste darstellbare Zahl, also `5e-324`
+Seit Python 3.9 lässt sich die kleinste darstellbare Zahl, also `5e-324`,
 mit Hilfe von `math.ulp(0)` erhalten.
 ```
 Der Zahlenbereich für Floats sowie die Lücken um die Null und die Eins ergeben
@@ -456,7 +456,7 @@ mit mehr als den standardmäßigen 15 signifikanten Stellen zu rechnen.
 
 Was passiert aber, wenn man den zulässigen Zahlenbereich von Floats überschreitet?
 In diesem Fall setzt Python die entsprechende Zahl auf Unendlich oder `inf` vom
-vom englischen *infinity*.
+englischen *infinity*.
 ```{code-cell} python
 sys.float_info.max*1.00000001
 ```
@@ -464,7 +464,7 @@ Dieses Unendlich ist zudem vorzeichenbehaftet.
 ```{code-cell} python
 -sys.float_info.max*1.00000001
 ```
-In manchen Situation kann man mit dem Ergebnis sogar noch weiterrechnen.
+In manchen Situationen kann man mit dem Ergebnis sogar noch weiterrechnen.
 ```{code-cell} python
 x = sys.float_info.max*1.00000001
 print(1/x)
@@ -475,7 +475,7 @@ Dies ist jedoch nicht der Fall, wenn man zweimal positiv Unendlich voneinander a
 ```
 Hierbei steht `nan` für »not a number«. 
 
-Anders als man nach dieser Diskussion vielleicht denke könnte, hat eine Division durch Null
+Anders als man nach dieser Diskussion vielleicht denken könnte, hat eine Division durch Null
 nicht das Ergebnis `inf`. Vielmehr gibt es einen `ZeroDivisionError`.
 ```{code-cell} python
 ---
@@ -483,7 +483,7 @@ tags: [raises-exception]
 ---
 1.5/0
 ```
-Hierbei handelt es sich um eine so genannte Ausnahme oder Englisch *exception*, die man geeignet
+Hierbei handelt es sich um eine sogenannte Ausnahme oder Englisch *exception*, die man geeignet
 behandeln kann, wie wir später noch sehen werden.
 
 (mathfunc)=
@@ -532,7 +532,7 @@ julia> exp(2)
 
 Wesentlich komplizierter ist das Vorgehen in Python allerdings auch nicht. Man
 muss nur daran denken, zunächst das Modul {mod}`math`, das Bestandteil der
-Python-Standardbibliothek ist zu laden.
+Python-Standardbibliothek ist, zu laden.
 ```{code-cell} python
 import math
 math.exp(2)
@@ -553,21 +553,21 @@ int main(void) {
 }
 ```
 Hier entspricht die hervorgehobene Zeile dem `import`-Befehl in Python. Zudem muss
-man beim Kompilieren, also der Übersetzung des Programms in maschinenlesbaren Code
-mit `-lm` noch die Mathematikbibliothek hinzuzulinken.
+man beim Kompilieren, also der Übersetzung des Programms in maschinenlesbaren Code,
+mit `-lm` noch die Mathematikbibliothek hinzulinken.
 ```{code-block} bash
 $ cc -o bsp_exp bsp_exp.c -lm
 $ ./bsp_exp
 Die Exponentialfunktion von 2.000000 ist 7.389056
 ```
 In der ersten Zeile wird mit `-o bsp_exp` festgelegt, dass die Ausgabedatei
-den Namen `bsp_exp` heißen soll. Diese wird in der zweiten Zeile ausgeführt
+den Namen `bsp_exp` tragen soll. Diese wird in der zweiten Zeile ausgeführt
 und wir erhalten in der dritten Zeile die erwartete Ausgabe.
 
 ````{admonition} Weiterführendes (rechts aufklappen)
 :class: toggle
 Nach der Kompilierung des obigen C-Programms entsteht als Zwischenprodukt
-ein so genanntes Assembler-Programm, das schon sehr maschinennah ist und
+ein sogenanntes Assembler-Programm, das schon sehr maschinennah ist und
 von einem Assembler in den von einem Computer les- und ausführbaren
 Maschinencode umgewandelt wird.
 ```{code-block}
@@ -621,9 +621,9 @@ Maschinencode umgewandelt wird.
 
 Kommen wir nach diesem Ausflug in andere Programmiersprachen zurück zum Import von
 Funktionen aus dem {mod}`math`-Modul der Python-Standardbibliothek. Die obige Form
-des Imports ist nur eine von mehrere möglichen Varianten, die Vor- und Nachteile haben.
+des Imports ist nur eine von mehreren möglichen Varianten, die Vor- und Nachteile haben.
 
-In der ersten Variante, die wir weiter oben verwendet haben, wird das Modul, hier `math`
+In der ersten Variante, die wir weiter oben verwendet haben, wird das Modul, hier `math`,
 dem eigenen Code bekannt gemacht. Dies geschieht in unserem Beispiel mit `import math`.
 Der Nachteil hiervon ist, dass man jedes Mal, wenn man sich auf ein Objekt aus dem Modul
 beziehen will, den Modulnamen voranstellen muss. Deswegen mussten wir `math.exp` schreiben.
@@ -639,7 +639,7 @@ sin(0.5)**2+cos(0.5)**2
 ```
 
 Schließlich gibt es noch die Möglichkeit,  sämtliche Objekte eines Moduls auf einmal
-einbinden
+einzubinden
 ```{code-cell} python
 from math import *
 log(10)
@@ -653,7 +653,7 @@ Abschnitt noch begegnen.
 
 Jetzt wollen wir uns aber zunächst einen Überblick über die Funktionalität verschaffen,
 die uns das {mod}`math`-Modul zur Verfügung stellt. Nachdem wir das Modul schon weiter
-oben importiert haben, können wir uns eine Hilfetext ausgeben lassen, der alle definierten
+oben importiert haben, können wir uns einen Hilfetext ausgeben lassen, der alle definierten
 Funktionen und Konstanten zusammen mit einem erläuternden Text aufführt. Wir werden im Folgenden
 einige Aspekte diskutieren. Zuvor können Sie sich aber gerne anhand des Hilfetextes einen
 ersten Überblick über die Möglichkeiten verschaffen, die das {mod}`math`-Modul bietet.
@@ -670,7 +670,7 @@ help(math)
 Zunächst stellen wir fest, dass die wichtigsten Funktionsklassen wie
 trigonometrische und hyperbolische Funktionen sowie ihre Inversen, Logarithmen
 und die Exponentialfunktion vorhanden sind. Hinzu kommt noch eine kleine Zahl
-speziellere Funktionen wie die Gamma- oder die Fehlerfunktion. Für andere
+speziellerer Funktionen wie die Gamma- oder die Fehlerfunktion. Für andere
 spezielle Funktionen, beispielsweise Besselfunktionen, steht die numerische Bibliothek
 {program}`SciPy` zur Verfügung.
 
@@ -691,10 +691,10 @@ als [fundamentalere Zahl](https://tauday.com/tau-manifesto) angesehen wird.
 Wie man sieht, liefert das Argument in Grad nicht das vielleicht erwartete
 Ergebnis `1`.  Anders ist dies, wenn man das Argument im Bogenmaß einsetzt. In
 diesem Beispiel haben wir übrigens auch ausgenutzt, dass das {mod}`math`-Modul
-einige konstanten definiert, unter anderem eben die Kreiszahl π und die
+einige Konstanten definiert, unter anderem eben die Kreiszahl π und die
 eulersche Zahl e.
 
-Die Umrechnung zwischen Bogenmaß und Grad kann explizit mit einem Faktor `180/π`
+Die Umrechnung zwischen Bogenmaß und Grad kann man explizit mit einem Faktor `180/π`
 vornehmen oder die Funktionen {func}`degrees` und {func}`radians` heranziehen.
 Letzteres kann für die Lesbarkeit hilfreich sein. Damit können wir unser obiges
 Beispiel für Argumente in Grad anpassen.
@@ -743,7 +743,7 @@ y = 1
 atan(y/x)
 ```
 Hier kommt es überhaupt nicht zur Berechnung des Arkustangens, da schon die Division
-fehlschlägt. Das andere Probleme besteht darin, dass man nicht zwischen einem Punkt
+fehlschlägt. Das andere Problem besteht darin, dass man nicht zwischen einem Punkt
 und dem am Ursprung gespiegelten Punkt unterscheiden kann.
 ```{code-cell} python
 x = -1
@@ -759,7 +759,7 @@ from math import atan2
 help(atan2)
 ```
 Wichtig ist hier, dass das erste Argument der Zahl entspricht, die normalerweise im Zähler
-des Bruches stehen würde, bei uns also `y`. Unsere Beispiel würde dann folgendermaßen 
+des Bruches stehen würde, bei uns also `y`. Unser Beispiel würde dann folgendermaßen 
 aussehen:
 ```{code-cell} python
 x = 0
@@ -786,7 +786,7 @@ x = 1
 y = 2
 sqrt(x**2 + y**2), hypot(x, y)
 ```
-Der Name dieser Funktion erklärt sich daraus, dass hier die Länge der Hypothenuse
+Der Name dieser Funktion erklärt sich daraus, dass hier die Länge der Hypotenuse
 berechnet wird. Verwandt hiermit ist die {func}`dist`-Funktion, die den Abstand
 zweier Punkte berechnet. Sowohl {func}`dist` als auch {func}`hypot` funktionieren
 auch in mehr als zwei Dimensionen.
@@ -803,10 +803,10 @@ erfordert mindestens Python 3.8.
 
 Eine weitere wichtige Klasse von Funktionen, die vom {mod}`math`-Modul zur Verfügung
 gestellt werden, sind die Logarithmen und die Exponentialfunktion. Hier muss man 
-vor allem zwischen dem natürlichen Logarithmus, der häufig als „ln‟ geschrieben wird,
+vor allem zwischen dem natürlichen Logarithmus, der häufig als „ln“ geschrieben wird,
 und dem Zehner- oder dekadischen Logarithmus unterscheiden. In Python wird der natürliche
 Logarithmus mit Hilfe der {func}`log`-Funktion berechnet und für den dekadischen Logarithmus
-gibt es die {func}`log10`-Funktion. Die gleiche Namensbezeichnungen werden zum Beispiel
+gibt es die {func}`log10`-Funktion. Die gleichen Namensbezeichnungen werden zum Beispiel
 in C, Fortran und Julia verwendet.
 ```{code-cell} python
 from math import e, log, log10
@@ -847,7 +847,7 @@ exp(x)-1, expm1(x)
 ```
 Mit Hilfe der führenden Terme der zugehörigen Taylorreihe wird deutlich, dass das Resultat
 der {func}`expm1`-Funktion das richtige ist. Die weiteren Terme sind zu klein, um einen
-Unterschied zu machen, und da sie positiv sind, würden Sie den Abstand zum Resultat der
+Unterschied zu machen, und da sie positiv sind, würden sie den Abstand zum Resultat der
 {func}`exp`-Funktion ohnehin nur weiter vergrößern.
 ```{code-cell} python
 x = 0.00001
@@ -856,7 +856,7 @@ x + x**2/2 + x**3/6
 
 In {numref}`fig:expm1` ist der Unterschied der beiden Berechnungsweisen als Funktion von x
 zu sehen. Die durchgezogene Linie ist mit der {func}`expm1`-Funktion berechnet. Sie läuft
-in korrekter Weise gegen den Grenzwerten, was man in dieser Auftragung daran sieht, dass
+in korrekter Weise gegen den Grenzwert, was man in dieser Auftragung daran sieht, dass
 die Abweichung $f(x)-1$ vom Grenzwert gegen Null geht. Die blauen Punkte sind dagegen mit
 der {func}`exp`-Funktion berechnet. Hier sieht man deutliche Abweichungen unterhalb von
 $x \lesssim 10^{-8}$, die in der Praxis das gesuchte Ergebnis unter Umständen entscheidend
@@ -878,7 +878,7 @@ from math import log1p
 x = 1e-5
 log(1+x), log1p(x)
 ```
-Auch hier kann man sich durch Auswertung der führenden Term der Taylorreihe von
+Auch hier kann man sich durch Auswertung der führenden Terme der Taylorreihe von
 
 $$\log(1+x) = \sum_{n=1}^\infty\frac{(-1)^{n+1}x^n}{n}$$
 
@@ -892,7 +892,7 @@ x - x**2/2 + x**3/3
 ## Komplexe Zahlen
 
 Neben reellen Zahlen benötigt man immer wieder auch komplexe Zahlen. Dabei
-erzeugt man einen Imaginärteil durch Anhängen des Buchstabens `j` oder `J`, das
+erzeugt man einen Imaginärteil durch Anhängen des Buchstabens `j` oder `J`, den
 Ingenieure häufig statt des in der Mathematik und Physik üblichen `i` verwenden.
 
 ```{code-cell} python
@@ -1025,8 +1025,8 @@ print(f'komplexe Exponentialfunktion: {cmath.exp(0.25j*math.pi)}')
 Bei dieser Art des Imports ist durch die Notwendigkeit, das Modul anzugeben,
 immer klar, um welche Funktion es sich handelt.
 
-Eine andere Möglichkeit wäre ein Umbenennung von einer der beiden Funktionen,
-wobei der Name nicht zwingend `cexp` sein müsste..
+Eine andere Möglichkeit wäre eine Umbenennung von einer der beiden Funktionen,
+wobei der Name nicht zwingend `cexp` sein müsste.
 ```{code-cell} python
 from math import exp, pi
 from cmath import exp as cexp
@@ -1036,7 +1036,7 @@ print(f'komplexe Exponentialfunktion: {cexp(0.25j*math.pi)}')
 
 ```{admonition} Frage
 Welche Funktion wird verwendet, wenn man nacheinander die Funktion
-{func}`exp` aus dem Modul {mod}`math` und aus dem Modul {mod}`cmath` importiert
+{func}`exp` aus dem Modul {mod}`math` und aus dem Modul {mod}`cmath` importiert,
 ohne wie im vorigen Beispiel eine Umbenennung durchzuführen? Probieren Sie es
 einfach mal aus.
 ```
@@ -1098,7 +1098,7 @@ der noch nicht einmal Umlaute kennt, den ISO-8859-1-Standard, der diesen
 Mangel behebt, aber dennoch im Umfang sehr beschränkt ist, bis hin zum
 Unicode-Standard, der mehr als hunderttausend Zeichen umfasst. Für den
 Unicode-Standard gibt es wiederum verschiedene Codierungen, insbesondere die in
-der westlichen Welt sinnvolle UTF-8-Kodierung. Etwas mehr Details zu diesem
+der westlichen Welt sinnvolle UTF-8-Codierung. Etwas mehr Details zu diesem
 Thema sind im {numref}`appendixunicode` zu finden. 
 
 ````{margin}
@@ -1112,7 +1112,7 @@ Die systematische Unterstützung des Unicode-Standards durch Python impliziert,
 dass Buchstaben in Bezeichnern alle Zeichen sein können, die im
 Unicode-Standard als Buchstaben angesehen werden, also neben Umlauten zum
 Beispiel auch griechische Zeichen. Ob es wirklich sinnvoll ist, Buchstaben von
-außerhalb des Bereiche `A-Z` und `a-z` zu verwenden, sollte man sich im
+außerhalb des Bereichs `A-Z` und `a-z` zu verwenden, sollte man sich im
 Einzelfall gut überlegen. Man muss sich nur vor Augen halten, was es für Folgen
 hätte, wenn man ein Programm analysieren müsste, das unter Verwendung von
 chinesischen Schriftzeichen geschrieben wurde. Auch wenn das folgende Beispiel
@@ -1151,7 +1151,7 @@ aussagekräftige Bezeichner zu verwenden, auch wenn diese im Allgemeinen etwas
 länger ausfallen. Dabei kann es sinnvoll sein, einen Bezeichner aus mehreren
 Wörtern zusammenzusetzen. Um die einzelnen Bestandteile erkennen zu können,
 sind verschiedene Varianten üblich. Man kann zur Trennung einen Unterstrich
-verwenden, z.B. `sortiere_liste`. Alternativ kann man neue Worte mit einem
+verwenden, z.B. `sortiere_liste`. Alternativ kann man neue Wörter mit einem
 Großbuchstaben beginnen, wobei der erste Buchstabe des Bezeichners groß oder
 klein geschrieben werden kann, z.B. `sortiereListe` oder `SortiereListe`.
 Im ersten Fall spricht man von *mixedCase*, im zweiten Fall von *CamelCase*, da
@@ -1179,7 +1179,7 @@ for nr, kw in enumerate(kwlist):
 :class: warning
 Da griechische Buchstaben in der Physik relativ häufig sind, ist 
 insbesondere darauf zu achten, dass `lambda` reserviert ist. Der Grund hierfür
-liegt darin, dass Python so genannte Lambdafunktionen zur Verfügung stellt, die
+liegt darin, dass Python sogenannte Lambda-Funktionen zur Verfügung stellt, die
 wir im {numref}`lambdafunktionen` diskutieren werden.
 ```
 
@@ -1200,7 +1200,7 @@ der rechten Seite des Gleichheitszeichens ausgewertet. Zu diesem Zeitpunkt hat
 Wert wird anschließend der Variablen `x` zugewiesen, die nun den Wert 2 besitzt.
 Die Zuweisung ist also eher als `x+1` → `x` zu verstehen.
 
-Sich die zeitliche Abfolge von Zuweisungen klar zu machen, ist zum Beispiel wichtig,
+Sich die zeitliche Abfolge von Zuweisungen klarzumachen, ist zum Beispiel wichtig,
 wenn man zwei Werte vertauschen möchte. Im folgenden Beispiel weisen wir der Variable
 `x` den Wert 1 zu und der Variable `y` den Wert 2. Wir möchten die beiden Werte nun
 vertauschen, so dass `x` den Wert 2 bekommt und `y` den Wert 1. Das soll unabhängig
@@ -1241,8 +1241,8 @@ y = 2
 x, y = y, x
 print(x, y)
 ```
-Dies Lösung vermeidet die Einführung einer weiteren Variablen und erfordert auch keine
-drei Zeile Code, deren Funktion man erst analysieren muss. Vielmehr stellt die dritte
+Diese Lösung vermeidet die Einführung einer weiteren Variablen und erfordert auch keine
+drei Zeilen Code, deren Funktion man erst analysieren muss. Vielmehr stellt die dritte
 Zeile sehr kompakt dar, was passiert. Genau genommen wird hier ein aus zwei Variablen
 bestehendes Tupel einem anderen Tupel zugewiesen. Dies geschieht parallel, so dass es
 zu keiner unerwünschten Überschreibung wie zuvor kommen kann. Ein Tupel ist ein
@@ -1259,7 +1259,7 @@ Personen das Lesen des Codes zu erleichtern.
 
 Eine weitere Empfehlung lautet, eine Zeilenlänge von 79 Zeichen nicht zu
 überschreiten, auch wenn diese Vorgabe in Zeiten großer Bildschirme nicht mehr
-ganz so streng gesehen wird Bei überlangen Zeilen kann man mit einem Backslash
+ganz so streng gesehen wird. Bei überlangen Zeilen kann man mit einem Backslash
 (``\``) am Zeilenende eine Fortsetzungszeile erzeugen. In gewissen Fällen erkennt der
 Python-Interpreter, dass eine Fortsetzungszeile folgen muss, so dass dann der
 Backslash entfallen kann. Dies ist insbesondere der Fall, wenn in einer Zeile
@@ -1292,8 +1292,8 @@ zugehörigen schließenden Klammer liest.
 
 Im {numref}`vorschau` hatten wir schon gesehen, dass man den Ablauf eines
 Programms in Abhängigkeit davon beeinflussen kann, ob eine bestimmte Bedingung
-erfüllt ist oder nicht. In diesem Zusammenhang spielen Wahrheitswerte oder so
-genannte boolesche Variable eine Rolle.
+erfüllt ist oder nicht. In diesem Zusammenhang spielen Wahrheitswerte oder
+sogenannte boolesche Variablen eine Rolle.
 
 Mit einem Wahrheitswert kann die Gültigkeit einer Aussage mit »wahr« oder
 »falsch« spezifiziert werden.  Mögliche Werte in Python sind entsprechend
@@ -1323,14 +1323,14 @@ Wahrheitswert `True` haben.
 y = False
 x and y
 ```
-Die `or`-Operation ergibt `True` wenn mindestens einer der beiden beteiligten Ausdrücke
+Die `or`-Operation ergibt `True`, wenn mindestens einer der beiden beteiligten Ausdrücke
 den Wahrheitswert `True` hat. Diese Operation muss vom exklusiven Oder unterschieden werden,
 das nur `True` ergibt, wenn genau einer der beiden Wahrheitswerte gleich `True` ist.
 ```{code-cell} python
 x or y
 ```
 
-Logische Ausdrücke werden in Python von links nach rechts ausgewertet und zwar
+Logische Ausdrücke werden in Python von links nach rechts ausgewertet, und zwar
 nur so weit, wie es für die Entscheidung über den Wahrheitswert erforderlich ist.
 Dies wird in dem folgenden Beispiel illustriert. Im ersten Fall steht das Ergebnis der
 `or`-Verknüpfung schon dadurch fest, dass `x` gleich `True` ist, so dass die Division
@@ -1388,7 +1388,7 @@ Ein beliebter Fehler besteht darin, beim Test auf Gleichheit nur eines
 statt zwei Gleichheitszeichen zu verwenden.
 ```
 
-In Python kann man Vergleichsoperation auch verketten wie das folgende Beispiel zeigt.
+In Python kann man Vergleichsoperationen auch verketten, wie das folgende Beispiel zeigt.
 ```{code-cell} python
 for n in range(10):
     if 2 <= n <= 5:
@@ -1413,7 +1413,7 @@ eps = 1e-12
 abs(x-y) < eps
 ```
 In diesem Zusammenhang kann auch die Funktion {func}`isclose` aus dem {mod}`math`-Modul
-hilfreich sein, das sowohl absolute als auch relative Abweichungen berücksichtigen kann.
+hilfreich sein, die sowohl absolute als auch relative Abweichungen berücksichtigen kann.
 ```{code-cell} python
 ---
 tags: ["output_scroll"]
@@ -1428,7 +1428,7 @@ help(math.isclose)
 
 Wenn man ein Programm ausführt, möchte man in den meisten Fällen eine Ausgabe
 haben, die im einfachsten Fall auf dem Bildschirm erfolgen kann. In den
-Codezellen eines Jupyter Notebooks, wie wir sie in diesem Manuskript verwenden,
+Codezellen eines Jupyter-Notebooks, wie wir sie in diesem Manuskript verwenden,
 kann man am Ende der Zelle einfach eine Variable oder einen Ausdruck
 hinschreiben. Dieser wird ausgewertet und das Ergebnis ausgegeben. Dabei
 handelt es sich zwar um eine bequeme Art der Ausgabe, die aber in Python im
@@ -1447,7 +1447,7 @@ man unter Umständen in der Lage sein, die Zahl der Nachkommastellen festzulegen
 eine Exponentialschreibweise zu wählen.
 
 Die Möglichkeit, das Format der Ausgabe festzulegen, ist zumindest in allen für
-das wissenschaftliche Arbeiten relevanten Programmiersprache gegeben. Die
+das wissenschaftliche Arbeiten relevanten Programmiersprachen gegeben. Die
 Beschreibung des Formats funktioniert typischerweise mit Hilfe eines *format
 strings*, der in den verschiedenen Programmiersprachen ähnlich aufgebaut ist,
 auch wenn es im Detail durchaus Unterschiede geben kann. Wie die auszugebenden
@@ -1465,16 +1465,16 @@ y = 3.14159
 print(x**2)
 print(x, y)
 ```
-Die Zeile 3, die zur ersten Ausgabezeile führt, zeigt, dass in er
+Die Zeile 3, die zur ersten Ausgabezeile führt, zeigt, dass man in der
 {func}`print`-Funktion nicht nur Variablen angeben kann, sondern auch ganze
 Ausdrücke, wie hier das Quadrat der Variablen `x`. Daneben ist es möglich,
-mehrere Variable gleichzeitig auszugeben. Dazu werden diese im Argument der
+mehrere Variablen gleichzeitig auszugeben. Dazu werden diese im Argument der
 {func}`print`-Funktion durch ein Komma getrennt. Das Leerzeichen nach dem Komma
 ist für Python nicht relevant, verbessert aber die Lesbarkeit des Codes und ist
 daher üblich. Auf jeden Fall wird Python in der Ausgabe zwischen den Werten der
 beiden Variablen immer ein Leerzeichen setzen.
 
-Um die Bedeutung der ausgegebenen Wert anzudeuten, möchte man häufig gerne noch
+Um die Bedeutung der ausgegebenen Werte anzudeuten, möchte man häufig gerne noch
 einen Text ausgeben. Im einfachsten Fall kann man diesen Text einfach als
 weiteres Argument der {func}`print`-Funktion in Form einer Zeichenkette
 angeben. Zeichenketten werden wir erst im {numref}`strings` genauer besprechen.
@@ -1497,13 +1497,13 @@ print(f"Näherung für π/3: {y/3:.5f}")
 Bevor wir das Vorgehen bei der Formatierung in Python systematischer
 diskutieren, sehen wir uns zunächst das Argument der {func}`print`-Funktion in
 diesem Beispiel genauer an. Durch die Anführungszeichen wird die Zeichenkette
-begrenzt die ausgegeben wird. Um diese Zeichenkette als f-String zu kennzeichnen,
+begrenzt, die ausgegeben wird. Um diese Zeichenkette als f-String zu kennzeichnen,
 muss ein `f` vorangestellt werden. Die eigentliche Zeichenkette enthält zum einen
 einfach Text, wobei wir an dem griechischen Buchstaben sehen, dass wir im Prinzip
-beliebige Unicodezeichen in UTF-8-Kodierung angeben können.
+beliebige Unicodezeichen in UTF-8-Codierung angeben können.
 
 Daneben enthält die Zeichenkette noch einen Teil, der durch geschweifte Klammern
-gekennzeichnet ist, und der eine von Python auszuwertenden Ausdruck sowie eine
+gekennzeichnet ist, und der einen von Python auszuwertenden Ausdruck sowie eine
 Formatierungsangabe enthält, die durch einen Doppelpunkt voneinander getrennt sind.
 Der *format string* lautet hier also `.5f` und gibt mit Hilfe des Buchstabens `f`,
 der für *float* steht, an, dass eine Gleitkommadarstellung gewünscht wird. Die `5`
@@ -1536,8 +1536,8 @@ print(f"{myvar= }")
 print(f"{myvar=}")
 ```
 In diesem Beispiel wird deutlich, dass man die Ausgabe von Leerzeichen um das
-Gleichheitszeichen herum leicht beeinflussen kann. Für ältere Pythonversionen
-müsste man stattdessen den Variablennamen de facto zweimal angeben.
+Gleichheitszeichen herum leicht beeinflussen kann. Früher musste man stattdessen den
+Variablennamen de facto zweimal angeben.
 ```{code-cell} python
 print(f"myvar = {myvar}")
 ```
@@ -1565,7 +1565,7 @@ Bleibt dann noch Platz, so wird dieser durch Leerzeichen aufgefüllt. Von
 der gesamten Feldbreite durch einen Punkt abgetrennt wird die Zahl der
 Nachkommastellen angegeben. In unserem Fall benötigt der Wert von `x` eine
 Vorkommastelle und drei Nachkommastellen. Zusammen mit dem Dezimalpunkt macht
-dies fünf Zeichen, so dass sich noch ein Leerzeichen ergibt. Das abschließend
+dies fünf Zeichen, so dass sich noch ein Leerzeichen ergibt. Das abschließende
 `f` gibt an, dass der Wert von `x` als Gleitkommazahl ausgegeben werden soll,
 also nicht in Exponentialschreibweise.
 
@@ -1586,7 +1586,7 @@ Bei der Ausrichtung von Zahlen ist auch das Vorzeichen relevant. Hierbei kann
 man angeben, wie bei einer positiven Zahl verfahren wird. Durch Eingabe eines
 Pluszeichens, eines Leerzeichens oder eines Minuszeichens in der
 Formatierungsangabe wird für positive Zahlen ein Plus, ein Leerzeichen bzw. gar
-nichts ausgegeben wie die folgenden Beispiele zeigen.
+nichts ausgegeben, wie die folgenden Beispiele zeigen.
 ```{code-cell} python
 print(f"|{x:+4.2f}|")
 print(f"|{-x:+4.2f}|")

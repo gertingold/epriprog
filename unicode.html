@@ -16,83 +16,83 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-
-  
-  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
-    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="_static/basic.css?v=9d506d31" />
   
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="_static/documentation_options.js?v=91fba89f"></script>
     <script src="_static/doctools.js?v=9a2dae69"></script>
     <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="_static/copybutton.js?v=f281be69"></script>
-    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
-    <script>let toggleHintShow = 'Click to show';</script>
-    <script>let toggleHintHide = 'Click to hide';</script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Klicken zum Anzeigen';</script>
+    <script>let toggleHintHide = 'Klicken zum Ausblenden';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
     <script src="_static/translations.js?v=79cc9f76"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'unicode';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Stichwortverzeichnis" href="genindex.html" />
     <link rel="search" title="Suche" href="search.html" />
     <link rel="prev" title="11. Anhang: 64-Bit-Gleitkommazahlen nach IEEE-Standard 754" href="floats.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="de"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
   </head>
+  <body data-default-mode="">
   
   
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Zum Hauptinhalt springen</a></div>
 
-  
-  
-  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
-    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
+    <i class="fa-solid fa-arrow-up"></i>Zurück zum Anfang</button>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="search.html"
       method="get">
@@ -100,7 +100,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -108,15 +107,59 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
-  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Versionswarnung"></aside>
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Website-Navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="Auf dieser Seite">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
     </header>
   
 
@@ -125,7 +168,8 @@
       
       
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -155,15 +199,11 @@
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Suche</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         <ul class="current nav bd-sidenav">
@@ -187,9 +227,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -272,7 +317,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Vollbildmodus"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -286,25 +331,17 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Farbmodus" data-bs-title="Farbmodus"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Hell"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dunkel"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Systemeinstellungen"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -326,9 +363,9 @@ document.write(`
                 <h2> Inhalt </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#kodierung-von-schriftzeichen">12.1. Kodierung von Schriftzeichen</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#utf-8-kodierung">12.2. UTF-8-Kodierung</a></li>
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#codierung-von-schriftzeichen">12.1. Codierung von Schriftzeichen</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#utf-8-codierung">12.2. UTF-8-Codierung</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ausgewahlte-codeseiten-aus-dem-unicode-standard">12.3. Ausgewählte Codeseiten aus dem Unicode-Standard</a></li>
 </ul>
             </nav>
@@ -343,8 +380,8 @@ document.write(`
                   
   <section class="tex2jax_ignore mathjax_ignore" id="anhang-unicode">
 <span id="appendixunicode"></span><h1><span class="section-number">12. </span>Anhang: Unicode<a class="headerlink" href="#anhang-unicode" title="Link to this heading">#</a></h1>
-<section id="kodierung-von-schriftzeichen">
-<h2><span class="section-number">12.1. </span>Kodierung von Schriftzeichen<a class="headerlink" href="#kodierung-von-schriftzeichen" title="Link to this heading">#</a></h2>
+<section id="codierung-von-schriftzeichen">
+<h2><span class="section-number">12.1. </span>Codierung von Schriftzeichen<a class="headerlink" href="#codierung-von-schriftzeichen" title="Link to this heading">#</a></h2>
 <p>Auch Schriftzeichen müssen im Computer binär kodiert werden. Zwar sind schon
 bei Zahlen verschiedene Codierungsarten denkbar, aber grundlegende Aspekte des
 Codes ergeben sich durch die Verwendung des Dualsystems in natürlicher Weise.
@@ -352,13 +389,13 @@ Bei Schriftzeichen ist dies dagegen überhaupt nicht der Fall, schon gar nicht,
 wenn man sich von der angelsächsischen Sicht löst. Schon im europäischen
 Sprachraum treten Modifikationen des lateinischen Alphabets mit Akzenten und
 Umlauten auf, und natürlich gibt es weltweit eine Vielzahl von Schriftsystemen,
-die in Gebrauch sind oder im Gebrauch waren, so dass eine konsistente Kodierung
+die in Gebrauch sind oder im Gebrauch waren, so dass eine konsistente Codierung
 über alle Grenzen hinweg eine große Herausforderung darstellt.</p>
-<p>Historisch mussten die ersten Kodierungen von Schriftzeichen zur maschinellen
+<p>Historisch mussten die ersten Codierungen von Schriftzeichen zur maschinellen
 Verarbeitung zudem auf die mechanische Stabilität von Lochkarten, wie die in
 <a class="reference internal" href="#fig-lochkarte"><span class="std std-numref">Abb. 12.1</span></a> gezeigte aus den späten 70er Jahren des letzten
 Jahrhunderts, Rücksicht nehmen. Entsprechend wurden im Lauf der Zeit eine
-Vielzahl unterschiedlicher Kodierungen entwickelt <a class="footnote-reference brackets" href="#haralambous" id="id1" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a>, die durch
+Vielzahl unterschiedlicher Codierungen entwickelt <a class="footnote-reference brackets" href="#haralambous" id="id1" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a>, die durch
 Inkompatibilitäten den Informationsaustausch erschwerten. Erst in jüngerer Zeit
 setzt sich mit Unicode ein umfassender Standard weitgehend durch, der auch in
 Python seit der Version 3 konsequent unterstützt wird.</p>
@@ -367,14 +404,14 @@ Python seit der Version 3 konsequent unterstützt wird.</p>
 </a>
 <figcaption>
 <p><span class="caption-number">Abb. 12.1 </span><span class="caption-text">Lochkarte in einer auf der Codierung des Lochkartenlochermodells 026 von IBM
-basierenden Codierung von Control Data Cooperation. Die dargestellte Lochkarte
+basierenden Codierung von Control Data Corporation. Die dargestellte Lochkarte
 enthält eine Zeile aus einem Fortran-Programm mit dem Inhalt <code class="docutils literal notranslate"><span class="pre">˽˽˽30˽IZ(J)=IZ(J+1)</span></code>
 (Quelle: Gert-Ludwig Ingold).</span><a class="headerlink" href="#fig-lochkarte" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 <p>Bereits 1967 wurde der <em>American Standard Code for Information Interchange</em>
 (ASCII) als Standard veröffentlicht, der heute noch eine wichtige Rolle spielt.
-Auf Großrechnern waren damals aber auch andere Kodierungen in Gebrauch. Der
+Auf Großrechnern waren damals aber auch andere Codierungen in Gebrauch. Der
 ASCII ist ein 7-Bit-Code und kann somit 128 Zeichen darstellen, die in
 <a class="reference internal" href="#fig-unicode0000"><span class="std std-numref">Abb. 12.4</span></a> als Teil des Unicode-Standards gezeigt sind.  Die
 grau unterlegten Akronyme stellen Steuerzeichen dar, wobei SP ein Leerzeichen
@@ -448,68 +485,68 @@ eine Reihe von Steuerzeichen vertreten, unter anderem ein <code class="docutils 
 (NBSP) und ein <code class="docutils literal notranslate"><span class="pre">soft</span> <span class="pre">hyphen</span></code> (SHY). Der zu den Zeichen gehörige Code ergibt
 sich aus den letzten beiden Stellen des Unicode Codepoints, der an dem
 vorangestellten <code class="docutils literal notranslate"><span class="pre">U+</span></code> erkenntlich ist.  Beispielsweise wird das »ä« durch
-<code class="docutils literal notranslate"><span class="pre">0xEA</span></code> kodiert. Da das Eurozeichen in ISO-8859-1 nicht enthalten ist, ist
+<code class="docutils literal notranslate"><span class="pre">0xE4</span></code> kodiert. Da das Eurozeichen in ISO-8859-1 nicht enthalten ist, ist
 auch die Norm ISO-8859-15 von Bedeutung, die sich an 8 Stellen von ISO-8859-1
 unterscheidet.</p>
 <p>In neuerer Zeit hat der <a class="reference external" href="http://www.unicode.org/">Unicode-Standard</a> enorm an
 Bedeutung gewonnen, da er das Ziel hat, alle weltweit gebräuchlichen Zeichen zu
 kodieren. Hierzu gehören in neuerer Zeit beispielsweise auch
 <a class="reference external" href="https://www.unicode.org/charts/PDF/U1F600.pdf">Emoticons</a>. Die aktuelle
-<a class="reference external" href="http://www.unicode.org/versions/Unicode16.0.0/">Version 16.0</a> umfasst 154.998
+<a class="reference external" href="http://www.unicode.org/versions/Unicode18.0.0/">Version 18.0.0</a> umfasst 172.808
 Zeichen und bietet noch genügend Platz für Erweiterungen. Jedes Zeichen ist
-einem so genannten Codepoint zugeordnet, der Werte zwischen <code class="docutils literal notranslate"><span class="pre">0x00</span></code> und
-<code class="docutils literal notranslate"><span class="pre">0x10FFFF</span></code> annehmen kann. Da damit jedes Zeichen statt üblicherweise einem
-Byte nun drei Byte benötigen würde, werden die Unicode-Zeichen geschickt
-kodiert. Für westliche Sprachen ist die Kodierung UTF-8 besonders geeignet, da
+einem sogenannten Codepoint zugeordnet, der Werte zwischen <code class="docutils literal notranslate"><span class="pre">0x00</span></code> und
+<code class="docutils literal notranslate"><span class="pre">0x10FFFF</span></code> annehmen kann. Da damit jedes Zeichen statt üblicherweise eines
+Bytes nun drei Byte benötigen würde, werden die Unicode-Zeichen geschickt
+kodiert. Für westliche Sprachen ist die Codierung UTF-8 besonders geeignet, da
 die ASCII-Zeichen im Bereich <code class="docutils literal notranslate"><span class="pre">0x00</span></code> bis <code class="docutils literal notranslate"><span class="pre">0x7F</span></code> ihre Bedeutung beibehalten.
-Wir beschränken uns daher im Folgenden auf die Erklärung dieser Kodierung.</p>
+Wir beschränken uns daher im Folgenden auf die Erklärung dieser Codierung.</p>
 </section>
-<section id="utf-8-kodierung">
-<h2><span class="section-number">12.2. </span>UTF-8-Kodierung<a class="headerlink" href="#utf-8-kodierung" title="Link to this heading">#</a></h2>
+<section id="utf-8-codierung">
+<h2><span class="section-number">12.2. </span>UTF-8-Codierung<a class="headerlink" href="#utf-8-codierung" title="Link to this heading">#</a></h2>
 <p>Im Unicode-Standard ist jedes Zeichen zunächst einmal mit einer Nummer
 versehen, dem Unicode Codepoint, der in
 <a class="reference internal" href="#fig-unicode0000"><span class="std std-numref">Abb. 12.4</span></a>‒<a class="reference internal" href="#fig-unicode2200"><span class="std std-numref">Abb. 12.7</span></a> blau hinterlegt ist und mit
 <code class="docutils literal notranslate"><span class="pre">U+</span></code> beginnt. In dem darunter befindlichen grünen Feld ist die zugehörige
-UTF-8-Kodierung angegeben. Dabei kommen in diesen Beispielen 1-, 2- und
+UTF-8-Codierung angegeben. Dabei kommen in diesen Beispielen 1-, 2- und
 3-Byte-Werte vor. Im Allgemeinen können sogar 4 Bytes auftreten.</p>
-<p>Im Bereich <code class="docutils literal notranslate"><span class="pre">0x00</span></code> bis <code class="docutils literal notranslate"><span class="pre">0x7f</span></code> wird das letzte Byte des Codepoints
+<p>Im Bereich <code class="docutils literal notranslate"><span class="pre">0x00</span></code> bis <code class="docutils literal notranslate"><span class="pre">0x7F</span></code> wird das letzte Byte des Codepoints
 verwendet und auf diese Weise Übereinstimmung mit ASCII erreicht. Somit lassen
 sich in einer westlichen Sprache verfasste Texte weitestgehend unabhängig von
-der tatsächlichen Kodierung lesen. Außerdem wird die Mehrzahl der vorkommenden
+der tatsächlichen Codierung lesen. Außerdem wird die Mehrzahl der vorkommenden
 Zeichen platzsparend kodiert. Alle Zeichen, die in mehr als einem Byte kodiert
 sind, beginnen in UTF-8 mit einer <code class="docutils literal notranslate"><span class="pre">1</span></code>.</p>
-<p>Im Bereich <code class="docutils literal notranslate"><span class="pre">0x0080</span></code> bis <code class="docutils literal notranslate"><span class="pre">0x07FF</span></code> werden zwei Bytes zur Kodierung verwendet.
-Die elf relevanten Bytes aus dem Unicode-Codepoint werden dabei wie in
+<p>Im Bereich <code class="docutils literal notranslate"><span class="pre">0x0080</span></code> bis <code class="docutils literal notranslate"><span class="pre">0x07FF</span></code> werden zwei Bytes zur Codierung verwendet.
+Die elf relevanten Bits aus dem Unicode-Codepoint werden dabei wie in
 <a class="reference internal" href="#fig-utf8-2byte"><span class="std std-numref">Abb. 12.2</span></a> gezeigt auf die zwei Bytes verteilt. Man kann dieses
 Übersetzungsschema natürlich auch umgekehrt anwenden, nachdem man festgestellt
-hat, dass der UTF-8-Code mit <code class="docutils literal notranslate"><span class="pre">0xC</span></code> beginnt.</p>
+hat, dass der UTF-8-Code mit <code class="docutils literal notranslate"><span class="pre">0xC</span></code> (oder <code class="docutils literal notranslate"><span class="pre">0xD</span></code>) beginnt.</p>
 <figure class="align-default" id="fig-utf8-2byte">
 <a class="reference internal image-reference" href="_images/utf8_2.png"><img alt="_images/utf8_2.png" src="_images/utf8_2.png" style="height: 3cm;" />
 </a>
 <figcaption>
-<p><span class="caption-number">Abb. 12.2 </span><span class="caption-text">Übersetzung des Unicodezeichens »é«in die UTF-8-Kodierung, die zwei Bytes
+<p><span class="caption-number">Abb. 12.2 </span><span class="caption-text">Übersetzung des Unicodezeichens »é« in die UTF-8-Codierung, die zwei Bytes
 benötigt. Dabei wird der Codepoint <code class="docutils literal notranslate"><span class="pre">0xE9</span></code> nach dem gezeigten Schema auf
 den UTF-8-Code <code class="docutils literal notranslate"><span class="pre">0xC3A9</span></code> abgebildet.</span><a class="headerlink" href="#fig-utf8-2byte" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 <div class="admonition-frage admonition">
 <p class="admonition-title">Frage</p>
-<p>Was würde ein Programm, das von einer Latin-1-Kodierung ausgeht, im Fall des
-in <a class="reference internal" href="#fig-utf8-2byte"><span class="std std-numref">Abb. 12.2</span></a> gezeigten UTF-8-Codes <code class="docutils literal notranslate"><span class="pre">0xC3A9</span></code> anzeigen.</p>
+<p>Was würde ein Programm, das von einer Latin-1-Codierung ausgeht, im Fall des
+in <a class="reference internal" href="#fig-utf8-2byte"><span class="std std-numref">Abb. 12.2</span></a> gezeigten UTF-8-Codes <code class="docutils literal notranslate"><span class="pre">0xC3A9</span></code> anzeigen?</p>
 </div>
 <p>Beispiele von 2-Byte-Codes sind in den Codetabellen in
 <a class="reference internal" href="#fig-unicode0080"><span class="std std-numref">Abb. 12.5</span></a> und <a class="reference internal" href="#fig-unicode0380"><span class="std std-numref">Abb. 12.6</span></a> zu sehen. Dabei handelt
 es sich zum einen um die oberen 128 Zeichen der ISO-8859-1-Norm und zum anderen
 um griechische und koptische Zeichen im Unicode-Standard.</p>
 <p>Die in <a class="reference internal" href="#fig-unicode2200"><span class="std std-numref">Abb. 12.7</span></a> gezeigten mathematischen Symbole erfordern
-einen 3-Byte-Code, der sich wie in <a class="reference internal" href="#fig-unicode2200"><span class="std std-numref">Abb. 12.7</span></a> für das Zeichen
-»∞« gezeigt aus dem Unicode-Codepoint ergibt. In der UTF-8-Kodierung sind
+einen 3-Byte-Code, der sich wie in <a class="reference internal" href="#fig-utf8-3byte"><span class="std std-numref">Abb. 12.3</span></a> für das Zeichen
+»∞« gezeigt aus dem Unicode-Codepoint ergibt. In der UTF-8-Codierung sind
 3-Byte-Codes daran erkennbar, dass sie mit <code class="docutils literal notranslate"><span class="pre">0xE</span></code> beginnen.</p>
 <figure class="align-default" id="fig-utf8-3byte">
 <a class="reference internal image-reference" href="_images/utf8_3.png"><img alt="_images/utf8_3.png" src="_images/utf8_3.png" style="height: 3cm;" />
 </a>
 <figcaption>
-<p><span class="caption-number">Abb. 12.3 </span><span class="caption-text">Übersetzung des Unicodezeichens »∞« in die UTF-8-Kodierung, die drei Byte erfordert..</span><a class="headerlink" href="#fig-utf8-3byte" title="Link to this image">#</a></p>
+<p><span class="caption-number">Abb. 12.3 </span><span class="caption-text">Übersetzung des Unicodezeichens »∞« in die UTF-8-Codierung, die drei Byte erfordert.</span><a class="headerlink" href="#fig-utf8-3byte" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
 <p>Aus 4 Bytes bestehende Codes ergeben sich durch entsprechende Verallgemeinerung
@@ -520,7 +557,7 @@ mit <code class="docutils literal notranslate"><span class="pre">0xF</span></cod
 <h2><span class="section-number">12.3. </span>Ausgewählte Codeseiten aus dem Unicode-Standard<a class="headerlink" href="#ausgewahlte-codeseiten-aus-dem-unicode-standard" title="Link to this heading">#</a></h2>
 <p>Die im Folgenden abgebildeten exemplarischen Codeseiten geben einen kleinen Eindruck
 von der Vielfalt der vorhandenen Zeichen. Neben den im westlichen Sprachraum häufig
-verbreiten Zeichen, die in <a class="reference internal" href="#fig-unicode0000"><span class="std std-numref">Abb. 12.4</span></a> und <a class="reference internal" href="#fig-unicode0080"><span class="std std-numref">Abb. 12.5</span></a> gezeigt
+verbreiteten Zeichen, die in <a class="reference internal" href="#fig-unicode0000"><span class="std std-numref">Abb. 12.4</span></a> und <a class="reference internal" href="#fig-unicode0080"><span class="std std-numref">Abb. 12.5</span></a> gezeigt
 sind, werden als Beispiele in <a class="reference internal" href="#fig-unicode0380"><span class="std std-numref">Abb. 12.6</span></a> griechische und koptische Zeichen
 sowie in <a class="reference internal" href="#fig-unicode2200"><span class="std std-numref">Abb. 12.7</span></a> mathematische Symbole gezeigt. Einen vollständigen
 Überblick geben die <a class="reference external" href="http://www.unicode.org/charts/">Unicode Character Code Charts</a>.</p>
@@ -529,7 +566,7 @@ sowie in <a class="reference internal" href="#fig-unicode2200"><span class="std 
 </a>
 <figcaption>
 <p><span class="caption-number">Abb. 12.4 </span><span class="caption-text">Unicodezeichen im Bereich <a class="reference external" href="https://www.unicode.org/charts/PDF/U0000.pdf">0000‒007F</a>.
-Der Unicode Codepoint sowie die UTF-8-Kodierung sind für jedes Zeichen blau bzw. grün
+Der Unicode Codepoint sowie die UTF-8-Codierung sind für jedes Zeichen blau bzw. grün
 hinterlegt angegeben. Steuerzeichen sind grau hinterlegt.</span><a class="headerlink" href="#fig-unicode0000" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
@@ -538,7 +575,7 @@ hinterlegt angegeben. Steuerzeichen sind grau hinterlegt.</span><a class="header
 </a>
 <figcaption>
 <p><span class="caption-number">Abb. 12.5 </span><span class="caption-text">Unicodezeichen im Bereich <a class="reference external" href="https://www.unicode.org/charts/PDF/U0080.pdf">0080‒00FF</a>.
-Der Unicode Codepoint sowie die UTF-8-Kodierung sind für jedes Zeichen blau bzw. grün
+Der Unicode Codepoint sowie die UTF-8-Codierung sind für jedes Zeichen blau bzw. grün
 hinterlegt angegeben. Steuerzeichen sind grau hinterlegt.</span><a class="headerlink" href="#fig-unicode0080" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
@@ -547,7 +584,7 @@ hinterlegt angegeben. Steuerzeichen sind grau hinterlegt.</span><a class="header
 </a>
 <figcaption>
 <p><span class="caption-number">Abb. 12.6 </span><span class="caption-text">Unicodezeichen im Bereich <a class="reference external" href="https://www.unicode.org/charts/PDF/U0370.pdf">0380‒03FF</a>.
-Der Unicode Codepoint sowie die UTF-8-Kodierung sind für jedes Zeichen blau bzw. grün
+Der Unicode Codepoint sowie die UTF-8-Codierung sind für jedes Zeichen blau bzw. grün
 hinterlegt angegeben. Die grau hinterlegten Einträge sind derzeit nicht mit einem
 Zeichen belegt.</span><a class="headerlink" href="#fig-unicode0380" title="Link to this image">#</a></p>
 </figcaption>
@@ -557,7 +594,7 @@ Zeichen belegt.</span><a class="headerlink" href="#fig-unicode0380" title="Link 
 </a>
 <figcaption>
 <p><span class="caption-number">Abb. 12.7 </span><span class="caption-text">Unicodezeichen im Bereich <a class="reference external" href="https://www.unicode.org/charts/PDF/U2200.pdf">2200‒227F</a>.
-Der Unicode Codepoint sowie die UTF-8-Kodierung sind für jedes Zeichen blau bzw. grün
+Der Unicode Codepoint sowie die UTF-8-Codierung sind für jedes Zeichen blau bzw. grün
 hinterlegt angegeben.</span><a class="headerlink" href="#fig-unicode2200" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
@@ -604,7 +641,7 @@ gibt Y. Haralambous, <em>Fonts &amp; Encodings</em> (O’Reilly, 2007).</p>
 <div class="prev-next-area">
     <a class="left-prev"
        href="floats.html"
-       title="previous page">
+       title="Vorherige Seite">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">zurück</p>
@@ -618,17 +655,19 @@ gibt Y. Haralambous, <em>Fonts &amp; Encodings</em> (O’Reilly, 2007).</p>
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Inhalt
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#kodierung-von-schriftzeichen">12.1. Kodierung von Schriftzeichen</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#utf-8-kodierung">12.2. UTF-8-Kodierung</a></li>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#codierung-von-schriftzeichen">12.1. Codierung von Schriftzeichen</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#utf-8-codierung">12.2. UTF-8-Codierung</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ausgewahlte-codeseiten-aus-dem-unicode-standard">12.3. Ausgewählte Codeseiten aus dem Unicode-Standard</a></li>
 </ul>
   </nav></div>
@@ -654,7 +693,7 @@ Durch Gert-Ludwig Ingold
 
   <p class="copyright">
     
-      © Copyright CC-BY.
+      © Copyright CC-BY
       <br/>
     
   </p>
@@ -678,8 +717,8 @@ Durch Gert-Ludwig Ingold
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>

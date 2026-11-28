@@ -15,9 +15,9 @@ der noch weitere Gleitkommazahlenformate sowie deren arithmetische Verarbeitung
 definiert.
 
 Wie in der folgenden Abbildung zu sehen ist, besteht eine 64-Bit-Gleitkommazahl aus drei
-Anteilen: 1 Bit für das Vorzeichen, 11 Bits aus denen der Exponent bestimmt wird, sowie
-52 Bits aus denen sich die Mantisse ergibt. Im zweiten und dritten Segment steht das 
-höchstwertigste Bit (MSB – `most significant bit`) jeweils links und das niederwertigste 
+Anteilen: 1 Bit für das Vorzeichen, 11 Bits, aus denen der Exponent bestimmt wird, sowie
+52 Bits, aus denen sich die Mantisse ergibt. Im zweiten und dritten Segment steht das 
+höchstwertige Bit (MSB – `most significant bit`) jeweils links und das niederwertigste 
 Bit (LSB – `least significant bit`) rechts.
 
 ```{figure} images/ieee754/ieee754_64.png
@@ -33,7 +33,7 @@ verstehen ist und damit Werte zwischen $0$ und $2^{11}-1$ annehmen kann.
 
 Wir beginnen mit dem häufigsten Fall, dass E ungleich $0$ und ungleich
 $2^{11}-1$ ist, also einen Wert zwischen $1$ und $2^{11}-2$ besitzt.
-In diesem Fall liegt eine so genannte normalisierte Zahl vor, für die die 64
+In diesem Fall liegt eine sogenannte normalisierte Zahl vor, für die die 64
 Bits in folgender Weise zu interpretieren sind. Ist das Vorzeichenbit gleich 0,
 so handelt es sich um eine positive Zahl, andernfalls um eine negative Zahl. Um
 den tatsächlichen Exponenten zu erhalten, muss man von E den Wert
@@ -42,7 +42,7 @@ zwischen $2^{-1022}$ und $2^{1023}$ liegt. Die Mantisse ist als
 Nachkommaanteil im Binärsystem zu interpretieren, wobei implizit eine führende
 $1$ vor dem Komma steht. 
 
-Ein Beispiel soll diese Kodierung verdeutlichen. Konkret sehen wir uns die Zahl
+Ein Beispiel soll diese Codierung verdeutlichen. Konkret sehen wir uns die Zahl
 $-25{,}640625$ an, die wir mit Hilfe von Python in die gewünschte Codierung
 umrechnen lassen können. Anschließend werden wir uns umgekehrt überlegen, dass
 die Interpretation der Hexadezimaldarstellung tatsächlich die Ausgangszahl ergibt.
@@ -90,16 +90,16 @@ der Wert NaN (Not a Number).
 
 Hat der Exponent E seinen Minimalwert Null und ist zugleich die Mantisse T
 gleich Null, so liegt je nach Wert des Vorzeichenbits die Zahl 0 oder -0 vor.
-Ist dagegen die Mantisse T von Null verschieden, so hat man es mit einer so
-genannten denormalisierten Zahl zu tun. Denormalisierte Zahlen wurden
+Ist dagegen die Mantisse T von Null verschieden, so hat man es mit einer
+sogenannten denormalisierten Zahl zu tun. Denormalisierte Zahlen wurden
 eingeführt, weil der Minimalwert einer normalisierten 64-Bit-Gleitkommazahl
-betragsmäßig gleich $2^{-1022}\approx 2,225\cdot 10^{-308}$ ist. Zwischen
+betragsmäßig gleich $2^{-1022}\approx 2{,}225\cdot 10^{-308}$ ist. Zwischen
 dieser Zahl und Null existiert somit eine Lücke, die man im Rahmen der
 Möglichkeiten einer 64-Bit-Gleitkommazahl zu füllen versucht. Im Gegensatz zu
 normalisierten Zahlen, bei denen eine implizite Eins vor den Nachkommaanteil zu
 setzen war, steht bei denormalisierten Zahlen vor dem Komma eine Null. Da damit
 der sich aus dem Mantissenfeld ergebende Faktor kleiner als Eins ist, eröffnet
-sich die Möglichkeit Zahlen darzustellen, die kleiner als die kleinst mögliche
+sich die Möglichkeit, Zahlen darzustellen, die kleiner als die kleinstmögliche
 normalisierte Zahl sind. Allerdings geht dies auf Kosten der Anzahl
 signifikanter Ziffern, die bei denormalisierten Zahlen kleiner ist als bei
 normalisierten Zahlen. Damit die denormalisierten Zahlen nahtlos an die
@@ -109,7 +109,7 @@ Zahlen, also $2^{1-1023} = 2^{-1022}$.
 
 Wir charakterisieren abschließend die 64-Bit-Gleitkommazahlen durch einige ihrer
 Eigenschaften. Die kleinste darstellbare Zahl größer als Null ist 
-$2^{-1022}\times 2^{-52} = 2^{-1074} \approx 4,941\cdot 10^{-324}$.
+$2^{-1022}\times 2^{-52} = 2^{-1074} \approx 4{,}941\cdot 10^{-324}$.
 Die größte darstellbare endliche Zahl ist
 
 $$2^{1023}\times\big(1+(1-2^{-52})\big) \approx 1{,}798\cdot 10^{308}\,.$$
@@ -119,7 +119,7 @@ import sys
 sys.float_info.max
 ```
 
-Der Abstand zwischen der Zahl Eins und der nächst größeren
+Der Abstand zwischen der Zahl Eins und der nächstgrößeren
 darstellbaren Zahl beträgt
 
 $$2^{-52} \approx 2{,}22\cdot 10^{-16}\,.$$

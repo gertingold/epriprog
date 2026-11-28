@@ -16,84 +16,84 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-
-  
-  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
-    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="_static/basic.css?v=9d506d31" />
   
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="_static/documentation_options.js?v=91fba89f"></script>
     <script src="_static/doctools.js?v=9a2dae69"></script>
     <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="_static/copybutton.js?v=f281be69"></script>
-    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
-    <script>let toggleHintShow = 'Click to show';</script>
-    <script>let toggleHintHide = 'Click to hide';</script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Klicken zum Anzeigen';</script>
+    <script>let toggleHintHide = 'Klicken zum Ausblenden';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
     <script src="_static/translations.js?v=79cc9f76"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'einausgabe';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Stichwortverzeichnis" href="genindex.html" />
     <link rel="search" title="Suche" href="search.html" />
     <link rel="next" title="8. Numerische Programmbibliotheken am Beispiel von NumPy/SciPy" href="scipy.html" />
     <link rel="prev" title="6. Zusammengesetzte Datentypen" href="sequenzen.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="de"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
   </head>
+  <body data-default-mode="">
   
   
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Zum Hauptinhalt springen</a></div>
 
-  
-  
-  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
-    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
+    <i class="fa-solid fa-arrow-up"></i>Zurück zum Anfang</button>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="search.html"
       method="get">
@@ -101,7 +101,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -109,15 +108,59 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
-  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Versionswarnung"></aside>
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Website-Navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="Auf dieser Seite">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
     </header>
   
 
@@ -126,7 +169,8 @@
       
       
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -156,15 +200,11 @@
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Suche</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         <ul class="current nav bd-sidenav">
@@ -188,9 +228,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -321,7 +366,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Vollbildmodus"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -335,25 +380,17 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Farbmodus" data-bs-title="Farbmodus"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Hell"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dunkel"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Systemeinstellungen"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -375,7 +412,7 @@ document.write(`
                 <h2> Inhalt </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#eingabe-uber-die-kommandozeile-und-die-tastatur">7.1. Eingabe über die Kommandozeile und die Tastatur</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lesen-von-dateien">7.2. Lesen von Dateien</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#schreiben-von-dateien">7.3. Schreiben von Dateien</a></li>
@@ -394,12 +431,12 @@ document.write(`
 <span id="einausgabe"></span><h1><span class="section-number">7. </span>Ein- und Ausgabe<a class="headerlink" href="#ein-und-ausgabe" title="Link to this heading">#</a></h1>
 <p>Ein Programm, das eine sinnvolle Aufgabe bearbeitet, wird immer in irgendeiner Weise
 kommunizieren, also Informationen entgegennehmen und insbesondere die Resultate
-ausgeben. Für beiden Prozesse sind verschiedene Szenarien denkbar.</p>
+ausgeben. Für beide Prozesse sind verschiedene Szenarien denkbar.</p>
 <p>Im <a class="reference internal" href="vorschau.html#vorschau"><span class="std std-numref">Kapitel 2</span></a> hatten wir bereits die <code class="xref py py-func docutils literal notranslate"><span class="pre">input()</span></code>-Funktion
 kennengelernt, die es erlaubt, aus dem Programm heraus den Benutzer um eine
 Eingabe zu bitten. Eine Alternative wäre die Angabe von Parametern direkt beim
 Aufruf des Programms von der Kommandozeile. Auch die Verwendung eines
-graphischen Benutzerinterfaces ist denkbar.</p>
+grafischen Benutzerinterfaces ist denkbar.</p>
 <p>Bei komplexeren Problemstellungen ist es aber häufig nicht sinnvoll, alle
 Parameter per Hand einzugeben, und vor allem diesen Prozess beim Programmstart
 jedes Mal durchlaufen zu müssen. Dann ist es sinnvoller, vom Programm benötigte
@@ -408,7 +445,7 @@ lassen. In manchen Fällen kann es auch sinnvoll oder erforderlich sein, Daten
 aus dem Internet in das Programm zu laden.</p>
 <p>Auch die Ausgabe von Ergebnissen kann auf verschiedene Weise erfolgen. In unseren
 Beispielen haben wir bisher die Möglichkeit genutzt, Daten auf dem Bildschirm
-auszugeben. Benutzt man ein graphisches Benutzerinterface, könnte man auch dort
+auszugeben. Benutzt man ein grafisches Benutzerinterface, könnte man auch dort
 Informationen ausgeben. Größere Datenmengen wird man dagegen in den meisten Fällen
 in einer Datei abspeichern. Natürlich ist es auch möglich, die Ausgabe ins Internet
 zu senden, eine Aufgabe, die jeder Webserver erledigt.</p>
@@ -428,7 +465,7 @@ knapp auf die Eingabe über die Kommandozeile und die Tastatur eingehen und auch
 noch einmal einen kurzen Blick auf die <code class="xref py py-func docutils literal notranslate"><span class="pre">print()</span></code>-Funktion werfen. Danach werden
 wir uns vor allem mit dem Lesen und Schreiben von Dateien beschäftigen. Für speziellere
 Aspekte werden wir in weiterführenden Hinweisen zeigen, dass Python für viele der
-potentiell anfallenden Aufgaben nützliche Module in der Standardbibliothek bereit hält.</p>
+potentiell anfallenden Aufgaben nützliche Module in der Standardbibliothek bereithält.</p>
 <section id="eingabe-uber-die-kommandozeile-und-die-tastatur">
 <span id="commandline"></span><h2><span class="section-number">7.1. </span>Eingabe über die Kommandozeile und die Tastatur<a class="headerlink" href="#eingabe-uber-die-kommandozeile-und-die-tastatur" title="Link to this heading">#</a></h2>
 <p>Wenn man Programme von der Kommandozeile aufruft, ist es nicht unüblich, dabei Parameter
@@ -437,7 +474,7 @@ auf diese Parameter innerhalb des Programms zuzugreifen. Die Alternative, solche
 im Programmcode selbst zu definieren, hat den Nachteil, dass man zur Änderung eines
 Parameters den Code verändern muss, was im Allgemeinen keine gute Idee ist, unter anderem
 weil man dabei vielleicht andere unbeabsichtigte Änderungen am Programm vornehmen könnte.</p>
-<p>Wir demonstrieren das Vorgehen mit einem kleinen Beispielprogramme namens
+<p>Wir demonstrieren das Vorgehen mit einem kleinen Beispielprogramm namens
 <code class="docutils literal notranslate"><span class="pre">beispiel_1.py</span></code>, das einen vom Benutzer vorgegebenen Text mehrfach ausgeben kann. Das
 erste Argument beim Aufruf soll der Text sein, das zweite Argument gibt dann die
 Zahl der Wiederholungen an.</p>
@@ -451,14 +488,14 @@ Zahl der Wiederholungen an.</p>
 <span class="linenos">8</span>    <span class="nb">print</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span>
 </pre></div>
 </div>
-<p>Wir verwenden hier das <code class="docutils literal notranslate"><span class="pre">argv</span></code>-Attribute aus dem <code class="docutils literal notranslate"><span class="pre">sys</span></code>-Modul der Python-Standardbibliothek.
+<p>Wir verwenden hier das <code class="docutils literal notranslate"><span class="pre">argv</span></code>-Attribut aus dem <code class="docutils literal notranslate"><span class="pre">sys</span></code>-Modul der Python-Standardbibliothek.
 Hierbei steht <code class="docutils literal notranslate"><span class="pre">argv</span></code> für <em>argument vector</em>. In Zeile 4 geben wir dieses Attribut zunächst
 aus, um zu sehen, was es alles enthält. Anschließend bestimmen wir aus zwei Einträgen in
 diesem Attribut in den Zeilen 5 und 6 den auszugebenden Text und die Zahl der Wiederholungen.</p>
-<p>Führen wir das Programm <code class="docutils literal notranslate"><span class="pre">beispiel_1.py</span></code> mit den Parametern <code class="docutils literal notranslate"><span class="pre">hallo</span></code> und <code class="docutils literal notranslate"><span class="pre">3</span></code> aus, so erhalten wir die
+<p>Führen wir das Programm <code class="docutils literal notranslate"><span class="pre">beispiel_1.py</span></code> mit den Parametern <code class="docutils literal notranslate"><span class="pre">Hallo</span></code> und <code class="docutils literal notranslate"><span class="pre">3</span></code> aus, so erhalten wir die
 folgende Ausgabe.</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span>$ python beispiel_1.py Hallo 3
-<span class="linenos">2</span>[&#39;beispiel_1.py&#39;, &#39;Hallo&#39;, &#39;3&#39;]
+<span class="linenos">2</span>['beispiel_1.py', 'Hallo', '3']
 <span class="linenos">3</span>Hallo
 <span class="linenos">4</span>Hallo
 <span class="linenos">5</span>Hallo
@@ -467,8 +504,8 @@ folgende Ausgabe.</p>
 <p>Zeile 1 gibt nach dem $-Prompt nochmals die Eingabe an, und dann folgt in den Zeilen 2 bis 5
 die erzeugte Ausgabe. In Zeile 2 sehen wir, dass <code class="docutils literal notranslate"><span class="pre">sys.argv</span></code> eine Liste enthält, deren erster
 Eintrag dem Namen des Python-Skripts entspricht, dem sich in den folgenden Einträgen die
-angegebenen Parameter anschließen. Wie wir sehen, sind die alle Einträge Zeichenketten. Damit
-erklärt sich, warum wir in Zeile 6 unseres Beispielskripts eine Umwandlung in einen Integer
+angegebenen Parameter anschließen. Wie wir sehen, sind alle Einträge Zeichenketten. Damit
+erklärt sich, warum wir in Zeile 6 unseres Beispielskripts eine Umwandlung in eine Integer
 vornehmen mussten. Die obigen Zeilen 3 bis 5 enthalten dann die erwartete Ausgabe, nämlich
 dreimal den Text <code class="docutils literal notranslate"><span class="pre">Hallo</span></code>.</p>
 <div class="admonition-weiterfuhrender-hinweis admonition">
@@ -476,7 +513,7 @@ dreimal den Text <code class="docutils literal notranslate"><span class="pre">Ha
 <p>Es kann vorkommen, dass die Zahl der Parameter deutlich größer ist als in unserem kleinen Beispiel
 und dass für eine Reihe von Parametern Defaultwerte definiert sind. Man wird dann meistens nur
 eine reduzierte Zahl von Parametern angeben, die entsprechend gekennzeichnet werden müssen, um
-eine eindeutige Zuordnung zu erlauben. Diese Situation ähnelt dem was wir im <a class="reference internal" href="funktionen.html#kwargs"><span class="std std-numref">Kapitel 5.7</span></a>
+eine eindeutige Zuordnung zu erlauben. Diese Situation ähnelt dem, was wir im <a class="reference internal" href="funktionen.html#kwargs"><span class="std std-numref">Kapitel 5.7</span></a>
 für Funktionsaufrufe mit Schlüsselworten und Defaultwerten kennengelernt hatten. In solchen
 Fällen ist es ratsam, sich das <a class="reference external" href="https://docs.python.org/3/library/argparse.html"><code class="docutils literal notranslate"><span class="pre">argparse</span></code>-Modul</a>
 der Python-Standardbibliothek anzusehen. Da dieses Modul relativ komplexe Möglichkeiten bietet, steht
@@ -497,14 +534,14 @@ aus einem Python-Programm heraus durchaus möglich ist, zum Beispiel Dateien zu 
 <p>Sehen wir uns an, wie die <code class="xref py py-func docutils literal notranslate"><span class="pre">input()</span></code>-Funktion für eine alternative Implementierung unseres
 Beispielprogramms genutzt werden kann.</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="c1"># beispiel_2.py</span>
-<span class="linenos">2</span><span class="nb">str</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s1">&#39;auszugebender Text: &#39;</span><span class="p">)</span>
-<span class="linenos">3</span><span class="n">nmax</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s1">&#39;Anzahl der Wiederholungen: &#39;</span><span class="p">))</span>
+<span class="linenos">2</span><span class="nb">str</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s1">'auszugebender Text: '</span><span class="p">)</span>
+<span class="linenos">3</span><span class="n">nmax</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s1">'Anzahl der Wiederholungen: '</span><span class="p">))</span>
 <span class="linenos">4</span><span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">nmax</span><span class="p">):</span>
 <span class="linenos">5</span>    <span class="nb">print</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>Nach dem Aufruf des Programms werden nun die Parameter abgefragt, wobei die Anzahl der
-Wiederholungen wiederum in einen Integer umgewandelt werden muss. Anschließend erfolgt
+Wiederholungen wiederum in eine Integer umgewandelt werden muss. Anschließend erfolgt
 die mehrfache Ausgabe des eingegebenen Textes.</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span>$ python beispiel_2.py
 auszugebender Text: Hallo
@@ -516,12 +553,12 @@ Hallo
 </div>
 <p>Wir haben uns hier darauf beschränkt, das grundsätzliche Vorgehen zu demonstrieren. In der
 Praxis wäre es natürlich in beiden Beispielen sinnvoll, Fehler abzufangen, zum Beispiel
-für den Fall, dass sich die eingegebene Anzahl der Wiederholungen nicht in einen Integer
+für den Fall, dass sich die eingegebene Anzahl der Wiederholungen nicht in eine Integer
 umwandeln lässt.</p>
 <div class="admonition-weiterfuhrender-hinweis admonition">
 <p class="admonition-title">Weiterführender Hinweis</p>
 <p>Möchte man Parameter nicht auf der Kommandozeile oder allgemein in einem Terminalfenster
-eingeben, sondern über eine graphische Benutzeroberfläche, so kann man sich in Python
+eingeben, sondern über eine grafische Benutzeroberfläche, so kann man sich in Python
 Unterstützung in der Standardbibliothek in Form des
 <a class="reference external" href="https://docs.python.org/3/library/tkinter.html"><code class="docutils literal notranslate"><span class="pre">tkinter</span></code>-Moduls</a> holen.</p>
 </div>
@@ -529,7 +566,7 @@ Unterstützung in der Standardbibliothek in Form des
 noch kurz der Ausgabe mit Hilfe der <code class="xref py py-func docutils literal notranslate"><span class="pre">print()</span></code>-Funktion zuwenden. Diese Funktion
 haben wir schon bei verschiedensten Gelegenheiten verwendet. Im <a class="reference internal" href="datentypen.html#formatierung"><span class="std std-numref">Kapitel 3.7</span></a>
 hatten wir unter anderem auch gesehen, dass der standardmäßige Zeilenumbruch am Ende
-der Ausgabe, durch den Parameter <code class="docutils literal notranslate"><span class="pre">end</span></code> durch eine andere Ausgabe ersetzt werden kann.</p>
+der Ausgabe durch den Parameter <code class="docutils literal notranslate"><span class="pre">end</span></code> durch eine andere Ausgabe ersetzt werden kann.</p>
 <p>Wir wollen die print-Funktion nun nutzen, um einen allgemeinen Aspekt der
 Ausgabe von Daten zu besprechen, der in der Praxis gelegentlich wichtig sein
 kann.  Ein- und Ausgabeoperationen sind typischerweise sehr langsam im
@@ -572,7 +609,7 @@ beschränken, wobei Text nicht ausschließt, dass die Datei ausschließlich oder
 Teil numerische Information enthält.</p>
 <p>Genauso wie man ein Buch, nachdem man Teile oder den gesamten Inhalt gelesen hat, wieder
 zuschlägt, sollte man auch eine Datei schließen. Im Prinzip wird dies von modernen
-Betriebssystemen notfalls erledigt, aber es ist keine gute Praxis darauf zu hoffen,
+Betriebssystemen notfalls erledigt, aber es ist keine gute Praxis, darauf zu hoffen,
 dass jemand anderes für einen die Aufräumarbeit erledigt. Problematisch würde dies vor
 allem, wenn man viele Bücher gleichzeitig aufschlägt oder viele Dateien gleichzeitig
 öffnet.</p>
@@ -605,13 +642,13 @@ von Jupyter ausgeben.</p>
 mit dem wir anschließend auf den Inhalt der Datei zugreifen können.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">datei</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;foo.dat&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">datei</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'foo.dat'</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">datei</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;_io.TextIOWrapper name=&#39;foo.dat&#39; mode=&#39;r&#39; encoding=&#39;UTF-8&#39;&gt;
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;_io.TextIOWrapper name='foo.dat' mode='r' encoding='utf-8'&gt;
 </pre></div>
 </div>
 </div>
@@ -627,15 +664,15 @@ nur zum Lesen geöffnet werden soll, kann man dies mit Hilfe des <code class="do
 in der <code class="docutils literal notranslate"><span class="pre">open</span></code>-Anweisung tun. Da der Default aber der Lesezugriff ist, ist dies
 nicht unbedingt erforderlich.</p>
 <p>Schließlich ist noch die Textkodierung festgelegt. Standardmäßig wird die vom
-Betriebssystem bevorzugte Kodierung verwendet, die in unserem Fall die
-UTF-8-Kodierung ist, wie es heutzutage auf den meisten Systemen der Fall sein
-dürfte. Sollte der zu lesende Text in einer anderen Kodierung vorliegen, so muss
+Betriebssystem bevorzugte Codierung verwendet, die in unserem Fall die
+UTF-8-Codierung ist, wie es heutzutage auf den meisten Systemen der Fall sein
+dürfte. Sollte der zu lesende Text in einer anderen Codierung vorliegen, so muss
 man das <code class="docutils literal notranslate"><span class="pre">encoding</span></code>-Argument in der <code class="docutils literal notranslate"><span class="pre">open</span></code>-Anweisung entsprechend setzen.</p>
 <p>Der Versuch, eine Datei zum Lesen zu öffnen, die überhaupt nicht existiert, führt
 zu einem <code class="docutils literal notranslate"><span class="pre">FileNotFoundError</span></code>.</p>
 <div class="cell tag_raises-exception docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">open</span><span class="p">(</span><span class="s1">&#39;nonexistent.dat&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">open</span><span class="p">(</span><span class="s1">'nonexistent.dat'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -643,18 +680,9 @@ zu einem <code class="docutils literal notranslate"><span class="pre">FileNotFou
 <div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span><span class="gt">---------------------------------------------------------------------------</span>
 <span class="ne">FileNotFoundError</span><span class="g g-Whitespace">                         </span>Traceback (most recent call last)
 <span class="n">Cell</span> <span class="n">In</span><span class="p">[</span><span class="mi">3</span><span class="p">],</span> <span class="n">line</span> <span class="mi">1</span>
-<span class="ne">----&gt; </span><span class="mi">1</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;nonexistent.dat&#39;</span><span class="p">)</span>
+<span class="ne">----&gt; </span><span class="mi">1</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'nonexistent.dat'</span><span class="p">)</span>
 
-<span class="nn">File ~/work/epriprog/epriprog/.venv/lib/python3.14/site-packages/IPython/core/interactiveshell.py:343,</span> in <span class="ni">_modified_open</span><span class="nt">(file, *args, **kwargs)</span>
-<span class="g g-Whitespace">    </span><span class="mi">336</span> <span class="k">if</span> <span class="n">file</span> <span class="ow">in</span> <span class="p">{</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">}:</span>
-<span class="g g-Whitespace">    </span><span class="mi">337</span>     <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-<span class="g g-Whitespace">    </span><span class="mi">338</span>         <span class="sa">f</span><span class="s2">&quot;IPython won&#39;t let you open fd=</span><span class="si">{</span><span class="n">file</span><span class="si">}</span><span class="s2"> by default &quot;</span>
-<span class="g g-Whitespace">    </span><span class="mi">339</span>         <span class="s2">&quot;as it is likely to crash IPython. If you know what you are doing, &quot;</span>
-<span class="g g-Whitespace">    </span><span class="mi">340</span>         <span class="s2">&quot;you can use builtins&#39; open.&quot;</span>
-<span class="g g-Whitespace">    </span><span class="mi">341</span>     <span class="p">)</span>
-<span class="ne">--&gt; </span><span class="mi">343</span> <span class="k">return</span> <span class="n">io_open</span><span class="p">(</span><span class="n">file</span><span class="p">,</span> <span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
-
-<span class="ne">FileNotFoundError</span>: [Errno 2] No such file or directory: &#39;nonexistent.dat&#39;
+<span class="ne">FileNotFoundError</span>: [Errno 2] No such file or directory: 'nonexistent.dat'
 </pre></div>
 </div>
 </div>
@@ -673,7 +701,7 @@ des Dateiobjekts.</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&#39; 1.37  2.59\n10.3  -1.3\n 5.8   2.0\n&#39;
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>' 1.37  2.59\n10.3  -1.3\n 5.8   2.0\n'
 </pre></div>
 </div>
 </div>
@@ -681,8 +709,8 @@ des Dateiobjekts.</p>
 <p>Wie wir sehen, wird der gesamte Inhalt in eine Zeichenkette geladen, wobei
 die Zeilenumbrüche jeweils an dem Steuerzeichen <code class="docutils literal notranslate"><span class="pre">\n</span></code> erkennbar sind. Um diese
 Steuerzeichen deutlich zu machen, haben wir hier nicht die <code class="xref py py-func docutils literal notranslate"><span class="pre">print()</span></code>-Funktion
-zu Ausgabe verwendet.</p>
-<p>Eine bequeme Methode, um diese Zeichenkette in einzelnen Zeilen zu zerlegen
+zur Ausgabe verwendet.</p>
+<p>Eine bequeme Methode, um diese Zeichenkette in einzelne Zeilen zu zerlegen
 stellt die <code class="xref py py-func docutils literal notranslate"><span class="pre">splitlines()</span></code>-Methode bereit.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -691,7 +719,7 @@ stellt die <code class="xref py py-func docutils literal notranslate"><span clas
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[&#39; 1.37  2.59&#39;, &#39;10.3  -1.3&#39;, &#39; 5.8   2.0&#39;]
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[' 1.37  2.59', '10.3  -1.3', ' 5.8   2.0']
 </pre></div>
 </div>
 </div>
@@ -705,7 +733,7 @@ stellt die <code class="xref py py-func docutils literal notranslate"><span clas
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&#39;&#39;
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>''
 </pre></div>
 </div>
 </div>
@@ -722,7 +750,7 @@ mehr. Im Prinzip kann man den Zeiger zwar beliebig in der Datei neu positioniere
 aber diese Möglichkeiten werden bei Textdateien eigentlich nicht benötigt, da
 wir ja die gesamte Datei bereits eingelesen haben und damit arbeiten können.</p>
 <p>Da wir noch weitere Möglichkeiten demonstrieren wollen, Daten einzulesen, schließen
-wir zunächst die Datei wieder um sie dann erneut zu öffnen.</p>
+wir zunächst die Datei wieder, um sie dann erneut zu öffnen.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">datei</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
@@ -744,7 +772,7 @@ man in einer <code class="docutils literal notranslate"><span class="pre">for</s
 Zeilen.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">datei</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;foo.dat&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">datei</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'foo.dat'</span><span class="p">)</span>
 <span class="k">for</span> <span class="n">zeile</span> <span class="ow">in</span> <span class="n">datei</span><span class="p">:</span>
     <span class="nb">print</span><span class="p">(</span><span class="n">zeile</span><span class="p">)</span>
 <span class="n">datei</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
@@ -768,7 +796,7 @@ sicherzustellen, bedient man sich in Python normalerweise eines Kontext-Managers
 Das vorige Beispiel lässt sich dann folgendermaßen formulieren.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;foo.dat&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">datei</span><span class="p">:</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'foo.dat'</span><span class="p">)</span> <span class="k">as</span> <span class="n">datei</span><span class="p">:</span>
     <span class="k">for</span> <span class="n">zeile</span> <span class="ow">in</span> <span class="n">datei</span><span class="p">:</span>
         <span class="nb">print</span><span class="p">(</span><span class="n">zeile</span><span class="p">)</span>
 </pre></div>
@@ -787,7 +815,7 @@ Das vorige Beispiel lässt sich dann folgendermaßen formulieren.</p>
 <p>Wir erkennen die gewohnte Struktur mit einem Schlüsselwort, das hier <code class="docutils literal notranslate"><span class="pre">with</span></code> lautet,
 und einem Doppelpunkt am Ende der Zeile. Der darauf folgende eingerückte Block
 läuft unter Kontrolle des Kontext-Managers, und es ist sichergestellt, dass am
-Ende des Blocks die Datei geschlossen wird. Neu ist in der erste Zeile die
+Ende des Blocks die Datei geschlossen wird. Neu ist in der ersten Zeile die
 Konstruktion, die das Ergebnis der <code class="docutils literal notranslate"><span class="pre">open</span></code>-Anweisung mit Hilfe des Schlüsselworts
 <code class="docutils literal notranslate"><span class="pre">as</span></code> der Variablen <code class="docutils literal notranslate"><span class="pre">datei</span></code> zuweist.</p>
 <p>In unserem konkreten Beispiel möchte man sicherlich auf die einzelnen Gleitkommawerte
@@ -798,16 +826,16 @@ erfolgt. Zudem werden solche Zeichen vollständig entfernt, und das schließt au
 das Steuerzeichen für den Zeilenumbruch mit ein.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;foo.dat&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">datei</span><span class="p">:</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'foo.dat'</span><span class="p">)</span> <span class="k">as</span> <span class="n">datei</span><span class="p">:</span>
     <span class="k">for</span> <span class="n">zeile</span> <span class="ow">in</span> <span class="n">datei</span><span class="p">:</span>
         <span class="nb">print</span><span class="p">(</span><span class="n">zeile</span><span class="o">.</span><span class="n">split</span><span class="p">())</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[&#39;1.37&#39;, &#39;2.59&#39;]
-[&#39;10.3&#39;, &#39;-1.3&#39;]
-[&#39;5.8&#39;, &#39;2.0&#39;]
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>['1.37', '2.59']
+['10.3', '-1.3']
+['5.8', '2.0']
 </pre></div>
 </div>
 </div>
@@ -821,15 +849,15 @@ und übersichtlicher mit der <code class="xref py py-func docutils literal notra
 <code class="docutils literal notranslate"><span class="pre">for</span></code>-Schleife lediglich zur Ausgabe dient.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="nb">map</span><span class="p">(</span><span class="nb">float</span><span class="p">,</span> <span class="p">[</span><span class="s1">&#39;1.37&#39;</span><span class="p">,</span> <span class="s1">&#39;2.59&#39;</span><span class="p">])</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="nb">map</span><span class="p">(</span><span class="nb">float</span><span class="p">,</span> <span class="p">[</span><span class="s1">'1.37'</span><span class="p">,</span> <span class="s1">'2.59'</span><span class="p">])</span>
 <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">data</span><span class="p">:</span>
     <span class="nb">print</span><span class="p">(</span><span class="n">d</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">d</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>1.37 &lt;class &#39;float&#39;&gt;
-2.59 &lt;class &#39;float&#39;&gt;
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>1.37 &lt;class 'float'&gt;
+2.59 &lt;class 'float'&gt;
 </pre></div>
 </div>
 </div>
@@ -844,12 +872,12 @@ diesem Fall konkret auf das
 <a class="reference external" href="https://docs.python.org/3/library/csv.html"><code class="docutils literal notranslate"><span class="pre">csv</span></code>-Modul</a>. Eine
 Programmbibliothek, die diverse Eingabeformate einlesen kann und für das
 Verarbeiten von strukturierten Daten in Python besonders gut geeignet ist, ist
-<a class="reference external" href="https://pandas.pydata.org/">Pandas</a>.</p>
+<a class="reference external" href="https://pandas.pydata.org/">pandas</a>.</p>
 <div class="admonition-weiterfuhrender-hinweis admonition">
 <p class="admonition-title">Weiterführender Hinweis</p>
 <p>Große Mengen strukturierter Daten werden heute häufig im HDF5-Format gespeichert.
-Dieses kann von <a class="reference external" href="https://pandas.pydata.org/">Pandas</a> gelesen werden. Wenn man
-Pandas jedoch nicht zur Weiterverarbeitung der Daten verwenden möchte, ist es
+Dieses kann von <a class="reference external" href="https://pandas.pydata.org/">pandas</a> gelesen werden. Wenn man
+pandas jedoch nicht zur Weiterverarbeitung der Daten verwenden möchte, ist es
 sinnvoll, sich das <a class="reference external" href="https://www.h5py.org/"><code class="docutils literal notranslate"><span class="pre">h5py</span></code>-Paket</a> anzusehen.</p>
 <p>Anstatt Parameter wie in <a class="reference internal" href="#commandline"><span class="std std-numref">Kapitel 7.1</span></a> beschrieben an ein Programm zu
 übergeben, werden auch Konfigurationsdateien verwendet, wie man sie als <code class="docutils literal notranslate"><span class="pre">INI</span></code>-Dateien
@@ -858,8 +886,8 @@ das <a class="reference external" href="https://docs.python.org/3/library/config
 zur Verfügung.</p>
 <p>Beliebte Formate für den Datenaustausch sind unter anderem XML (<em>eXtensible
 Markup Language</em>) und JSON (<em>JavaScript Object Notation</em>). Auch diese
-unterstützt Python in der Standardbibliothek mit einer Reihe von <a class="reference external" href="https://docs.python.org/3/library/xml.html">XML
-verarbeitenden Modulen</a>
+unterstützt Python in der Standardbibliothek mit einer Reihe von
+<a class="reference external" href="https://docs.python.org/3/library/xml.html">XML-verarbeitenden Modulen</a>
 beziehungsweise dem
 <a class="reference external" href="https://docs.python.org/3/library/json.html"><code class="docutils literal notranslate"><span class="pre">json</span></code>-Modul</a>.</p>
 <p>Die genannten Pakete unterstützen nicht nur das Lesen der genannten Dateitypen,
@@ -870,7 +898,7 @@ sondern auch das Schreiben.</p>
 <h2><span class="section-number">7.3. </span>Schreiben von Dateien<a class="headerlink" href="#schreiben-von-dateien" title="Link to this heading">#</a></h2>
 <p>Genauso wie für das Lesen aus Dateien muss man zum Schreiben in eine
 Datei diese zunächst öffnen. Hat man das Schreiben beendet, so sollte
-die Datei wieder geschlossen werden. In Python macht man dies am Einfachsten
+die Datei wieder geschlossen werden. In Python macht man dies am einfachsten
 im Rahmen eines <code class="docutils literal notranslate"><span class="pre">with</span></code>-Kontexts, wie wir ihn schon beim Lesen aus Dateien
 kennengelernt haben.</p>
 <p>Im <a class="reference internal" href="#readfile"><span class="std std-numref">Kapitel 7.2</span></a> hatten wir gesehen, dass eine Datei defaultmäßig
@@ -880,8 +908,8 @@ Lesen müssen wir hier die <code class="xref py py-func docutils literal notrans
 Verhalten zu demonstrieren.</p>
 <div class="cell tag_raises-exception docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;foo.txt&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">datei</span><span class="p">:</span>
-    <span class="n">datei</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s1">&#39;Dies ist ein Test.&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'foo.txt'</span><span class="p">)</span> <span class="k">as</span> <span class="n">datei</span><span class="p">:</span>
+    <span class="n">datei</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s1">'Dies ist ein Test.'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -889,19 +917,10 @@ Verhalten zu demonstrieren.</p>
 <div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span><span class="gt">---------------------------------------------------------------------------</span>
 <span class="ne">FileNotFoundError</span><span class="g g-Whitespace">                         </span>Traceback (most recent call last)
 <span class="n">Cell</span> <span class="n">In</span><span class="p">[</span><span class="mi">12</span><span class="p">],</span> <span class="n">line</span> <span class="mi">1</span>
-<span class="ne">----&gt; </span><span class="mi">1</span> <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;foo.txt&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">datei</span><span class="p">:</span>
-<span class="g g-Whitespace">      </span><span class="mi">2</span>     <span class="n">datei</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s1">&#39;Dies ist ein Test.&#39;</span><span class="p">)</span>
+<span class="ne">----&gt; </span><span class="mi">1</span> <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'foo.txt'</span><span class="p">)</span> <span class="k">as</span> <span class="n">datei</span><span class="p">:</span>
+<span class="g g-Whitespace">      </span><span class="mi">2</span>     <span class="n">datei</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s1">'Dies ist ein Test.'</span><span class="p">)</span>
 
-<span class="nn">File ~/work/epriprog/epriprog/.venv/lib/python3.14/site-packages/IPython/core/interactiveshell.py:343,</span> in <span class="ni">_modified_open</span><span class="nt">(file, *args, **kwargs)</span>
-<span class="g g-Whitespace">    </span><span class="mi">336</span> <span class="k">if</span> <span class="n">file</span> <span class="ow">in</span> <span class="p">{</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">}:</span>
-<span class="g g-Whitespace">    </span><span class="mi">337</span>     <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-<span class="g g-Whitespace">    </span><span class="mi">338</span>         <span class="sa">f</span><span class="s2">&quot;IPython won&#39;t let you open fd=</span><span class="si">{</span><span class="n">file</span><span class="si">}</span><span class="s2"> by default &quot;</span>
-<span class="g g-Whitespace">    </span><span class="mi">339</span>         <span class="s2">&quot;as it is likely to crash IPython. If you know what you are doing, &quot;</span>
-<span class="g g-Whitespace">    </span><span class="mi">340</span>         <span class="s2">&quot;you can use builtins&#39; open.&quot;</span>
-<span class="g g-Whitespace">    </span><span class="mi">341</span>     <span class="p">)</span>
-<span class="ne">--&gt; </span><span class="mi">343</span> <span class="k">return</span> <span class="n">io_open</span><span class="p">(</span><span class="n">file</span><span class="p">,</span> <span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
-
-<span class="ne">FileNotFoundError</span>: [Errno 2] No such file or directory: &#39;foo.txt&#39;
+<span class="ne">FileNotFoundError</span>: [Errno 2] No such file or directory: 'foo.txt'
 </pre></div>
 </div>
 </div>
@@ -910,8 +929,8 @@ Verhalten zu demonstrieren.</p>
 Datei wie gewünscht schreiben.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;foo.txt&#39;</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s1">&#39;w&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">datei</span><span class="p">:</span>
-    <span class="n">datei</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s1">&#39;Dies ist ein Test.&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'foo.txt'</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s1">'w'</span><span class="p">)</span> <span class="k">as</span> <span class="n">datei</span><span class="p">:</span>
+    <span class="n">datei</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s1">'Dies ist ein Test.'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -938,9 +957,9 @@ an der richtigen Position steht. Es spricht aber natürlich nichts dagegen,
 das Schlüsselwort zur Verdeutlichung anzugeben.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;foo.txt&#39;</span><span class="p">,</span> <span class="s1">&#39;w&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">datei</span><span class="p">:</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'foo.txt'</span><span class="p">,</span> <span class="s1">'w'</span><span class="p">)</span> <span class="k">as</span> <span class="n">datei</span><span class="p">:</span>
     <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">):</span>
-        <span class="n">datei</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Zeile </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+        <span class="n">datei</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Zeile </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -962,9 +981,9 @@ wenn wir <code class="docutils literal notranslate"><span class="pre">end=''</sp
 wir das entsprechende Steuerzeichen explizit angeben.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;foo.txt&#39;</span><span class="p">,</span> <span class="s1">&#39;w&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">datei</span><span class="p">:</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'foo.txt'</span><span class="p">,</span> <span class="s1">'w'</span><span class="p">)</span> <span class="k">as</span> <span class="n">datei</span><span class="p">:</span>
     <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">):</span>
-        <span class="n">datei</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Zeile </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+        <span class="n">datei</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Zeile </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -998,9 +1017,9 @@ nicht existiert. Dies können wir anhand der Datei <code class="docutils literal
 die wir ja gerade geschrieben hatten.</p>
 <div class="cell tag_raises-exception docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;foo.txt&#39;</span><span class="p">,</span> <span class="s1">&#39;x&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">datei</span><span class="p">:</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'foo.txt'</span><span class="p">,</span> <span class="s1">'x'</span><span class="p">)</span> <span class="k">as</span> <span class="n">datei</span><span class="p">:</span>
     <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">):</span>
-        <span class="n">datei</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Zeile </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+        <span class="n">datei</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Zeile </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1008,20 +1027,11 @@ die wir ja gerade geschrieben hatten.</p>
 <div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span><span class="gt">---------------------------------------------------------------------------</span>
 <span class="ne">FileExistsError</span><span class="g g-Whitespace">                           </span>Traceback (most recent call last)
 <span class="n">Cell</span> <span class="n">In</span><span class="p">[</span><span class="mi">19</span><span class="p">],</span> <span class="n">line</span> <span class="mi">1</span>
-<span class="ne">----&gt; </span><span class="mi">1</span> <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;foo.txt&#39;</span><span class="p">,</span> <span class="s1">&#39;x&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">datei</span><span class="p">:</span>
+<span class="ne">----&gt; </span><span class="mi">1</span> <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'foo.txt'</span><span class="p">,</span> <span class="s1">'x'</span><span class="p">)</span> <span class="k">as</span> <span class="n">datei</span><span class="p">:</span>
 <span class="g g-Whitespace">      </span><span class="mi">2</span>     <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">):</span>
-<span class="g g-Whitespace">      </span><span class="mi">3</span>         <span class="n">datei</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Zeile </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="g g-Whitespace">      </span><span class="mi">3</span>         <span class="n">datei</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Zeile </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
 
-<span class="nn">File ~/work/epriprog/epriprog/.venv/lib/python3.14/site-packages/IPython/core/interactiveshell.py:343,</span> in <span class="ni">_modified_open</span><span class="nt">(file, *args, **kwargs)</span>
-<span class="g g-Whitespace">    </span><span class="mi">336</span> <span class="k">if</span> <span class="n">file</span> <span class="ow">in</span> <span class="p">{</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">}:</span>
-<span class="g g-Whitespace">    </span><span class="mi">337</span>     <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-<span class="g g-Whitespace">    </span><span class="mi">338</span>         <span class="sa">f</span><span class="s2">&quot;IPython won&#39;t let you open fd=</span><span class="si">{</span><span class="n">file</span><span class="si">}</span><span class="s2"> by default &quot;</span>
-<span class="g g-Whitespace">    </span><span class="mi">339</span>         <span class="s2">&quot;as it is likely to crash IPython. If you know what you are doing, &quot;</span>
-<span class="g g-Whitespace">    </span><span class="mi">340</span>         <span class="s2">&quot;you can use builtins&#39; open.&quot;</span>
-<span class="g g-Whitespace">    </span><span class="mi">341</span>     <span class="p">)</span>
-<span class="ne">--&gt; </span><span class="mi">343</span> <span class="k">return</span> <span class="n">io_open</span><span class="p">(</span><span class="n">file</span><span class="p">,</span> <span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
-
-<span class="ne">FileExistsError</span>: [Errno 17] File exists: &#39;foo.txt&#39;
+<span class="ne">FileExistsError</span>: [Errno 17] File exists: 'foo.txt'
 </pre></div>
 </div>
 </div>
@@ -1050,26 +1060,26 @@ dass die Datei jeweils wieder geschlossen wurde.</p>
 <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">5</span><span class="p">):</span>
     <span class="n">sleep</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span>
     <span class="n">now</span> <span class="o">=</span> <span class="n">datetime</span><span class="o">.</span><span class="n">now</span><span class="p">()</span>
-    <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;spam.dat&#39;</span><span class="p">,</span> <span class="s1">&#39;a&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">datei</span><span class="p">:</span>
-        <span class="n">msg</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">now</span><span class="si">:</span><span class="s1">%H:%M:%S</span><span class="si">}</span><span class="s1"> - Durchlauf </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="se">\n</span><span class="s1">&#39;</span>
+    <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'spam.dat'</span><span class="p">,</span> <span class="s1">'a'</span><span class="p">)</span> <span class="k">as</span> <span class="n">datei</span><span class="p">:</span>
+        <span class="n">msg</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">now</span><span class="si">:</span><span class="s1">%H:%M:%S</span><span class="si">}</span><span class="s1"> - Durchlauf </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="se">\n</span><span class="s1">'</span>
         <span class="n">datei</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">msg</span><span class="p">)</span>
     <span class="k">if</span> <span class="n">datei</span><span class="o">.</span><span class="n">closed</span><span class="p">:</span>
-        <span class="n">msg</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">now</span><span class="si">:</span><span class="s1">%H:%M:%S</span><span class="si">}</span><span class="s1"> - Datei geschlossen&#39;</span>
+        <span class="n">msg</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">now</span><span class="si">:</span><span class="s1">%H:%M:%S</span><span class="si">}</span><span class="s1"> - Datei geschlossen'</span>
         <span class="nb">print</span><span class="p">(</span><span class="n">msg</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>16:16:27 - Datei geschlossen
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>20:48:12 - Datei geschlossen
 </pre></div>
 </div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>16:16:32 - Datei geschlossen
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>20:48:17 - Datei geschlossen
 </pre></div>
 </div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>16:16:37 - Datei geschlossen
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>20:48:22 - Datei geschlossen
 </pre></div>
 </div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>16:16:42 - Datei geschlossen
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>20:48:27 - Datei geschlossen
 </pre></div>
 </div>
 </div>
@@ -1081,10 +1091,10 @@ dass die Datei jeweils wieder geschlossen wurde.</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>16:16:27 - Durchlauf 1
-16:16:32 - Durchlauf 2
-16:16:37 - Durchlauf 3
-16:16:42 - Durchlauf 4
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>20:48:12 - Durchlauf 1
+20:48:17 - Durchlauf 2
+20:48:22 - Durchlauf 3
+20:48:27 - Durchlauf 4
 </pre></div>
 </div>
 </div>
@@ -1094,13 +1104,13 @@ mehrere Parametersätze durchführen möchte, sollte man im Hinterkopf behalten,
 dass es sich bei dem Namen, der beim Öffnen der Datei angegeben werden muss,
 einfach um eine Zeichenkette handelt, die entsprechend konstruiert werden
 kann. So hat man die Möglichkeit, entweder Parameter im Dateinamen unterzubringen
-oder die Dateien durchzunummerieren. Wir wollen letzteres an einem Beispiel
+oder die Dateien durchzunummerieren. Wir wollen Letzteres an einem Beispiel
 demonstrieren.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">16</span><span class="p">):</span>
-    <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;mydata_</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s1">04</span><span class="si">}</span><span class="s1">.dat&#39;</span><span class="p">,</span> <span class="s1">&#39;w&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">datei</span><span class="p">:</span>
-        <span class="n">datei</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Datei Nr. </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+    <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="sa">f</span><span class="s1">'mydata_</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s1">04</span><span class="si">}</span><span class="s1">.dat'</span><span class="p">,</span> <span class="s1">'w'</span><span class="p">)</span> <span class="k">as</span> <span class="n">datei</span><span class="p">:</span>
+        <span class="n">datei</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Datei Nr. </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1124,7 +1134,7 @@ mydata_0004.dat  mydata_0008.dat  mydata_0012.dat
 für die Nummer der Datei ein hinreichend breites Feld vorzusehen und die
 freien Stellen mit Nullen zu füllen.</p>
 <p>Ganz unabhängig davon, wie man den Dateinamen wählt, ist es sinnvoll,
-Informationen, die erforderlich sind um die Daten zu erzeugen, zu Beginn der
+Informationen, die erforderlich sind, um die Daten zu erzeugen, zu Beginn der
 Datei abzuspeichern. Dazu gehören nicht nur die verwendeten Parameter, sondern
 auch Information über die verwendete Programmversion. Damit lässt sich im Fall
 eines Fehlers im Programm auch im Nachhinein entscheiden, ob die Daten hiervon
@@ -1164,7 +1174,7 @@ betroffen sind.</p>
 <div class="prev-next-area">
     <a class="left-prev"
        href="sequenzen.html"
-       title="previous page">
+       title="Vorherige Seite">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">zurück</p>
@@ -1173,7 +1183,7 @@ betroffen sind.</p>
     </a>
     <a class="right-next"
        href="scipy.html"
-       title="next page">
+       title="Nächste Seite">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">weiter</p>
         <p class="prev-next-title"><span class="section-number">8. </span>Numerische Programmbibliotheken am Beispiel von NumPy/SciPy</p>
@@ -1187,15 +1197,17 @@ betroffen sind.</p>
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Inhalt
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#eingabe-uber-die-kommandozeile-und-die-tastatur">7.1. Eingabe über die Kommandozeile und die Tastatur</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lesen-von-dateien">7.2. Lesen von Dateien</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#schreiben-von-dateien">7.3. Schreiben von Dateien</a></li>
@@ -1223,7 +1235,7 @@ Durch Gert-Ludwig Ingold
 
   <p class="copyright">
     
-      © Copyright CC-BY.
+      © Copyright CC-BY
       <br/>
     
   </p>
@@ -1247,8 +1259,8 @@ Durch Gert-Ludwig Ingold
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>

@@ -105,7 +105,7 @@ for n in range(2):
     print(f"Schleifendurchlauf {n+1}")
     print("Das war's.")
 ```
-Rückt man die letzte Zeile dagegen aus, so wird sie erst ausgeführt nachdem
+Rückt man die letzte Zeile dagegen aus, so wird sie erst ausgeführt, nachdem
 die Schleife zweimal durchlaufen wurde.
 ```{code-cell} python
 for n in range(2):
@@ -174,7 +174,7 @@ Würde man auf die Klammern verzichten, so wäre nur die der `for`-Anweisung fol
 Zeile, also Zeile 7, Bestandteil der Schleife. Dagegen befände sich Zeile 8 trotz
 der Einrückung nicht mehr im Schleifenkörper.
 
-Schleifen werden in Python häufig anders organisiert als dies in Sprachen wie
+Schleifen werden in Python häufig anders organisiert, als dies in Sprachen wie
 Fortran und C der Fall ist. Diesen Unterschied können wir durch zwei
 Realisierungen der gleichen Problemstellung illustrieren. Im {numref}`vorschau`
 hatten wir eine Implementation des Schere-Papier-Stein-Spiels in Python
@@ -210,7 +210,7 @@ der Liste geht. Der Code ist insgesamt etwas leichter zu lesen und schneller zu
 schreiben als der Code der ersten Variante und wird daher normalerweise von
 Python-Programmierern bevorzugt.
 
-Wir betrachten noch ein zweites Beispiel, das von seiner Struktur gerade beim
+Wir betrachten noch ein zweites Beispiel, das von seiner Struktur her gerade beim
 numerischen Arbeiten typisch ist. Dabei wollen wir die Kreiszahl π mit Hilfe
 der Summendarstellung
 
@@ -231,7 +231,7 @@ print(sqrt(6*summe))
 Den maximalen Summationsindex hätten wir hier auch direkt in das Argument der
 {func}`range`-Funktion schreiben können. Wollen wir diesen Wert aber ändern, so
 ist die betreffende Stelle leichter zu finden, da der Variablenname `nmax` auf
-die Bedeutung dieses Wert hinweist.
+die Bedeutung dieses Werts hinweist.
 
 Zwei Aspekte wollen wir an diesem Beispiel betonen. Zum einen übersieht man leicht,
 dass im Nenner nicht einfach `n**2` stehen darf. Dies würde zu einer Division durch
@@ -241,7 +241,7 @@ schreiben.
 
 Ein zweiter Aspekt wird gerne übersehen. Im Schleifenkörper, der hier nur aus der
 vorletzten Zeile besteht, wird wie bei jeder Zuweisung zunächst die rechte Seite
-ausgewertet. Dabei erwartet der Pythoninterpreter schon beim ersten Durchlauf, dass
+ausgewertet. Dabei erwartet der Python-Interpreter schon beim ersten Durchlauf, dass
 die Variable `summe` einen Wert besitzt. Auch wenn wir einen fehlenden Wert intuitiv
 einfach auf null setzen würden, ist es für Python ein großer Unterschied, ob eine
 Variable den Wert null hat oder überhaupt keinen Wert besitzt. Dies bedeutet, dass
@@ -291,8 +291,8 @@ abgearbeitet.
 
 Gerade in einer doppelten Schleife ist die Einrückung wichtig, die darüber bestimmt,
 in welcher Schleife eine Befehlszeile abgearbeitet wird. Da die `print`-Anweisung
-relativ zur inneren Schleife eingerückt ist, wird sie in dieser ausgeführt. und
-entsprechend werden zusätzlich zum Tabellenkopf vier Zeile ausgegeben. Würde man die
+relativ zur inneren Schleife eingerückt ist, wird sie in dieser ausgeführt, und
+entsprechend werden zusätzlich zum Tabellenkopf vier Zeilen ausgegeben. Würde man die
 letzte Zeile nur vier Leerzeichen weit einrücken, würde sie in die äußere Schleife
 wandern und nur zweimal ausgeführt werden.
 
@@ -332,13 +332,13 @@ zugewiesen wurde, in unserem Fall also `True`.
 
 Bei der gerade besprochenen `for`-Schleife kennt man im Vorhinein die Zahl der
 Durchläufe. Dies ist jedoch nicht immer der Fall. Gelegentlich möchte man eine
-Schleife ausführen, so lange eine bestimmte Bedingung erfüllt ist. Einen eher
+Schleife ausführen, solange eine bestimmte Bedingung erfüllt ist. Einen eher
 untypischen Fall hatten wir in {numref}`vorschau` kennengelernt. Dort war die
 Bedingung immer wahr, so dass die Schleife, zumindest im Prinzip, unendlich
 lange laufen konnte. In unserem Beispiel wollen wir dagegen eine Bedingung
 stellen, die entweder wahr oder falsch sein kann.
 
-Konkret wollen wir uns vorstellen, dass wir mit einem Würfel so lange würfeln
+Konkret wollen wir uns vorstellen, dass wir mit einem Würfel so lange würfeln,
 bis wir eine Sechs erhalten. Wir wollen uns fragen, wie lange es im Mittel
 dauert, bis wir eine Sechs gewürfelt haben und welche Wurfanzahl die häufigste
 ist. Diese Fragen lassen sich mathematisch streng beantworten, aber wir wollen
@@ -390,7 +390,7 @@ Block fortgesetzt.
 
 Aufmerksamen Leserinnen und Lesern fällt in diesem Code vielleicht auf, dass der
 Code für das Würfeln wiederholt wird. Am Ende von {numref}`vorschau` hatten wir
-darauf angewiesen, dass in solchen Fällen die Gefahr von Programmierfehlern droht.
+darauf hingewiesen, dass in solchen Fällen die Gefahr von Programmierfehlern droht.
 Dies könnte beispielsweise der Fall sein, wenn man statt für einen normalen Würfel
 das Programm auf einen der in {numref}`fig:wuerfel` gezeigten Würfel mit 12 oder 20
 Flächen übertragen möchte. Dann kann es passieren, dass man aus Versehen nur einen
@@ -480,13 +480,13 @@ Hier wird zu Beginn der Anfangswert des Zählers `ncasts` schon im Vorgriff
 auf das anschließende Würfeln auf eins gesetzt. Auch die letzten beiden
 Zeilen wurden geändert, was aber nichts mit dem Code in der Funktion
 `wait_for_six`zu tun hat. Diese Änderung soll lediglich dafür sorgen, dass
-statt einem Histogramm der Mittelwert der Würfe ausgegeben wird. Da das
+statt eines Histogramms der Mittelwert der Würfe ausgegeben wird. Da das
 angezeigte Ergebnis auf einer endlichen Anzahl von Versuchen beruht, weicht
 es ein wenig vom analytischen Ergebnis, nämlich 6, ab.
 
 Ein Nachteil dieser Lösung besteht darin, dass man das Ergebnis des Wurfes
 nicht ausgeben kann, da es keiner Variable zugewiesen wird. Seit Python 3.8
-lässt sich dieses Problem mit dem sogenannten Walroß-Operator `:=` lösen,
+lässt sich dieses Problem mit dem sogenannten Walross-Operator `:=` lösen,
 dessen Name sich auf die Augen und Stoßzähne eines Walrosses bezieht. Der
 Code könnte dann folgendermaßen aussehen.
 ```{code-cell} python
@@ -503,7 +503,7 @@ def wait_for_six():
 wait_for_six()
 ```
 
-Eine `do … while`- oder `repeat … until`-Konstruktion, bei der Bedingung
+Eine `do … while`- oder `repeat … until`-Konstruktion, bei der die Bedingung
 tatsächlich erst am Ende abgeprüft wird, lässt sich in Python mit einer
 Endlosschleife realisieren.
 ```{code-cell} python
@@ -529,10 +529,10 @@ angepasst werden muss, da das Verlassen erfolgen soll, falls eine
 
 Abschließend sei betont, dass der Programmierer bei der Verwendung von
 `while`-Schleifen und ähnlichen Konstrukten selbst dafür verantwortlich
-ist sicherzustellen, dass die Schleife irgendwann beendet wird.
+ist, sicherzustellen, dass die Schleife irgendwann beendet wird.
 Andernfalls liegt eine Endlosschleife vor und das Programm muss von außen
 abgebrochen werden. Eine Endlosschleife hat dabei nicht immer die mehr
-oder wenige offensichtliche Form wie im obigen Code mit `while 1` oder
+oder weniger offensichtliche Form wie im obigen Code mit `while 1` oder
 `while True`. Vergisst man zum Beispiel, eine für die Bedingung relevante
 Variable zu aktualisieren, so kann es sein, dass die `while`-Schleife nie
 zu einem Ende kommt. Ein sehr simples Beispiel zeigt das folgende Codestück.
@@ -577,7 +577,7 @@ Code-Block wird ausgeführt. Andernfalls wird dieser Block einfach übersprungen
 schon von den `for`- und `while`-Schleifen kennen, ist der Code-Block, der zur `if`-Anweisung
 gehört, durch die Einrückung kenntlich gemacht. Die `print`-Anweisung in der letzten Zeile ist
 nicht mehr eingerückt und gehört damit weder zur `if`-Anweisung noch zur `for`-Schleife. Sie
-wir also erst am Ende des Programmlaufs genau einmal ausgeführt.
+wird also erst am Ende des Programmlaufs genau einmal ausgeführt.
 
 Besteht der Code-Block einer `if`-Anweisung nur aus einer einzigen Zeile, so kann man den gesamten
 Code in einer einzigen Zeile schreiben. Dies ist allerdings nur sinnvoll, wenn die Anweisung im
@@ -610,7 +610,7 @@ for year in range(1860, 2210):
         else:
             print(year)
 ```
-In der dritten Zeile wird der logische Ausdruck, der auswertet, ob es sich beidem vorgegebenen
+In der dritten Zeile wird der logische Ausdruck, der auswertet, ob es sich bei dem vorgegebenen
 Jahr um ein Schaltjahr handelt, der Variable `is_leapyear` zugewiesen. Nur wenn diese Variable
 den Wert `True` besitzt, wird das Jahr ausgegeben. Alternativ hätte man natürlich auch eine
 Funktion definieren können.
@@ -632,7 +632,7 @@ Die letzten vier Zeilen dieser beiden Codebeispiele illustrieren zugleich eine E
 `if`-Anweisung, in der auch eine Alternative im `else`-Zweig vorgesehen ist. Falls `nyear % 12`
 den Wahrheitswert `True` ergibt, also bei der Division von `nyear` durch 12 ein Rest bleibt, wird
 der `if`-Zweig ausgeführt. Nach der Jahreszahl wird dann noch ein Leerzeichen ausgegeben, der
-Zeilenumbruch entfällt aber. Im allen anderen Fällen, also wenn `nyear` ohne Rest durch 12 teilbar
+Zeilenumbruch entfällt aber. In allen anderen Fällen, also wenn `nyear` ohne Rest durch 12 teilbar
 ist, wird die Anweisung im `else`-Zweig ausgeführt, so dass nach der Ausgabe der Jahreszahl ein 
 Zeilenumbruch folgt. Auf diese Weise werden zwölf Jahreszahlen je Zeile ausgegeben.
 
@@ -641,7 +641,7 @@ zugehörige `if`-Anweisung.  Wäre sie nur einfach eingerückt, würde sie die
 Alternative zur ersten `if`-Anweisung bilden. In diesem Fall würde jedes Jahr
 zwischen 1860 und 2209 mit Ausnahme jedes zwölften Schaltjahres ausgegeben
 werden. Nach den Schaltjahren würde nur ein Leerzeichen gesetzt werden, aber
-auf ein Zeilenumbruch verzichtet werden. Dagegen würde nach jedem Jahr, das
+auf einen Zeilenumbruch verzichtet werden. Dagegen würde nach jedem Jahr, das
 kein Schaltjahr ist, ein Zeilenumbruch vorgenommen werden. Korrektes Einrücken
 ist also essentiell dafür, dass der Code wie gewünscht abgearbeitet wird.
 ```{code-cell} python
@@ -678,7 +678,7 @@ print(year, end=end_string)
 ```
 verwenden. 
 
-Die `if … else`-Konstruktion lässt in der bisher besprochene Weise zwei mögliche Wege abhängig
+Die `if … else`-Konstruktion lässt in der bisher besprochenen Weise zwei mögliche Wege abhängig
 davon zu, ob eine Bedingung erfüllt ist oder nicht. Man kann aber auch mehr als zwei Alternativen
 vorsehen. Eine erste Möglichkeit, die noch nicht wirklich optimal ist, beruht auf einer Schachtelung
 von `if…else`-Verzweigungen.
@@ -719,13 +719,13 @@ for n in range(-2, 3):
 Nachdem die `2` als positive Zahl erkannt und entsprechend behandelt wurde, wurde wegen des in `elif`
 enthaltenen `else` nicht mehr überprüft, ob die Zahl auch gerade ist.
 
-Im Prinzip kann man mehrere `elif`-Ebenen in einer Verzweigungsstruktur vorsehen. Als erstes muss jedoch
+Im Prinzip kann man mehrere `elif`-Ebenen in einer Verzweigungsstruktur vorsehen. Als Erstes muss jedoch
 immer eine `if`-Verzweigung stehen. Ein abschließendes `else`, das alle nicht behandelten Fälle abfängt,
 kann, muss aber nicht am Ende der Verzweigungsstruktur stehen. Zu bedenken ist allerdings, dass eine lange
-Hierarchie von Verzweigungen insbesondere dann nicht günstig ist, wenn erst eine der unteren Bedingung
+Hierarchie von Verzweigungen insbesondere dann nicht günstig ist, wenn erst eine der unteren Bedingungen
 erfüllt ist, da dann zunächst einmal viele Bedingungen erfolglos ausgewertet werden müssen. In einem solchen
-Fall kann zumindest versuchen, dafür zu sorgen, dass die wahrscheinlichsten Fälle weiter oben stehen. In
-vielen Fällen kann man aber einen zusammengesetzten Datentyp, das so genannte `dictionary` verwenden, das wir
+Fall kann man zumindest versuchen, dafür zu sorgen, dass die wahrscheinlichsten Fälle weiter oben stehen. In
+vielen Fällen kann man aber einen zusammengesetzten Datentyp, das sogenannte `dictionary`, verwenden, das wir
 im {numref}`dictionaries` genauer besprechen werden.
 
 (exceptions)=
@@ -739,7 +739,7 @@ in geeigneter Weise behandeln. Zur Illustration betrachten wir die Funktion
 $$f(x)=\frac{\sin(x)}{x}\,.$$
 
 Eine numerische Auswertung dieser Funktion an der Stelle $x=0$ führt zu einer Division durch null und
-damit zu einem `ZeroDivisionError` obwohl der Wert der Funktion im Grenzübergang $x\to 0$ gleich $1$ ist.
+damit zu einem `ZeroDivisionError`, obwohl der Wert der Funktion im Grenzübergang $x\to 0$ gleich $1$ ist.
 
 Den speziellen Wert bei $x=0$ könnte man nun mit Hilfe einer Verzweigung behandeln.
 ```{code-cell} python
@@ -804,7 +804,7 @@ erzwingt. Dadurch ist es leicht möglich, den `try`-Block auf den relevanten Cod
 
 Abschließend wollen wir noch kurz demonstrieren, wie man Ausnahmen selbst gezielt zur Fehlerbehandlung 
 einsetzen kann. Dazu greifen wir auf die Funktion `get_result` des Spiels zurück, das wir in {numref}`vorschau`
-gesprochen hatten. Dabei mussten die beiden Argumente ganze Zahlen zwischen 0 und 2 einschließlich sein.
+besprochen hatten. Dabei mussten die beiden Argumente ganze Zahlen zwischen 0 und 2 einschließlich sein.
 Für unsere Zwecke nehmen wir an, dass sichergestellt sei, dass die Argumente ganze Zahlen sind. Wir
 wollen aber den Fehlerfall von Argumenten außerhalb des vorgegebenen Bereichs behandeln.
 ```{code-cell} python

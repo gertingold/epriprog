@@ -16,45 +16,48 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-
-  
-  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
-    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="_static/basic.css?v=9d506d31" />
   
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="_static/documentation_options.js?v=91fba89f"></script>
     <script src="_static/doctools.js?v=9a2dae69"></script>
     <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="_static/copybutton.js?v=f281be69"></script>
-    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
-    <script>let toggleHintShow = 'Click to show';</script>
-    <script>let toggleHintHide = 'Click to hide';</script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Klicken zum Anzeigen';</script>
+    <script>let toggleHintHide = 'Klicken zum Ausblenden';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
     <script src="_static/translations.js?v=79cc9f76"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
@@ -62,40 +65,37 @@
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'vorschau';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Stichwortverzeichnis" href="genindex.html" />
     <link rel="search" title="Suche" href="search.html" />
     <link rel="next" title="3. Einfache Datentypen, Variablen und Zuweisungen" href="datentypen.html" />
     <link rel="prev" title="1. Einleitung" href="einleitung.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="de"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
   </head>
+  <body data-default-mode="">
   
   
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Zum Hauptinhalt springen</a></div>
 
-  
-  
-  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
-    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
+    <i class="fa-solid fa-arrow-up"></i>Zurück zum Anfang</button>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="search.html"
       method="get">
@@ -103,7 +103,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -111,15 +110,59 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
-  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Versionswarnung"></aside>
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Website-Navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="Auf dieser Seite">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
     </header>
   
 
@@ -128,7 +171,8 @@
       
       
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -158,15 +202,11 @@
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Suche</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         <ul class="current nav bd-sidenav">
@@ -190,9 +230,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -323,7 +368,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Vollbildmodus"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -337,25 +382,17 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Farbmodus" data-bs-title="Farbmodus"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Hell"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dunkel"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Systemeinstellungen"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -377,7 +414,7 @@ document.write(`
                 <h2> Inhalt </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#analyse-experimenteller-daten">2.1. Analyse experimenteller Daten</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ein-erstes-python-skript">2.2. Ein erstes Python-Skript</a></li>
 </ul>
@@ -436,7 +473,7 @@ anderem eine Datei <code class="docutils literal notranslate"><span class="pre">
 wollen. Die ersten Zeilen der von der phyphox-Anwendung
 »Zentripetalbeschleunigung« erzeugten Datei könnten z.B.  folgendermaßen
 aussehen</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="s2">&quot;Time (s)&quot;</span><span class="p">,</span><span class="s2">&quot;Angular velocity (rad/s)&quot;</span><span class="p">,</span><span class="s2">&quot;Acceleration (m/s^2)&quot;</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="s2">"Time (s)"</span><span class="p">,</span><span class="s2">"Angular velocity (rad/s)"</span><span class="p">,</span><span class="s2">"Acceleration (m/s^2)"</span>
 <span class="mf">5.679032520E-1</span><span class="p">,</span><span class="mf">2.767693656E-4</span><span class="p">,</span><span class="mf">3.547039304E-2</span>
 <span class="mf">1.069169732E0</span><span class="p">,</span><span class="mf">4.100045423E-4</span><span class="p">,</span><span class="mf">9.018626044E-3</span>
 <span class="mf">1.570451470E0</span><span class="p">,</span><span class="mf">4.192697651E-4</span><span class="p">,</span><span class="mf">6.790971510E-3</span>
@@ -453,7 +490,7 @@ sich mit gängigen Tabellenkalkulationsprogrammen wie LibreOffice oder Microsoft
 Excel öffnen und bearbeiten.</p>
 <p>Wir wollen nun durch einzelne Schritte der Datenanalyse gehen, die man gut in
 einem Jupyter-Notebook durchführen kann. Da wir auf frei verfügbare Programmpakete
-zurückgreifen wollen, um Daten graphisch darzustellen und die Daten an eine
+zurückgreifen wollen, um Daten grafisch darzustellen und die Daten an eine
 Funktion zu fitten, importieren wir zunächst Namensräume von drei Bibliotheken.</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">scipy</span><span class="w"> </span><span class="kn">import</span> <span class="n">optimize</span>
@@ -462,8 +499,8 @@ Funktion zu fitten, importieren wir zunächst Namensräume von drei Bibliotheken
 </div>
 <p>In einem nächsten Schritt werden die Daten aus der Datei eingelesen und die
 einzelnen Spalten entsprechenden Variablen zugeordnet.</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s2">&quot;Data.csv&quot;</span><span class="p">)</span> <span class="k">as</span> <span class="n">csvfile</span><span class="p">:</span>
-    <span class="n">data</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">loadtxt</span><span class="p">(</span><span class="n">csvfile</span><span class="p">,</span> <span class="n">skiprows</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">delimiter</span><span class="o">=</span><span class="s1">&#39;,&#39;</span><span class="p">)</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s2">"Data.csv"</span><span class="p">)</span> <span class="k">as</span> <span class="n">csvfile</span><span class="p">:</span>
+    <span class="n">data</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">loadtxt</span><span class="p">(</span><span class="n">csvfile</span><span class="p">,</span> <span class="n">skiprows</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">delimiter</span><span class="o">=</span><span class="s1">','</span><span class="p">)</span>
     
 <span class="n">time</span> <span class="o">=</span> <span class="n">data</span><span class="p">[:,</span> <span class="mi">0</span><span class="p">]</span>
 <span class="n">angular_velocity</span> <span class="o">=</span> <span class="n">data</span><span class="p">[:,</span> <span class="mi">1</span><span class="p">]</span>
@@ -474,12 +511,12 @@ einzelnen Spalten entsprechenden Variablen zugeordnet.</p>
 <a class="reference external" href="https://numpy.org">NumPy-Bibliothek</a> sorgen wir durch Angabe von <code class="docutils literal notranslate"><span class="pre">skiprows</span></code>
 dafür, dass die erste Zeile nicht als Datenzeile behandelt wird. Zudem legen
 wir mit Hilfe des Arguments <code class="docutils literal notranslate"><span class="pre">delimiter</span></code> das Komma als Trennzeichen fest.</p>
-<p>Damit sind wir schon in der Lage, uns einen graphischen Überblick über die
+<p>Damit sind wir schon in der Lage, uns einen grafischen Überblick über die
 Daten zu verschaffen, indem wir beispielsweise die gemessene Winkelgeschwindigkeit
 über der Zeit auftragen. Damit die Bedeutung der Achsen klar wird, sehen wir auch
 eine entsprechende Beschriftung vor.</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">&quot;$t$&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;$\omega$&quot;</span><span class="p">)</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"$t$"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">"$\omega$"</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">time</span><span class="p">,</span> <span class="n">angular_velocity</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -493,9 +530,9 @@ eine entsprechende Beschriftung vor.</p>
 <p>Um den eingangs erwähnten Zusammenhang zwischen Winkelgeschwindigkeit und
 Beschleunigung analysieren zu können, ist es aber sinnvoller, diese beiden
 Größen gegeneinander aufzutragen.</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;$\omega$&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">&quot;$a$&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">angular_velocity</span><span class="p">,</span> <span class="n">acceleration</span><span class="p">,</span> <span class="s2">&quot;.&quot;</span><span class="p">)</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">"$\omega$"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"$a$"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">angular_velocity</span><span class="p">,</span> <span class="n">acceleration</span><span class="p">,</span> <span class="s2">"."</span><span class="p">)</span>
 </pre></div>
 </div>
 <figure class="align-default" id="fig-datenanalyse-2">
@@ -527,10 +564,10 @@ jeden freien Parameter den gefundenen Optimalwert. In unserem Fall ist
 dies lediglich der Wert <code class="docutils literal notranslate"><span class="pre">popt[0]</span></code>, der den Abstand zwischen Sensor und
 Drehachse angibt.</p>
 <p>Um die Qualität des Fits optisch beurteilen zu können, ist es sinnvoll,
-die gefundene Funktion graphisch mit den Daten zusammen aufzutragen.</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;$\omega$&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">&quot;$a$&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">angular_velocity</span><span class="p">,</span> <span class="n">acceleration</span><span class="p">,</span> <span class="s2">&quot;.&quot;</span><span class="p">)</span>
+die gefundene Funktion grafisch mit den Daten zusammen aufzutragen.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">"$\omega$"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"$a$"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">angular_velocity</span><span class="p">,</span> <span class="n">acceleration</span><span class="p">,</span> <span class="s2">"."</span><span class="p">)</span>
 <span class="n">xvalues</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">20</span><span class="p">)</span>
 <span class="n">yvalues</span> <span class="o">=</span> <span class="n">fit_func</span><span class="p">(</span><span class="n">xvalues</span><span class="p">,</span> <span class="n">popt</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">xvalues</span><span class="p">,</span> <span class="n">yvalues</span><span class="p">)</span>
@@ -538,7 +575,7 @@ die gefundene Funktion graphisch mit den Daten zusammen aufzutragen.</p>
 </div>
 <p>Dazu wird in den drei letzten Zeilen zunächst ein Vektor mit <span class="math notranslate nohighlight">\(x\)</span>-Werten
 und anschließend unter Verwendung der Fitfunktion die zugehörigen <span class="math notranslate nohighlight">\(y\)</span>-Werte
-erzeugt, die abschließend graphisch gemeinsam mit den Messdaten dargestellt
+erzeugt, die abschließend grafisch gemeinsam mit den Messdaten dargestellt
 werden.</p>
 <figure class="align-default" id="fig-datenanalyse-3">
 <a class="reference internal image-reference" href="_images/datenanalyse_3.png"><img alt="_images/datenanalyse_3.png" src="_images/datenanalyse_3.png" style="width: 10cm;" />
@@ -559,11 +596,11 @@ Auftragung sinnvoll, da sich der Zusammenhang</p>
 Dabei ist es im Prinzip unerheblich, ob man wie hier den dekadischen Logarithmus
 oder aber den natürlichen Logarithmus verwendet. Daher tragen wir unsere
 Messdaten jetzt doppelt-logarithmisch auf.</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">xscale</span><span class="p">(</span><span class="s1">&#39;log&#39;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">yscale</span><span class="p">(</span><span class="s1">&#39;log&#39;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;$\omega$&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">&quot;$a$&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">angular_velocity</span><span class="p">,</span> <span class="n">acceleration</span><span class="p">,</span> <span class="s1">&#39;.&#39;</span><span class="p">)</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">xscale</span><span class="p">(</span><span class="s1">'log'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">yscale</span><span class="p">(</span><span class="s1">'log'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">"$\omega$"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"$a$"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">angular_velocity</span><span class="p">,</span> <span class="n">acceleration</span><span class="p">,</span> <span class="s1">'.'</span><span class="p">)</span>
 </pre></div>
 </div>
 <figure class="align-default" id="fig-datenanalyse-4">
@@ -582,15 +619,15 @@ Winkelgeschwindigkeit größer als 1 1/s berücksichtigen wollen. Dazu definiere
 uns zunächst eine Variable <code class="docutils literal notranslate"><span class="pre">validdata</span></code>, die die betreffenden Messpunkte identifiziert.
 Mit ihrer Hilfe können wir die Messdaten auf die gewünschten Daten reduzieren. Zur
 Kontrolle stellen wir die so erhaltene Untermenge an Daten gleich noch einmal
-graphisch dar.</p>
+grafisch dar.</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">validdata</span> <span class="o">=</span> <span class="n">angular_velocity</span> <span class="o">&gt;</span> <span class="mi">1</span>
 <span class="n">angular_velocity_1</span> <span class="o">=</span> <span class="n">angular_velocity</span><span class="p">[</span><span class="n">validdata</span><span class="p">]</span>
 <span class="n">acceleration_1</span> <span class="o">=</span> <span class="n">acceleration</span><span class="p">[</span><span class="n">validdata</span><span class="p">]</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">xscale</span><span class="p">(</span><span class="s1">&#39;log&#39;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">yscale</span><span class="p">(</span><span class="s1">&#39;log&#39;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;$\omega$&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">&quot;$a$&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">angular_velocity_1</span><span class="p">,</span> <span class="n">acceleration_1</span><span class="p">,</span> <span class="s1">&#39;.&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xscale</span><span class="p">(</span><span class="s1">'log'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">yscale</span><span class="p">(</span><span class="s1">'log'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">"$\omega$"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"$a$"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">angular_velocity_1</span><span class="p">,</span> <span class="n">acceleration_1</span><span class="p">,</span> <span class="s1">'.'</span><span class="p">)</span>
 </pre></div>
 </div>
 <figure class="align-default" id="fig-datenanalyse-5">
@@ -608,9 +645,9 @@ die Daten auch auf einer linearen Skala darstellen und erhalten ein Bild, das
 äquivalent zur doppelt-logarithmischen Auftragung ist.</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">log_angular_velocity</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">log10</span><span class="p">(</span><span class="n">angular_velocity_1</span><span class="p">)</span>
 <span class="n">log_acceleration</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">log10</span><span class="p">(</span><span class="n">acceleration_1</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;$\log_</span><span class="si">{10}</span><span class="s2">(\omega)$&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;$\log_</span><span class="si">{10}</span><span class="s2">(a)$&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">log_angular_velocity</span><span class="p">,</span> <span class="n">log_acceleration</span><span class="p">,</span> <span class="s1">&#39;.&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">"$\log_</span><span class="si">{10}</span><span class="s2">(\omega)$"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">"$\log_</span><span class="si">{10}</span><span class="s2">(a)$"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">log_angular_velocity</span><span class="p">,</span> <span class="n">log_acceleration</span><span class="p">,</span> <span class="s1">'.'</span><span class="p">)</span>
 </pre></div>
 </div>
 <figure class="align-default" id="fig-datenanalyse-6">
@@ -647,9 +684,9 @@ verzichten. Der Abstand zwischen Sensor und Drehachse ergibt sich aus
 passt. Abschließend stellen wir nochmals unsere Messdaten zusammen mit dem
 linearen Fit dar, um uns auch auf diese Weise davon zu überzeugen, wie gut die
 Fitfunktion die Messdaten beschreibt.</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;$\log_</span><span class="si">{10}</span><span class="s2">(\omega)$&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;$\log_</span><span class="si">{10}</span><span class="s2">(a)$&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">log_angular_velocity</span><span class="p">,</span> <span class="n">log_acceleration</span><span class="p">,</span> <span class="s1">&#39;.&#39;</span><span class="p">)</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">"$\log_</span><span class="si">{10}</span><span class="s2">(\omega)$"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">"$\log_</span><span class="si">{10}</span><span class="s2">(a)$"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">log_angular_velocity</span><span class="p">,</span> <span class="n">log_acceleration</span><span class="p">,</span> <span class="s1">'.'</span><span class="p">)</span>
 <span class="n">xvalues</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mf">0.4</span><span class="p">,</span> <span class="mf">1.4</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">xvalues</span><span class="p">,</span> <span class="n">popt</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">*</span><span class="n">xvalues</span><span class="o">+</span><span class="n">popt</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span>
 </pre></div>
@@ -665,14 +702,13 @@ Auftragung zusammen mit einem linearen Fit</span><a class="headerlink" href="#fi
 <p>Damit haben wir an einem Beispiel vorgeführt, wie eine einfache Datenanalyse
 mit Hilfe von Python unter Verwendung einiger wissenschaftlicher Programmbibliotheken
 vorgenommen werden kann. Die hier zusammengestellte Information, also Code, Abbildungen
-und Beschreibung würde man in der Praxis in einem einzigen Jupyter-Notebook
+und Beschreibung, würde man in der Praxis in einem einzigen Jupyter-Notebook
 zusammenfassen und damit die Strategie der Datenanalyse sowie die Ergebnisse
 in einer Datei dokumentieren.</p>
 </section>
 <section id="ein-erstes-python-skript">
 <h2><span class="section-number">2.2. </span>Ein erstes Python-Skript<a class="headerlink" href="#ein-erstes-python-skript" title="Link to this heading">#</a></h2>
-<p>Unser zweites Beispiel implementiert das Spiel <a class="reference external" href="https://de.wikipedia.org/wiki/Schere,_Stein,_Papier">»Schere, Stein,
-Papier«</a>, wobei der
+<p>Unser zweites Beispiel implementiert das <a class="reference external" href="https://de.wikipedia.org/wiki/Schere,_Stein,_Papier">»Schere-Stein-Papier-Spiel«</a>, wobei der
 Benutzer gegen den Computer spielt. Bei der folgenden Realisierung spielen
 <a class="reference external" href="https://de.wikipedia.org/wiki/Schere,_Stein,_Papier#Logik_und_Psychologie_des_Spiels">psychologische Aspekte des
 Spiels</a>
@@ -680,7 +716,7 @@ keine Rolle. Bevor wir das Programm ausführen und dann anschließend einen
 genaueren Blick auf den Code werfen, wollen wir kurz an die Spielregeln erinnern.
 Spieler und Computer wählen eines der drei Objekte Schere, Stein oder Papier.
 Die Schere schneidet das Papier, das Papier wickelt den Stein ein und der Stein
-macht die Schere stumpf. Daher gewinnt die Schere gegen dem Papier, das Papier gegen
+macht die Schere stumpf. Daher gewinnt die Schere gegen das Papier, das Papier gegen
 den Stein und der Stein wiederum gegen die Schere.</p>
 <aside class="margin sidebar">
 <p class="sidebar-title"></p>
@@ -695,38 +731,38 @@ leicht den gesamten Code in eine Datei kopieren.</p>
 <span class="linenos"> 3</span><span class="k">def</span><span class="w"> </span><span class="nf">get_result</span><span class="p">(</span><span class="n">n_self</span><span class="p">,</span> <span class="n">n_other</span><span class="p">):</span>
 <span class="linenos"> 4</span>    <span class="n">result</span> <span class="o">=</span> <span class="p">(</span><span class="n">n_self</span> <span class="o">-</span> <span class="n">n_other</span><span class="p">)</span> <span class="o">%</span> <span class="mi">3</span>
 <span class="linenos"> 5</span>    <span class="k">if</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-<span class="linenos"> 6</span>        <span class="k">return</span> <span class="s1">&#39;Das Spiel endete unentschieden.&#39;</span>
+<span class="linenos"> 6</span>        <span class="k">return</span> <span class="s1">'Das Spiel endete unentschieden.'</span>
 <span class="linenos"> 7</span>    <span class="k">elif</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
-<span class="linenos"> 8</span>        <span class="k">return</span> <span class="s1">&#39;Du hast gewonnen.&#39;</span>
-<span class="linenos"> 9</span>    <span class="k">return</span> <span class="s1">&#39;Du hast leider verloren.&#39;</span>
+<span class="linenos"> 8</span>        <span class="k">return</span> <span class="s1">'Du hast gewonnen.'</span>
+<span class="linenos"> 9</span>    <span class="k">return</span> <span class="s1">'Du hast leider verloren.'</span>
 <span class="linenos">10</span>
-<span class="linenos">11</span><span class="n">objekte</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Stein&#39;</span><span class="p">,</span> <span class="s1">&#39;Papier&#39;</span><span class="p">,</span> <span class="s1">&#39;Schere&#39;</span><span class="p">]</span>
-<span class="linenos">12</span><span class="n">info_text</span> <span class="o">=</span> <span class="p">(</span><span class="s1">&#39;</span><span class="se">\n</span><span class="s1">[0] Stein</span><span class="se">\n</span><span class="s1">&#39;</span>
-<span class="linenos">13</span>             <span class="s1">&#39;[1] Papier</span><span class="se">\n</span><span class="s1">&#39;</span>
-<span class="linenos">14</span>             <span class="s1">&#39;[2] Schere</span><span class="se">\n\n</span><span class="s1">&#39;</span>
-<span class="linenos">15</span>             <span class="s1">&#39;Gib eine Zahl zwischen 0 und 2 ein oder -1 zum Beenden: &#39;</span><span class="p">)</span>
+<span class="linenos">11</span><span class="n">objekte</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Stein'</span><span class="p">,</span> <span class="s1">'Papier'</span><span class="p">,</span> <span class="s1">'Schere'</span><span class="p">]</span>
+<span class="linenos">12</span><span class="n">info_text</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'</span><span class="se">\n</span><span class="s1">[0] Stein</span><span class="se">\n</span><span class="s1">'</span>
+<span class="linenos">13</span>             <span class="s1">'[1] Papier</span><span class="se">\n</span><span class="s1">'</span>
+<span class="linenos">14</span>             <span class="s1">'[2] Schere</span><span class="se">\n\n</span><span class="s1">'</span>
+<span class="linenos">15</span>             <span class="s1">'Gib eine Zahl zwischen 0 und 2 ein oder -1 zum Beenden: '</span><span class="p">)</span>
 <span class="linenos">16</span>
 <span class="linenos">17</span><span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
 <span class="linenos">18</span>    <span class="n">n_benutzer</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="n">info_text</span><span class="p">))</span>
 <span class="linenos">19</span>    <span class="k">if</span> <span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">n_benutzer</span> <span class="o">&lt;=</span> <span class="mi">2</span><span class="p">:</span>
 <span class="linenos">20</span>        <span class="n">n_computer</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">randrange</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
-<span class="linenos">21</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
-<span class="linenos">22</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Benutzer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_benutzer</span><span class="p">]</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
-<span class="linenos">23</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Computer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_computer</span><span class="p">]</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="linenos">21</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'-'</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
+<span class="linenos">22</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Benutzer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_benutzer</span><span class="p">]</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
+<span class="linenos">23</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Computer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_computer</span><span class="p">]</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 <span class="linenos">24</span>        <span class="nb">print</span><span class="p">(</span><span class="n">get_result</span><span class="p">(</span><span class="n">n_benutzer</span><span class="p">,</span> <span class="n">n_computer</span><span class="p">))</span>
-<span class="linenos">25</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
+<span class="linenos">25</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'-'</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
 <span class="linenos">26</span>    <span class="k">elif</span> <span class="n">n_benutzer</span> <span class="o">==</span> <span class="o">-</span><span class="mi">1</span><span class="p">:</span>
 <span class="linenos">27</span>        <span class="k">break</span>
 <span class="linenos">28</span>    <span class="k">else</span><span class="p">:</span>
-<span class="linenos">29</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\n</span><span class="s1">*** ungültige Eingabe</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="linenos">29</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\n</span><span class="s1">*** ungültige Eingabe</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
-<p>Bevor wir uns mit dem Programmcode beschäftigen, sehen wir uns zunächst eine
+<p>Bevor wir uns mit dem Programmcode beschäftigen, sehen wir uns zunächst einen
 Beispiellauf an. Das Programm sei in einer Datei <code class="docutils literal notranslate"><span class="pre">schere_stein_papier.py</span></code>
 abgespeichert, die jetzt unter der Kontrolle des Python-Interpreters ausgeführt
 wird. Nach einem Informationstext kann der Benutzer durch Eingabe einer Zahl
 zwischen 0 und 2 ein Objekt auswählen. Anschließend wählt der Computer ein
-Objekt und gibt das Spielergebnis aus. Danach sind weitere Spielrunden möglich
+Objekt und gibt das Spielergebnis aus. Danach sind weitere Spielrunden möglich,
 bis der Benutzer die Zahl -1 eingibt.</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span>$ python schere_stein_papier.py
 
@@ -768,7 +804,7 @@ Eingabe häufig nicht über die Tastatur und die Ausgabe über den Bildschirm
 erfolgen. Gerade umfangreichere Eingaben erfolgen durch das Einlesen einer oder
 auch mehrerer Dateien, die beispielsweise experimentelle Daten enthalten. Auch
 die Ausgabe wird häufig in Dateien erfolgen, zum Beispiel um die Daten für weitere
-Schritte wie eine graphische Aufbereitung zur Verfügung zu haben.</p>
+Schritte wie eine grafische Aufbereitung zur Verfügung zu haben.</p>
 <p>Sehen wir uns an, wo in unserem Beispielprogramm die Ein- und Ausgabe erfolgt.
 Die relevanten Zeilen sind farblich hervorgehoben.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="kn">import</span><span class="w"> </span><span class="nn">random</span>
@@ -776,66 +812,66 @@ Die relevanten Zeilen sind farblich hervorgehoben.</p>
 <span class="linenos"> 3</span><span class="k">def</span><span class="w"> </span><span class="nf">get_result</span><span class="p">(</span><span class="n">n_self</span><span class="p">,</span> <span class="n">n_other</span><span class="p">):</span>
 <span class="linenos"> 4</span>    <span class="n">result</span> <span class="o">=</span> <span class="p">(</span><span class="n">n_self</span> <span class="o">-</span> <span class="n">n_other</span><span class="p">)</span> <span class="o">%</span> <span class="mi">3</span>
 <span class="linenos"> 5</span>    <span class="k">if</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-<span class="linenos"> 6</span>        <span class="k">return</span> <span class="s1">&#39;Das Spiel endete unentschieden.&#39;</span>
+<span class="linenos"> 6</span>        <span class="k">return</span> <span class="s1">'Das Spiel endete unentschieden.'</span>
 <span class="linenos"> 7</span>    <span class="k">elif</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
-<span class="linenos"> 8</span>        <span class="k">return</span> <span class="s1">&#39;Du hast gewonnen.&#39;</span>
-<span class="linenos"> 9</span>    <span class="k">return</span> <span class="s1">&#39;Du hast leider verloren.&#39;</span>
+<span class="linenos"> 8</span>        <span class="k">return</span> <span class="s1">'Du hast gewonnen.'</span>
+<span class="linenos"> 9</span>    <span class="k">return</span> <span class="s1">'Du hast leider verloren.'</span>
 <span class="linenos">10</span>
-<span class="linenos">11</span><span class="n">objekte</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Stein&#39;</span><span class="p">,</span> <span class="s1">&#39;Papier&#39;</span><span class="p">,</span> <span class="s1">&#39;Schere&#39;</span><span class="p">]</span>
-<span class="linenos">12</span><span class="n">info_text</span> <span class="o">=</span> <span class="p">(</span><span class="s1">&#39;</span><span class="se">\n</span><span class="s1">[0] Stein</span><span class="se">\n</span><span class="s1">&#39;</span>
-<span class="linenos">13</span>             <span class="s1">&#39;[1] Papier</span><span class="se">\n</span><span class="s1">&#39;</span>
-<span class="linenos">14</span>             <span class="s1">&#39;[2] Schere</span><span class="se">\n\n</span><span class="s1">&#39;</span>
-<span class="linenos">15</span>             <span class="s1">&#39;Gib eine Zahl zwischen 0 und 2 ein oder -1 zum Beenden: &#39;</span><span class="p">)</span>
+<span class="linenos">11</span><span class="n">objekte</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Stein'</span><span class="p">,</span> <span class="s1">'Papier'</span><span class="p">,</span> <span class="s1">'Schere'</span><span class="p">]</span>
+<span class="linenos">12</span><span class="n">info_text</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'</span><span class="se">\n</span><span class="s1">[0] Stein</span><span class="se">\n</span><span class="s1">'</span>
+<span class="linenos">13</span>             <span class="s1">'[1] Papier</span><span class="se">\n</span><span class="s1">'</span>
+<span class="linenos">14</span>             <span class="s1">'[2] Schere</span><span class="se">\n\n</span><span class="s1">'</span>
+<span class="linenos">15</span>             <span class="s1">'Gib eine Zahl zwischen 0 und 2 ein oder -1 zum Beenden: '</span><span class="p">)</span>
 <span class="linenos">16</span>
 <span class="linenos">17</span><span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
 <span class="hll"><span class="linenos">18</span>    <span class="n">n_benutzer</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="n">info_text</span><span class="p">))</span>
 </span><span class="linenos">19</span>    <span class="k">if</span> <span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">n_benutzer</span> <span class="o">&lt;=</span> <span class="mi">2</span><span class="p">:</span>
 <span class="linenos">20</span>        <span class="n">n_computer</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">randrange</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
-<span class="hll"><span class="linenos">21</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
-</span><span class="hll"><span class="linenos">22</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Benutzer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_benutzer</span><span class="p">]</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
-</span><span class="hll"><span class="linenos">23</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Computer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_computer</span><span class="p">]</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="hll"><span class="linenos">21</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'-'</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
+</span><span class="hll"><span class="linenos">22</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Benutzer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_benutzer</span><span class="p">]</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
+</span><span class="hll"><span class="linenos">23</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Computer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_computer</span><span class="p">]</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 </span><span class="hll"><span class="linenos">24</span>        <span class="nb">print</span><span class="p">(</span><span class="n">get_result</span><span class="p">(</span><span class="n">n_benutzer</span><span class="p">,</span> <span class="n">n_computer</span><span class="p">))</span>
-</span><span class="hll"><span class="linenos">25</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
+</span><span class="hll"><span class="linenos">25</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'-'</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
 </span><span class="linenos">26</span>    <span class="k">elif</span> <span class="n">n_benutzer</span> <span class="o">==</span> <span class="o">-</span><span class="mi">1</span><span class="p">:</span>
 <span class="linenos">27</span>        <span class="k">break</span>
 <span class="linenos">28</span>    <span class="k">else</span><span class="p">:</span>
-<span class="hll"><span class="linenos">29</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\n</span><span class="s1">*** ungültige Eingabe</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="hll"><span class="linenos">29</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\n</span><span class="s1">*** ungültige Eingabe</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
 </span></pre></div>
 </div>
 <p>Die <code class="xref py py-func docutils literal notranslate"><span class="pre">input()</span></code>-Funktion erlaubt das Einlesen von Information von der Tastatur.
 Hinter dem Befehl steht hier in Klammern ein Argument, wie wir das von mathematischen
-Funktion kennen. Dieses Argument, das hier <code class="docutils literal notranslate"><span class="pre">info_text</span></code> genannt wurde, enthält den Text,
+Funktionen kennen. Dieses Argument, das hier <code class="docutils literal notranslate"><span class="pre">info_text</span></code> genannt wurde, enthält den Text,
 der als Eingabeaufforderung ausgegeben wird. Nach einer Umwandlung der Texteingabe
 in eine ganze Zahl wird die Eingabe hier der Variablen <code class="docutils literal notranslate"><span class="pre">n_benutzer</span></code> zugewiesen.</p>
 <p>In den Zeilen 21 bis 25 und 29 sehen wir Aufrufe der <code class="xref py py-func docutils literal notranslate"><span class="pre">print()</span></code>-Funktion, die für
 die Ausgabe von Information verantwortlich sind. Wie man die genaue Formatierung der
 Ausgabe steuern kann, werden wir in einem späteren Kapitel sehen.</p>
 <p>Weiter fällt bei der Ausführung des Programms auf, dass sich das Spiel wiederholen
-lässt, im Prinzip beliebig oft bis der Benutzer -1 eingibt. Die Ausführung von
-so genannten Schleifen ist in Programmen sehr häufig anzutreffen. Dabei kann die
+lässt, im Prinzip beliebig oft, bis der Benutzer -1 eingibt. Die Ausführung von
+sogenannten Schleifen ist in Programmen sehr häufig anzutreffen. Dabei kann die
 Zahl der Schleifendurchläufe vorgegeben sein, wie es in Python bei einer <code class="docutils literal notranslate"><span class="pre">for</span></code>-Schleife
-der Fall ist oder von einer Bedingung abhängen, wie in Python durch eine <code class="docutils literal notranslate"><span class="pre">while</span></code>-Schleife
+der Fall ist,  oder von einer Bedingung abhängen, wie in Python durch eine <code class="docutils literal notranslate"><span class="pre">while</span></code>-Schleife
 realisiert.</p>
 <p>In unserem Programm ist ab der Zeile 17 eine <code class="docutils literal notranslate"><span class="pre">while</span></code>-Schleife implementiert, die
 eine etwas ungewöhnliche Form annimmt. Nach dem <code class="docutils literal notranslate"><span class="pre">while</span></code>-Befehl steht immer eine
-Bedingung, die je nachdem ob sie erfüllt ist oder nicht, über die Fortsetzung der
+Bedingung, die, je nachdem, ob sie erfüllt ist oder nicht, über die Fortsetzung der
 Schleifendurchläufe entscheidet. Hier sorgt der Wahrheitswert <code class="docutils literal notranslate"><span class="pre">True</span></code> immer dafür,
 dass die Bedingung erfüllt ist. Die Schleife wird also im Prinzip unendlich oft
 durchlaufen. Allerdings haben wir in den Zeilen 26 und 27 eine Vorkehrung getroffen,
-dass die Schleifendurchläufe bei einer Eingabe von -1 abgebrochen wird.</p>
+dass die Schleifendurchläufe bei einer Eingabe von -1 abgebrochen werden.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos">17</span><span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
 <span class="linenos">18</span>    <span class="n">n_benutzer</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="n">info_text</span><span class="p">))</span>
 <span class="linenos">19</span>    <span class="k">if</span> <span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">n_benutzer</span> <span class="o">&lt;=</span> <span class="mi">2</span><span class="p">:</span>
 <span class="linenos">20</span>        <span class="n">n_computer</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">randrange</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
-<span class="linenos">21</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
-<span class="linenos">22</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Benutzer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_benutzer</span><span class="p">]</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
-<span class="linenos">23</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Computer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_computer</span><span class="p">]</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="linenos">21</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'-'</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
+<span class="linenos">22</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Benutzer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_benutzer</span><span class="p">]</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
+<span class="linenos">23</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Computer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_computer</span><span class="p">]</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 <span class="linenos">24</span>        <span class="nb">print</span><span class="p">(</span><span class="n">get_result</span><span class="p">(</span><span class="n">n_benutzer</span><span class="p">,</span> <span class="n">n_computer</span><span class="p">))</span>
-<span class="linenos">25</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
+<span class="linenos">25</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'-'</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
 <span class="linenos">26</span>    <span class="k">elif</span> <span class="n">n_benutzer</span> <span class="o">==</span> <span class="o">-</span><span class="mi">1</span><span class="p">:</span>
 <span class="linenos">27</span>        <span class="k">break</span>
 <span class="linenos">28</span>    <span class="k">else</span><span class="p">:</span>
-<span class="linenos">29</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\n</span><span class="s1">*** ungültige Eingabe</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="linenos">29</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\n</span><span class="s1">*** ungültige Eingabe</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>Soeben sind wir einem weiteren typischen Programmierkonstrukt begegnet, nämlich
@@ -848,19 +884,19 @@ Zeilen genauer an.</p>
 <span class="linenos">18</span>    <span class="n">n_benutzer</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="n">info_text</span><span class="p">))</span>
 <span class="hll"><span class="linenos">19</span>    <span class="k">if</span> <span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">n_benutzer</span> <span class="o">&lt;=</span> <span class="mi">2</span><span class="p">:</span>
 </span><span class="linenos">20</span>        <span class="n">n_computer</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">randrange</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
-<span class="linenos">21</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
-<span class="linenos">22</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Benutzer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_benutzer</span><span class="p">]</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
-<span class="linenos">23</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Computer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_computer</span><span class="p">]</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="linenos">21</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'-'</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
+<span class="linenos">22</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Benutzer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_benutzer</span><span class="p">]</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
+<span class="linenos">23</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Computer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_computer</span><span class="p">]</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 <span class="linenos">24</span>        <span class="nb">print</span><span class="p">(</span><span class="n">get_result</span><span class="p">(</span><span class="n">n_benutzer</span><span class="p">,</span> <span class="n">n_computer</span><span class="p">))</span>
-<span class="linenos">25</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
+<span class="linenos">25</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'-'</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
 <span class="hll"><span class="linenos">26</span>    <span class="k">elif</span> <span class="n">n_benutzer</span> <span class="o">==</span> <span class="o">-</span><span class="mi">1</span><span class="p">:</span>
 </span><span class="linenos">27</span>        <span class="k">break</span>
 <span class="hll"><span class="linenos">28</span>    <span class="k">else</span><span class="p">:</span>
-</span><span class="linenos">29</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\n</span><span class="s1">*** ungültige Eingabe</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+</span><span class="linenos">29</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\n</span><span class="s1">*** ungültige Eingabe</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>In Zeile 19 wird überprüft, ob die Eingabe durch den Benutzer im vorgegebenen
-Intervall, also zwischen 0 und 2 liegt. In diesem Fall wird eine Spielrunde
+Intervall, also zwischen 0 und 2, liegt. In diesem Fall wird eine Spielrunde
 durchgeführt, die durch die Einrückung verdeutlicht ist. Während andere
 Programmiersprachen zur Begrenzung eines solchen Blocks häufig Klammern
 verwenden, erwartet Python eine Einrückung.</p>
@@ -868,61 +904,61 @@ verwenden, erwartet Python eine Einrückung.</p>
 Fall der Eingabe -1 überprüfen. <code class="docutils literal notranslate"><span class="pre">elif</span></code> in Zeile 26 steht als Abkürzung für
 <code class="docutils literal notranslate"><span class="pre">else</span> <span class="pre">if</span></code>.  Falls also die Eingabe nicht zwischen 0 und 2 liegt, aber gleich -1
 ist, so wird die <code class="docutils literal notranslate"><span class="pre">while</span></code>-Schleife in Zeile 27 abgebrochen.</p>
-<p>Ist keiner der beiden vorgehenden Fälle erfüllt, wird der <code class="docutils literal notranslate"><span class="pre">else</span></code>-Block ab
-Zeile 28 relevant, der in unserem in einer Ausgabe darauf hinweist, dass keine
+<p>Ist keiner der beiden vorhergehenden Fälle erfüllt, wird der <code class="docutils literal notranslate"><span class="pre">else</span></code>-Block ab
+Zeile 28 relevant, der in einer Ausgabe darauf hinweist, dass keine
 gültige Eingabe gemacht wurde.</p>
-<p>Eine entsprechende Verzweigungsstrukturen findet man auch in den Zeilen 4 bis
-9, wo auch drei Alternativen zu unterscheiden sind, nämlich gewonnen,
+<p>Eine entsprechende Verzweigungsstruktur findet man auch in den Zeilen 5 bis
+9, wo ebenfalls drei Alternativen zu unterscheiden sind, nämlich gewonnen,
 unentschieden und verloren. Es kann aber auch vorkommen, dass ein <code class="docutils literal notranslate"><span class="pre">if</span></code>-Block
 alleine vorkommt oder nur in Kombination mit einem <code class="docutils literal notranslate"><span class="pre">else</span></code>-Block. Mehr hierzu
 werden wir später noch erfahren.</p>
-<p>Werfen wir ein genaueren Blick auf den ersten Teil des Programmcodes.</p>
+<p>Werfen wir einen genaueren Blick auf den ersten Teil des Programmcodes.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="kn">import</span><span class="w"> </span><span class="nn">random</span>
 <span class="linenos"> 2</span>
 <span class="hll"><span class="linenos"> 3</span><span class="k">def</span><span class="w"> </span><span class="nf">get_result</span><span class="p">(</span><span class="n">n_self</span><span class="p">,</span> <span class="n">n_other</span><span class="p">):</span>
 </span><span class="linenos"> 4</span>    <span class="n">result</span> <span class="o">=</span> <span class="p">(</span><span class="n">n_self</span> <span class="o">-</span> <span class="n">n_other</span><span class="p">)</span> <span class="o">%</span> <span class="mi">3</span>
 <span class="linenos"> 5</span>    <span class="k">if</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-<span class="hll"><span class="linenos"> 6</span>        <span class="k">return</span> <span class="s1">&#39;Das Spiel endete unentschieden.&#39;</span>
+<span class="hll"><span class="linenos"> 6</span>        <span class="k">return</span> <span class="s1">'Das Spiel endete unentschieden.'</span>
 </span><span class="linenos"> 7</span>    <span class="k">elif</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
-<span class="hll"><span class="linenos"> 8</span>        <span class="k">return</span> <span class="s1">&#39;Du hast gewonnen.&#39;</span>
-</span><span class="hll"><span class="linenos"> 9</span>    <span class="k">return</span> <span class="s1">&#39;Du hast leider verloren.&#39;</span>
+<span class="hll"><span class="linenos"> 8</span>        <span class="k">return</span> <span class="s1">'Du hast gewonnen.'</span>
+</span><span class="hll"><span class="linenos"> 9</span>    <span class="k">return</span> <span class="s1">'Du hast leider verloren.'</span>
 </span><span class="linenos">10</span>
-<span class="linenos">11</span><span class="n">objekte</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Stein&#39;</span><span class="p">,</span> <span class="s1">&#39;Papier&#39;</span><span class="p">,</span> <span class="s1">&#39;Schere&#39;</span><span class="p">]</span>
-<span class="linenos">12</span><span class="n">info_text</span> <span class="o">=</span> <span class="p">(</span><span class="s1">&#39;</span><span class="se">\n</span><span class="s1">[0] Stein</span><span class="se">\n</span><span class="s1">&#39;</span>
-<span class="linenos">13</span>             <span class="s1">&#39;[1] Papier</span><span class="se">\n</span><span class="s1">&#39;</span>
-<span class="linenos">14</span>             <span class="s1">&#39;[2] Schere</span><span class="se">\n\n</span><span class="s1">&#39;</span>
-<span class="linenos">15</span>             <span class="s1">&#39;Gib eine Zahl zwischen 0 und 2 ein oder -1 zum Beenden: &#39;</span><span class="p">)</span>
+<span class="linenos">11</span><span class="n">objekte</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Stein'</span><span class="p">,</span> <span class="s1">'Papier'</span><span class="p">,</span> <span class="s1">'Schere'</span><span class="p">]</span>
+<span class="linenos">12</span><span class="n">info_text</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'</span><span class="se">\n</span><span class="s1">[0] Stein</span><span class="se">\n</span><span class="s1">'</span>
+<span class="linenos">13</span>             <span class="s1">'[1] Papier</span><span class="se">\n</span><span class="s1">'</span>
+<span class="linenos">14</span>             <span class="s1">'[2] Schere</span><span class="se">\n\n</span><span class="s1">'</span>
+<span class="linenos">15</span>             <span class="s1">'Gib eine Zahl zwischen 0 und 2 ein oder -1 zum Beenden: '</span><span class="p">)</span>
 <span class="linenos">16</span>
 <span class="linenos">17</span><span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
 <span class="linenos">18</span>    <span class="n">n_benutzer</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="n">info_text</span><span class="p">))</span>
 <span class="linenos">19</span>    <span class="k">if</span> <span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">n_benutzer</span> <span class="o">&lt;=</span> <span class="mi">2</span><span class="p">:</span>
 <span class="linenos">20</span>        <span class="n">n_computer</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">randrange</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
-<span class="linenos">21</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
-<span class="linenos">22</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Benutzer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_benutzer</span><span class="p">]</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
-<span class="linenos">23</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Computer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_computer</span><span class="p">]</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="linenos">21</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'-'</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
+<span class="linenos">22</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Benutzer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_benutzer</span><span class="p">]</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
+<span class="linenos">23</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Computer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_computer</span><span class="p">]</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 <span class="hll"><span class="linenos">24</span>        <span class="nb">print</span><span class="p">(</span><span class="n">get_result</span><span class="p">(</span><span class="n">n_benutzer</span><span class="p">,</span> <span class="n">n_computer</span><span class="p">))</span>
-</span><span class="linenos">25</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
+</span><span class="linenos">25</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'-'</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
 <span class="linenos">26</span>    <span class="k">elif</span> <span class="n">n_benutzer</span> <span class="o">==</span> <span class="o">-</span><span class="mi">1</span><span class="p">:</span>
 <span class="linenos">27</span>        <span class="k">break</span>
 <span class="linenos">28</span>    <span class="k">else</span><span class="p">:</span>
-<span class="linenos">29</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\n</span><span class="s1">*** ungültige Eingabe</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="linenos">29</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\n</span><span class="s1">*** ungültige Eingabe</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>In den Zeilen 3 bis 9 ist eine Funktion definiert, die in Abhängigkeit der
 von Benutzer und Computer gewählten Objekte entscheidet, wer das Spiel gewonnen
 hat. Diese Funktion wird in Zeile 24 aufgerufen und dorthin wird mit Hilfe einer
-der <code class="docutils literal notranslate"><span class="pre">return</span></code>-Anweisungen in den Zeilen 6, 8 und 10 auch das Ergebnis der Funktion
+der <code class="docutils literal notranslate"><span class="pre">return</span></code>-Anweisungen in den Zeilen 6, 8 und 9 auch das Ergebnis der Funktion
 zurückgegeben. Im Prinzip könnte der Code im Funktionsblock auch direkt weiter
-unten im Programm stehen. Hier wird vor durch die Definition einer Funktion vor
+unten im Programm stehen. Hier wird durch die Definition einer Funktion vor
 allem mehr Übersichtlichkeit erreicht.</p>
 <p>Häufig kann man auch auf Funktionen zurückgreifen, die von einem anderen
-Programmpaket bereitgestellt wird. In Python kann dies die sehr umfangreiche
+Programmpaket bereitgestellt werden. In Python kann dies die sehr umfangreiche
 <a class="reference external" href="https://docs.python.org/3/library/index.html">Standardbibliothek</a> sein oder
 ein anderes der unzähligen verfügbaren Programmpakete. In unserem Beispiel haben
 wir zur Bestimmung der zufälligen Wahl des Objekts durch den Computer auf die
 Python-Standardbibliothek zurückgegriffen. Dies ist sinnvoll, da die Berechnung
 guter Zufallszahlen nicht ganz einfach ist. Daher ist es besser, auf bewährten und
-gut geschriebenen Code zurückgreifen statt das Rad neu zu erfinden. In der Zeile
+gut geschriebenen Code zurückzugreifen, statt das Rad neu zu erfinden. In der Zeile
 20 benutzen wir die <code class="xref py py-func docutils literal notranslate"><span class="pre">randrange()</span></code>-Funktion, um eines der drei Objekte zufällig
 auszuwählen. Dies ist möglich, nachdem wir in Zeile 1 das <code class="xref py py-mod docutils literal notranslate"><span class="pre">random</span></code>-Modul
 importiert haben, das diese Funktion definiert.</p>
@@ -931,52 +967,52 @@ importiert haben, das diese Funktion definiert.</p>
 <span class="linenos"> 3</span><span class="k">def</span><span class="w"> </span><span class="nf">get_result</span><span class="p">(</span><span class="n">n_self</span><span class="p">,</span> <span class="n">n_other</span><span class="p">):</span>
 <span class="linenos"> 4</span>    <span class="n">result</span> <span class="o">=</span> <span class="p">(</span><span class="n">n_self</span> <span class="o">-</span> <span class="n">n_other</span><span class="p">)</span> <span class="o">%</span> <span class="mi">3</span>
 <span class="linenos"> 5</span>    <span class="k">if</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-<span class="linenos"> 6</span>        <span class="k">return</span> <span class="s1">&#39;Das Spiel endete unentschieden.&#39;</span>
+<span class="linenos"> 6</span>        <span class="k">return</span> <span class="s1">'Das Spiel endete unentschieden.'</span>
 <span class="linenos"> 7</span>    <span class="k">elif</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
-<span class="linenos"> 8</span>        <span class="k">return</span> <span class="s1">&#39;Du hast gewonnen.&#39;</span>
-<span class="linenos"> 9</span>    <span class="k">return</span> <span class="s1">&#39;Du hast leider verloren.&#39;</span>
+<span class="linenos"> 8</span>        <span class="k">return</span> <span class="s1">'Du hast gewonnen.'</span>
+<span class="linenos"> 9</span>    <span class="k">return</span> <span class="s1">'Du hast leider verloren.'</span>
 <span class="linenos">10</span>
-<span class="linenos">11</span><span class="n">objekte</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Stein&#39;</span><span class="p">,</span> <span class="s1">&#39;Papier&#39;</span><span class="p">,</span> <span class="s1">&#39;Schere&#39;</span><span class="p">]</span>
-<span class="linenos">12</span><span class="n">info_text</span> <span class="o">=</span> <span class="p">(</span><span class="s1">&#39;</span><span class="se">\n</span><span class="s1">[0] Stein</span><span class="se">\n</span><span class="s1">&#39;</span>
-<span class="linenos">13</span>             <span class="s1">&#39;[1] Papier</span><span class="se">\n</span><span class="s1">&#39;</span>
-<span class="linenos">14</span>             <span class="s1">&#39;[2] Schere</span><span class="se">\n\n</span><span class="s1">&#39;</span>
-<span class="linenos">15</span>             <span class="s1">&#39;Gib eine Zahl zwischen 0 und 2 ein oder -1 zum Beenden: &#39;</span><span class="p">)</span>
+<span class="linenos">11</span><span class="n">objekte</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Stein'</span><span class="p">,</span> <span class="s1">'Papier'</span><span class="p">,</span> <span class="s1">'Schere'</span><span class="p">]</span>
+<span class="linenos">12</span><span class="n">info_text</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'</span><span class="se">\n</span><span class="s1">[0] Stein</span><span class="se">\n</span><span class="s1">'</span>
+<span class="linenos">13</span>             <span class="s1">'[1] Papier</span><span class="se">\n</span><span class="s1">'</span>
+<span class="linenos">14</span>             <span class="s1">'[2] Schere</span><span class="se">\n\n</span><span class="s1">'</span>
+<span class="linenos">15</span>             <span class="s1">'Gib eine Zahl zwischen 0 und 2 ein oder -1 zum Beenden: '</span><span class="p">)</span>
 <span class="linenos">16</span>
 <span class="linenos">17</span><span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
 <span class="linenos">18</span>    <span class="n">n_benutzer</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="n">info_text</span><span class="p">))</span>
 <span class="linenos">19</span>    <span class="k">if</span> <span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">n_benutzer</span> <span class="o">&lt;=</span> <span class="mi">2</span><span class="p">:</span>
 <span class="hll"><span class="linenos">20</span>        <span class="n">n_computer</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">randrange</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
-</span><span class="linenos">21</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
-<span class="linenos">22</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Benutzer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_benutzer</span><span class="p">]</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
-<span class="linenos">23</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Computer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_computer</span><span class="p">]</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+</span><span class="linenos">21</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'-'</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
+<span class="linenos">22</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Benutzer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_benutzer</span><span class="p">]</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
+<span class="linenos">23</span>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Computer: </span><span class="si">{</span><span class="n">objekte</span><span class="p">[</span><span class="n">n_computer</span><span class="p">]</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 <span class="linenos">24</span>        <span class="nb">print</span><span class="p">(</span><span class="n">get_result</span><span class="p">(</span><span class="n">n_benutzer</span><span class="p">,</span> <span class="n">n_computer</span><span class="p">))</span>
-<span class="linenos">25</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
+<span class="linenos">25</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'-'</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
 <span class="linenos">26</span>    <span class="k">elif</span> <span class="n">n_benutzer</span> <span class="o">==</span> <span class="o">-</span><span class="mi">1</span><span class="p">:</span>
 <span class="linenos">27</span>        <span class="k">break</span>
 <span class="linenos">28</span>    <span class="k">else</span><span class="p">:</span>
-<span class="linenos">29</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\n</span><span class="s1">*** ungültige Eingabe</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="linenos">29</span>        <span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\n</span><span class="s1">*** ungültige Eingabe</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
-<p>Bereits in diese relativ kurzen Programm haben wir viele Aspekte einer
+<p>Bereits in diesem relativ kurzen Programm haben wir viele Aspekte einer
 Programmiersprache verwendet, die wir im Folgenden genauer besprechen werden.
-Dadurch dass das Beispiel nicht aus dem naturwissenschaftlichen Bereich gewählt
+Dadurch, dass das Beispiel nicht aus dem naturwissenschaftlichen Bereich gewählt
 war, kam allerdings ein Thema nicht zur Sprache, das uns ebenfalls noch
 beschäftigen wird. In den Natur- und Ingenieurwissenschaften haben die meisten
 Problemstellungen mit Zahlen zu tun, so dass sich Fragen stellen wie zum Beispiel
 wie groß der Bereich der Zahlen ist, die in einem Computer verarbeitet werden
-kann, oder ob die gewählte Programmiersprache komplexe Zahlen zulässt. Auch
+können, oder ob die gewählte Programmiersprache komplexe Zahlen zulässt. Auch
 Vektoren oder Matrizen könnten von Interesse sein. In unserem Beispiel sieht man
 in Zeile 11 ein Objekt, das an einen Vektor erinnert.</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="hll"><span class="linenos">11</span><span class="n">objekte</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Stein&#39;</span><span class="p">,</span> <span class="s1">&#39;Papier&#39;</span><span class="p">,</span> <span class="s1">&#39;Schere&#39;</span><span class="p">]</span>
-</span><span class="linenos">12</span><span class="n">info_text</span> <span class="o">=</span> <span class="p">(</span><span class="s1">&#39;</span><span class="se">\n</span><span class="s1">[0] Stein</span><span class="se">\n</span><span class="s1">&#39;</span>
-<span class="linenos">13</span>             <span class="s1">&#39;[1] Papier</span><span class="se">\n</span><span class="s1">&#39;</span>
-<span class="linenos">14</span>             <span class="s1">&#39;[2] Schere</span><span class="se">\n\n</span><span class="s1">&#39;</span>
-<span class="linenos">15</span>             <span class="s1">&#39;Gib eine Zahl zwischen 0 und 2 ein oder -1 zum Beenden: &#39;</span><span class="p">)</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="hll"><span class="linenos">11</span><span class="n">objekte</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Stein'</span><span class="p">,</span> <span class="s1">'Papier'</span><span class="p">,</span> <span class="s1">'Schere'</span><span class="p">]</span>
+</span><span class="linenos">12</span><span class="n">info_text</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'</span><span class="se">\n</span><span class="s1">[0] Stein</span><span class="se">\n</span><span class="s1">'</span>
+<span class="linenos">13</span>             <span class="s1">'[1] Papier</span><span class="se">\n</span><span class="s1">'</span>
+<span class="linenos">14</span>             <span class="s1">'[2] Schere</span><span class="se">\n\n</span><span class="s1">'</span>
+<span class="linenos">15</span>             <span class="s1">'Gib eine Zahl zwischen 0 und 2 ein oder -1 zum Beenden: '</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>Hierbei handelt es sich um eine Liste und es ist im Prinzip auch möglich,
 Listen von Zahlen zu verwenden. Allerdings sind Listen nicht geeignet, um
-Vektoren darzustellen und obwohl man Listen von Listen verwenden kann, eignen
+Vektoren darzustellen, und obwohl man Listen von Listen verwenden kann, eignen
 sich diese nicht zur Darstellung von Matrizen. An dieser Stelle greift man
 lieber auf das bereits in der <a class="reference internal" href="einleitung.html#einleitung"><span class="std std-ref">Einleitung</span></a> erwähnte NumPy-Paket zurück,
 das einem beispielsweise vielfältige Anwendungsmöglichkeiten im Bereich der
@@ -1047,7 +1083,7 @@ Tabulatorzeichen.</p>
 <div class="prev-next-area">
     <a class="left-prev"
        href="einleitung.html"
-       title="previous page">
+       title="Vorherige Seite">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">zurück</p>
@@ -1056,7 +1092,7 @@ Tabulatorzeichen.</p>
     </a>
     <a class="right-next"
        href="datentypen.html"
-       title="next page">
+       title="Nächste Seite">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">weiter</p>
         <p class="prev-next-title"><span class="section-number">3. </span>Einfache Datentypen, Variablen und Zuweisungen</p>
@@ -1070,15 +1106,17 @@ Tabulatorzeichen.</p>
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Inhalt
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#analyse-experimenteller-daten">2.1. Analyse experimenteller Daten</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ein-erstes-python-skript">2.2. Ein erstes Python-Skript</a></li>
 </ul>
@@ -1105,7 +1143,7 @@ Durch Gert-Ludwig Ingold
 
   <p class="copyright">
     
-      © Copyright CC-BY.
+      © Copyright CC-BY
       <br/>
     
   </p>
@@ -1129,8 +1167,8 @@ Durch Gert-Ludwig Ingold
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>

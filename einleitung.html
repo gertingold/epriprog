@@ -16,84 +16,84 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-
-  
-  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
-    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="_static/basic.css?v=9d506d31" />
   
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="_static/documentation_options.js?v=91fba89f"></script>
     <script src="_static/doctools.js?v=9a2dae69"></script>
     <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="_static/copybutton.js?v=f281be69"></script>
-    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
-    <script>let toggleHintShow = 'Click to show';</script>
-    <script>let toggleHintHide = 'Click to hide';</script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Klicken zum Anzeigen';</script>
+    <script>let toggleHintHide = 'Klicken zum Ausblenden';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
     <script src="_static/translations.js?v=79cc9f76"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'einleitung';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Stichwortverzeichnis" href="genindex.html" />
     <link rel="search" title="Suche" href="search.html" />
     <link rel="next" title="2. Eine Vorschau" href="vorschau.html" />
     <link rel="prev" title="Vorlesungsmanuskript zur Vorlesung »Einführung in Prinzipien der Programmierung«" href="intro.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="de"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
   </head>
+  <body data-default-mode="">
   
   
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Zum Hauptinhalt springen</a></div>
 
-  
-  
-  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
-    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
+    <i class="fa-solid fa-arrow-up"></i>Zurück zum Anfang</button>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="search.html"
       method="get">
@@ -101,7 +101,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -109,15 +108,59 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
-  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Versionswarnung"></aside>
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Website-Navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="Auf dieser Seite">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
     </header>
   
 
@@ -126,7 +169,8 @@
       
       
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -156,15 +200,11 @@
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Suche</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         <ul class="current nav bd-sidenav">
@@ -188,9 +228,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -273,7 +318,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Vollbildmodus"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -287,25 +332,17 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Farbmodus" data-bs-title="Farbmodus"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Hell"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dunkel"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Systemeinstellungen"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -327,12 +364,13 @@ document.write(`
                 <h2> Inhalt </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#warum-programmieren-lernen">1.1. Warum Programmieren lernen?</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#warum-python">1.2. Warum Python?</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#einige-zutaten">1.3. Einige Zutaten</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#literatur">1.4. Literatur</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#python-version">1.5. Python-Version</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#danke">1.6. Danke</a></li>
 </ul>
             </nav>
         </div>
@@ -352,11 +390,11 @@ document.write(`
 Computern gesteuert, seien es Autos, Fernseher oder Smartphones, um nur ein
 paar Beispiele zu nennen. Um Auto fahren zu können, benötigt man sicherlich
 keine Computerkenntnisse und muss keine Programmiersprache beherrschen.
-Ein Smartphone kann man benutzen ohne selbst die zugehörigen Apps zu
+Ein Smartphone kann man benutzen, ohne selbst die zugehörigen Apps zu
 programmieren, auch wenn dies durchaus eine interessante und produktive
 Tätigkeit sein kann.</p>
 <p>Ein weiteres Alltagsgerät, das nicht ohne Computer auskommt, ist die Digitalkamera,
-ganz gleich ob als eigenständiger Fotoapparat oder als Teil eines Smartphones.
+ganz gleich, ob als eigenständiger Fotoapparat oder als Teil eines Smartphones.
 Man kann sich vorstellen, dass man das digitale Bild weiterbearbeiten möchte.
 Für viele Bildbearbeitungsaufgaben sind geeignete Programme verfügbar, aber
 es kann auch Fälle geben, in denen man selbst programmieren muss, zum Beispiel
@@ -393,12 +431,12 @@ unter Umständen Softwarelösungen, meistens kommerzieller Art, zur Verfügung.
 Andererseits ist es häufig sinnvoll oder sogar erforderlich, die Verarbeitung
 der Daten mit einem eigenen Programm vorzunehmen. Damit hat man den Workflow
 unter Kontrolle. Gerade mit der in dieser Vorlesung verwendeten Programmiersprache
-Python steht mit dem Jupyter-Notebook auch ein Werkzeug zur Verfügung, dass für
+Python steht mit dem Jupyter-Notebook auch ein Werkzeug zur Verfügung, das für
 die Dokumentation der Datenanalyse hervorragend geeignet ist.</p>
 <p>Ein solches Vorgehen, bei dem man selbst programmiert, schließt keineswegs aus,
 dass man auf Bausteine von anderen zurückgreift. Es ist nicht nötig und meistens
 auch nicht sinnvoll, das Rad neu zu erfinden. Will man beispielsweise seine
-Daten graphisch darstellen, so wird man ein Programm schreiben, um die Daten
+Daten grafisch darstellen, so wird man ein Programm schreiben, um die Daten
 geeignet aufzubereiten und die Abbildung in der gewünschten Form zu erhalten,
 aber man wird deswegen nicht gleich ein eigenes Programmpaket zur Erzeugung
 von Abbildungen schreiben. Wir werden im Lauf der Vorlesung ein paar ausgewählte
@@ -431,10 +469,10 @@ nehmen und ein bisschen Gelassenheit an den Tag zu legen. Dafür beschwert sich
 der Computer auch nicht, wenn er uns lästige Arbeit abnehmen muss, indem er zum
 Beispiel zuverlässig immer wieder die gleichen Programmanweisungen abarbeitet.</p>
 <p>Programmierarbeit wird in neuerer Zeit auch durch auf künstlicher Intelligenz (KI)
-basierender Werkzeuge unterstützt. Dabei werden große Sprachmodelle, sogenannte
+basierenden Werkzeugen unterstützt. Dabei werden große Sprachmodelle, sogenannte
 <em>large language models</em>, mit umfangreichem Programmcode, also den Ergebnissen
 menschlicher Intelligenz, trainiert. Allerdings versteht die künstliche
-Intelligenz das Programmieren nicht auf die gleiche Weise wie wir das als Menschen
+Intelligenz das Programmieren nicht auf die gleiche Weise, wie wir das als Menschen
 tun, sondern führt eine statistische Analyse durch. Auch wenn die Ergebnisse
 häufig sehr beeindruckend sein können, muss man sich immer bewusst sein, dass
 künstliche Intelligenz aufgrund ihres statistischen Charakters auch ziemlichen
@@ -465,12 +503,12 @@ erwartet wird. Leider verstehen Computer nur Nullen und Einsen. Auch wenn
 es durchaus möglich ist, auf dieser Ebene ein Programm zu schreiben, ist es doch
 recht mühsam. Stattdessen gibt es eine Vielzahl von Programmiersprachen
 <a class="footnote-reference brackets" href="#languages" id="id3" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a>, die es für den Menschen mehr oder weniger leicht machen, ein
-Programm zu schreiben. Dieses wird dann entweder mit Hilfe eines so genannten
+Programm zu schreiben. Dieses wird dann entweder mit Hilfe eines sogenannten
 Interpreters oder mit Hilfe eines Compilers in eine maschinenlesbare Form
 übersetzt.</p>
 <p>Einige dieser Programmiersprachen, aber bei weitem nicht alle, sind im
 naturwissenschaftlichen Bereich besonders gebräuchlich. Beispielhaft seien
-Fortran, C, C++, Python und Julia genannt. Diesen Sprachen haben grundlegende
+Fortran, C, C++, Python und Julia genannt. Diese Sprachen haben grundlegende
 Sprachelemente gemeinsam, die zwar in den verschiedenen Sprachen unterschiedlich
 dargestellt werden, aber die gleiche Funktionalität besitzen. Wir werden dies
 später an einzelnen Beispielen noch sehen.</p>
@@ -500,13 +538,13 @@ entwickelt, unter anderem im Bereich der wissenschaftlichen Datenanalyse
 und dem maschinellen Lernen bzw. der künstlichen Intelligenz.</p></li>
 </ul>
 <p>Bei den beiden physikalischen Beobachtungen, die in den letzten Jahren die
-Aufmerksamkeit einer breiten Öffentlichkeit erregten, nämlich die Beobachtung
-von Gravitationswellen <a class="footnote-reference brackets" href="#prd93" id="id4" role="doc-noteref"><span class="fn-bracket">[</span>3<span class="fn-bracket">]</span></a> und die Aufnahme des Abbilds eines schwarzen
+Aufmerksamkeit einer breiten Öffentlichkeit erregten, nämlich der Beobachtung
+von Gravitationswellen <a class="footnote-reference brackets" href="#prd93" id="id4" role="doc-noteref"><span class="fn-bracket">[</span>3<span class="fn-bracket">]</span></a> und der Aufnahme des Abbilds eines schwarzen
 Loches (<a class="reference internal" href="#fig-eso1907a"><span class="std std-numref">Abb. 1.2</span></a>) <a class="footnote-reference brackets" href="#apjl875l1" id="id5" role="doc-noteref"><span class="fn-bracket">[</span>4<span class="fn-bracket">]</span></a>, spielte Python bei der Datenanalyse
 eine wichtige Rolle. Die Verarbeitung der Bilddaten des schwarzen Loches
 erfolgte unter Verwendung wissenschaftlicher Programmpakete von Python wie
 <a class="reference external" href="https://numpy.org/">NumPy</a>, <a class="reference external" href="https://www.scipy.org">SciPy</a>,
-<a class="reference external" href="https://pandas.pydata.org">Pandas</a>, <a class="reference external" href="https://jupyter.org">Jupyter</a>, und
+<a class="reference external" href="https://pandas.pydata.org">pandas</a>, <a class="reference external" href="https://jupyter.org">Jupyter</a> und
 <a class="reference external" href="https://matplotlib.org">Matplotlib</a> <a class="footnote-reference brackets" href="#apjl875l3" id="id6" role="doc-noteref"><span class="fn-bracket">[</span>5<span class="fn-bracket">]</span></a>.</p>
 <figure class="align-default" id="fig-eso1907a">
 <a class="reference internal image-reference" href="_images/eso1907a.jpg"><img alt="_images/eso1907a.jpg" src="_images/eso1907a.jpg" style="width: 10cm;" />
@@ -521,31 +559,31 @@ Programmieren taugt, sondern auch für große Projekte in führenden IT-Firmen,
 Forschungseinrichtungen sowie der Finanz- und Filmindustrie verwendet wird <a class="footnote-reference brackets" href="#psf" id="id7" role="doc-noteref"><span class="fn-bracket">[</span>6<span class="fn-bracket">]</span></a>:</p>
 <ul>
 <li><p>Peter Norvig, Google</p>
-<p>«Python has been an important part of Google since the beginning, and remains
+<p>»Python has been an important part of Google since the beginning, and remains
 so as the system grows and evolves. Today dozens of Google engineers use
-Python, and we’re looking for more people with skills in this language.»</p>
+Python, and we’re looking for more people with skills in this language.«</p>
 </li>
 <li><p>Cuong Do, <a class="reference external" href="http://YouTube.com">YouTube.com</a></p>
-<p>«Python is fast enough for our site and allows us to produce maintainable
-features in record times, with a minimum of developers.»</p>
+<p>»Python is fast enough for our site and allows us to produce maintainable
+features in record times, with a minimum of developers.«</p>
 </li>
 <li><p>Benedikt Hegner, CERN</p>
-<p>«Most developers in the CMS experiment are physics students looking
+<p>»Most developers in the CMS experiment are physics students looking
 for new physics in the data. Usually they don’t have any formal IT training.
 Python allows them to be productive from the very start and to dedicate
-most of their time on the research they want to carry out.»</p>
+most of their time on the research they want to carry out.«</p>
 </li>
 <li><p>Holger Joukl, Manuela Kälberer, Rainer Kluger,
 Landesbank Baden-Württemberg IT Financial Markets</p>
-<p>«There are lots of other programming languages with outstanding features.
+<p>»There are lots of other programming languages with outstanding features.
 We don’t know of any other programming language with features
-and a syntax as elegant and concise as Python, though.»</p>
+and a syntax as elegant and concise as Python, though.«</p>
 </li>
 <li><p>Tommy Burnette, Lucasfilm</p>
-<p>«Python plays a key role in our production pipeline. Without it a project
+<p>»Python plays a key role in our production pipeline. Without it a project
 the size of The Avengers would have been very difficult to pull off.
 From crowd rendering to batch processing to compositing, Python
-binds all things together.»</p>
+binds all things together.«</p>
 </li>
 </ul>
 </section>
@@ -564,9 +602,10 @@ bei Python eines sogenannten Interpreters, der den Programmcode interpretiert
 und auf der Computerhardware ausführen lässt.</p>
 <p>Grundsätzlich kann man die aktuellste Version des Python-Interpreters von der
 <a class="reference external" href="http://www.python.org/">offiziellen Python-Webseite</a>
-herunterladen. Zum Zeitpunkt der Erstellung dieses Manuskripts war die Version
-3.12.0 aktuell. Wie weiter unten noch kurz diskutiert wird, ist im Rahmen dieser
-Vorlesung jede Version ab Python 3.8 brauchbar.</p>
+herunterladen. Zum Zeitpunkt der letzten Überarbeitung dieses Manuskripts war
+die Version 3.15 aktuell. Wie weiter unten noch kurz diskutiert wird, kann im
+Rahmen dieser Vorlesung aber jede noch mit Aktualisierungen unterstützte
+Python-Version verwendet werden.</p>
 <p>Neben dem eigentlichen Python-Interpreter werden wir für wissenschaftliche
 Anwendungen häufig noch weitere Software benötigen, wie zum Beispiel die frei
 verfügbaren numerischen Programmbibliotheken
@@ -580,13 +619,13 @@ Programmbibliotheken zusätzlich installiert werden.</p>
 <p>Die aktuelle Standard-Distribution für Python im wissenschaftlichen Bereich ist
 die <a class="reference external" href="https://www.anaconda.com/products/individual">Anaconda-Distribution</a>, die
 für die gängigen Betriebssysteme Windows, MacOS und Linux frei verfügbar ist.
-Damit erhält man auf sehr einfach Weise eine sehr umfangreiche Sammlung an
+Damit erhält man auf sehr einfache Weise eine sehr umfangreiche Sammlung an
 Programmpaketen, muss aber 3-4 GB freien Plattenplatz investieren. Alternativ
 kann man sich <a class="reference external" href="https://docs.conda.io/en/latest/miniconda.html">miniconda</a>
 installieren, muss dann aber alle benötigten Programmpakete mit Hilfe von
 <a class="reference external" href="https://docs.conda.io/projects/conda/en/latest/user-guide/index.html">conda</a>
 separat installieren.</p>
-<p>Kommen wir nun zu dem oben als erstes genannten Punkt: Wie sage ich es meinem
+<p>Kommen wir nun zu dem oben als Erstes genannten Punkt: Wie sage ich es meinem
 Computer? Offenbar muss man das Python-Programm in irgendeiner Form dem
 Computer mitteilen. Hierfür gibt es eine Reihe von Möglichkeiten, die je nach
 Anwendungszweck geeignet sind und im Folgenden kurz beschrieben werden sollen.</p>
@@ -620,13 +659,13 @@ sinnvoll, statt der Python-Shell grundsätzlich die IPython-Shell zu verwenden.<
 <p><span class="caption-number">Abb. 1.4 </span><span class="caption-text">Eine komfortablere Python-Shell bietet IPython, unter anderem mit <em>Syntax Highlighting</em>.</span><a class="headerlink" href="#fig-ipythonshell" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
-<p>Interessant ist die Verwendung von so genannten Jupyter-Notebooks, die es
+<p>Interessant ist die Verwendung von sogenannten Jupyter-Notebooks, die es
 erlauben, interaktiv mit Python unter Verwendung von Jupyterlab in einem
 Browser zu arbeiten. Wie die <a class="reference internal" href="#fig-jupyterlab"><span class="std std-numref">Abb. 1.5</span></a> zeigt, gibt es hier neben
 Codezellen auch Textzellen, die sogar Formeln enthalten können, und von
 ausgeführtem Code erzeugte Resultate werden ebenfalls in das Notebook
 integriert. Dabei kann es sich, wie in <a class="reference internal" href="#fig-jupyterlab"><span class="std std-numref">Abb. 1.5</span></a>
-dargestellt, beispielsweise auch um graphische Darstellungen handeln. Das
+dargestellt, beispielsweise auch um grafische Darstellungen handeln. Das
 Jupyter-Notebook eignet sich unter anderem hervorragend dafür, die Schritte
 einer Datenanalyse zu dokumentieren, um sie auch später nachvollziehen zu
 können.</p>
@@ -634,26 +673,26 @@ können.</p>
 <a class="reference internal image-reference" href="_images/jupyterlab.png"><img alt="_images/jupyterlab.png" src="_images/jupyterlab.png" style="width: 15cm;" />
 </a>
 <figcaption>
-<p><span class="caption-number">Abb. 1.5 </span><span class="caption-text">Beispiel eines Jupyter-Notebooks in Jupyterlab. Das graphische Ergebnis
+<p><span class="caption-number">Abb. 1.5 </span><span class="caption-text">Beispiel eines Jupyter-Notebooks in Jupyterlab. Das grafische Ergebnis
 einer der beiden Codezellen wird innerhalb des Notebooks dargestellt.
 In Textzellen lassen sich auch Formeln einbetten.</span><a class="headerlink" href="#fig-jupyterlab" title="Link to this image">#</a></p>
 </figcaption>
 </figure>
-<p>Da Notebookzellen mehrzeiligen Code enthalten können, sind IPython-Notebooks
+<p>Da Notebookzellen mehrzeiligen Code enthalten können, sind Jupyter-Notebooks
 prinzipiell auch dafür geeignet, etwas umfangreicheren Code damit zu
 entwickeln. Für größere Programmierprojekte bieten sich allerdings bessere
 Werkzeuge an. Eine Möglichkeit ist die Verwendung von Editoren wie
 <a class="reference external" href="http://www.gnu.org/software/emacs/"><strong class="program">EMACS</strong></a>
 oder <a class="reference external" href="http://www.vim.org/"><strong class="program">Vim</strong></a>, die zur Erstellung jeglicher Art von
-Textdateien und damit auch zum Erstellen von Pythonprogrammen verwendbar sind.
+Textdateien und damit auch zum Erstellen von Python-Programmen verwendbar sind.
 Diese Editoren sind sehr mächtig und erfordern daher etwas Einarbeitung, die
 sich aber auf längere Sicht durchaus lohnen kann. Wer die Mühe der Einarbeitung
 scheut, kann für die Programmentwicklung auch zu einer der verschiedenen
-verfügbaren graphischen Entwicklungsumgebungen greifen.</p>
+verfügbaren grafischen Entwicklungsumgebungen greifen.</p>
 <p>Python stellt eine relativ einfache Entwicklungsumgebung namens
 <a class="reference external" href="https://docs.python.org/3/library/idle.html">IDLE</a> zur Verfügung. Daneben gibt
 es eine Reihe von freien wie auch von kostenpflichtigen Entwicklungsumgebungen.
-In der Anaconda-Distribution wird die graphische Entwicklungsumgebung
+In der Anaconda-Distribution wird die grafische Entwicklungsumgebung
 <a class="reference external" href="https://www.spyder-ide.org/">Spyder</a> <a class="footnote-reference brackets" href="#spyder" id="id8" role="doc-noteref"><span class="fn-bracket">[</span>7<span class="fn-bracket">]</span></a> mitgeliefert, die in <a class="reference internal" href="#fig-spyder"><span class="std std-numref">Abb. 1.6</span></a>
 gezeigt ist.</p>
 <p>Das Spyder-Fenster besteht aus verschiedenen Teilfenstern. In dem in
@@ -684,12 +723,12 @@ stattdessen auf die zugehörige
 <li><p><a class="reference external" href="http://www.python.org/">www.python.org</a></p>
 <p>Dies ist die offizielle Python-Webseite. Dort gibt es z.B. die Software zum Herunterladen,
 eine umfangreiche <a class="reference external" href="https://docs.python.org/3/">Dokumentation der Programmiersprache</a>, insbesondere ihrer
-<a class="reference external" href="https://docs.python.org/3/library/index.html">Standardbibliothek</a> sowie
+<a class="reference external" href="https://docs.python.org/3/library/index.html">Standardbibliothek</a>, sowie
 Verweise auf <a class="reference external" href="https://wiki.python.org/moin/PythonBooks">einführende Literatur</a> und einiges mehr.</p>
 </li>
 <li><p>Michael Weigend, <em>Python GE-PACKT</em> (MITP-Verlag, 2020)</p>
 <p>Dieses Buch eignet sich als kompaktes Nachschlagewerk. Die 8. Auflage berücksichtigt
-die Python-Version 3.8.</p>
+die Python-Version 3.8, ist aber auch für aktuellere Python-Versionen nützlich.</p>
 </li>
 <li><p>Hans Petter Langtangen, <em>A Primer on Scientific Programming with Python</em> (Springer, 2012)</p></li>
 </ul>
@@ -698,10 +737,13 @@ die Python-Version 3.8.</p>
 <h2><span class="section-number">1.5. </span>Python-Version<a class="headerlink" href="#python-version" title="Link to this heading">#</a></h2>
 <p>Python befindet sich in aktiver Entwicklung, wobei jährlich eine neue Unterversion
 veröffentlicht wird. Jede Version wird über fünf Jahre bei Bedarf mit Fehlerkorrekturen
-versorgt. Aktuell ist Python 3.8 die älteste Version, die noch unterstützt wird. Von
-ganz wenigen Ausnahmen abgesehen, auf die dann besonders hingewiesen wird, ist der
-Code zu dieser Vorlesung unter Python 3.8 lauffähig, aber es spricht natürlich auch
-nichts dagegen, eine neuere Version wie zum Beispiel Python 3.11 oder 3.12 zu verwenden.</p>
+versorgt. Aktuell ist Python 3.11 die älteste Version, die noch unterstützt wird.
+Es wird empfohlen, die aktuellste Python-Version zu verwenden, auch wenn die Codebeispiele
+in diesem Manuskript auch mit älteren Python-Versionen lauffähig sein sollten.</p>
+</section>
+<section id="danke">
+<h2><span class="section-number">1.6. </span>Danke<a class="headerlink" href="#danke" title="Link to this heading">#</a></h2>
+<p>an Fabian Pauly für Korrekturhinweise.</p>
 <hr class="footnotes docutils" />
 <aside class="footnote-list brackets">
 <aside class="footnote brackets" id="euler" role="doc-footnote">
@@ -720,7 +762,7 @@ auf Wikipedia</a>.</p>
 <p>B. P. Abbott <em>et al.</em>, <a class="reference external" href="https://doi.org/10.1103/PhysRevD.93.122003">Phys. Rev. D <strong>93</strong>, 122003
 (2016)</a>. Das Analysepaket PyCBC
 basiert auf Python und auch das Analysepaket GstLAL enthält einige
-Pythonskripte.</p>
+Python-Skripte.</p>
 </aside>
 <aside class="footnote brackets" id="apjl875l1" role="doc-footnote">
 <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id5">4</a><span class="fn-bracket">]</span></span>
@@ -739,7 +781,7 @@ Software Foundation)</a></p>
 </aside>
 <aside class="footnote brackets" id="spyder" role="doc-footnote">
 <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id8">7</a><span class="fn-bracket">]</span></span>
-<p>Spyder steht für «Scientific PYthon Development EnviRonment»</p>
+<p>Spyder steht für »Scientific PYthon Development EnviRonment«</p>
 </aside>
 </aside>
 </section>
@@ -777,7 +819,7 @@ Software Foundation)</a></p>
 <div class="prev-next-area">
     <a class="left-prev"
        href="intro.html"
-       title="previous page">
+       title="Vorherige Seite">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">zurück</p>
@@ -786,7 +828,7 @@ Software Foundation)</a></p>
     </a>
     <a class="right-next"
        href="vorschau.html"
-       title="next page">
+       title="Nächste Seite">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">weiter</p>
         <p class="prev-next-title"><span class="section-number">2. </span>Eine Vorschau</p>
@@ -800,20 +842,23 @@ Software Foundation)</a></p>
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Inhalt
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#warum-programmieren-lernen">1.1. Warum Programmieren lernen?</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#warum-python">1.2. Warum Python?</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#einige-zutaten">1.3. Einige Zutaten</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#literatur">1.4. Literatur</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#python-version">1.5. Python-Version</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#danke">1.6. Danke</a></li>
 </ul>
   </nav></div>
 
@@ -838,7 +883,7 @@ Durch Gert-Ludwig Ingold
 
   <p class="copyright">
     
-      © Copyright CC-BY.
+      © Copyright CC-BY
       <br/>
     
   </p>
@@ -862,8 +907,8 @@ Durch Gert-Ludwig Ingold
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>

@@ -16,45 +16,48 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-
-  
-  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
-    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="_static/basic.css?v=9d506d31" />
   
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="_static/documentation_options.js?v=91fba89f"></script>
     <script src="_static/doctools.js?v=9a2dae69"></script>
     <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="_static/copybutton.js?v=f281be69"></script>
-    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
-    <script>let toggleHintShow = 'Click to show';</script>
-    <script>let toggleHintHide = 'Click to hide';</script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Klicken zum Anzeigen';</script>
+    <script>let toggleHintHide = 'Klicken zum Ausblenden';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
     <script src="_static/translations.js?v=79cc9f76"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
@@ -62,40 +65,37 @@
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'kontrollstrukturen';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Stichwortverzeichnis" href="genindex.html" />
     <link rel="search" title="Suche" href="search.html" />
     <link rel="next" title="5. Funktionen" href="funktionen.html" />
     <link rel="prev" title="3. Einfache Datentypen, Variablen und Zuweisungen" href="datentypen.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="de"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
   </head>
+  <body data-default-mode="">
   
   
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Zum Hauptinhalt springen</a></div>
 
-  
-  
-  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
-    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
+    <i class="fa-solid fa-arrow-up"></i>Zurück zum Anfang</button>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="search.html"
       method="get">
@@ -103,7 +103,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -111,15 +110,59 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
-  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Versionswarnung"></aside>
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Website-Navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="Auf dieser Seite">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
     </header>
   
 
@@ -128,7 +171,8 @@
       
       
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -158,15 +202,11 @@
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Suche</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         <ul class="current nav bd-sidenav">
@@ -190,9 +230,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -323,7 +368,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Vollbildmodus"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -337,25 +382,17 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Farbmodus" data-bs-title="Farbmodus"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Hell"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dunkel"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Systemeinstellungen"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -377,7 +414,7 @@ document.write(`
                 <h2> Inhalt </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#for-schleife">4.1. For-Schleife</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#while-schleife">4.2. While-Schleife</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#verzweigungen">4.3. Verzweigungen</a></li>
@@ -428,7 +465,7 @@ folgendermaßen gehen.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">5</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">n</span><span class="o">**</span><span class="mi">2</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">n</span><span class="o">**</span><span class="mi">2</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -445,11 +482,11 @@ folgendermaßen gehen.</p>
 <p>Verzichtet man auf die Schleife, so wäre der folgende Code erforderlich.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="mi">0</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="mi">0</span><span class="o">**</span><span class="mi">2</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="mi">1</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="mi">1</span><span class="o">**</span><span class="mi">2</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="mi">2</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="mi">2</span><span class="o">**</span><span class="mi">2</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="mi">3</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="mi">3</span><span class="o">**</span><span class="mi">2</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="mi">4</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="mi">4</span><span class="o">**</span><span class="mi">2</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="mi">0</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="mi">0</span><span class="o">**</span><span class="mi">2</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="mi">1</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="mi">1</span><span class="o">**</span><span class="mi">2</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="mi">2</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="mi">2</span><span class="o">**</span><span class="mi">2</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="mi">3</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="mi">3</span><span class="o">**</span><span class="mi">2</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="mi">4</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="mi">4</span><span class="o">**</span><span class="mi">2</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -470,7 +507,7 @@ im folgenden Fall.</p>
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">nmax</span> <span class="o">=</span> <span class="mi">7</span>
 <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">nmax</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">n</span><span class="o">**</span><span class="mi">2</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">n</span><span class="o">**</span><span class="mi">2</span><span class="si">:</span><span class="s2">4</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -534,34 +571,34 @@ demnach zweimal ausgeführt.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Schleifendurchlauf </span><span class="si">{</span><span class="n">n</span><span class="o">+</span><span class="mi">1</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Das war&#39;s.&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Schleifendurchlauf </span><span class="si">{</span><span class="n">n</span><span class="o">+</span><span class="mi">1</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Das war's."</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Schleifendurchlauf 1
-Das war&#39;s.
+Das war's.
 Schleifendurchlauf 2
-Das war&#39;s.
+Das war's.
 </pre></div>
 </div>
 </div>
 </div>
-<p>Rückt man die letzte Zeile dagegen aus, so wird sie erst ausgeführt nachdem
+<p>Rückt man die letzte Zeile dagegen aus, so wird sie erst ausgeführt, nachdem
 die Schleife zweimal durchlaufen wurde.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Schleifendurchlauf </span><span class="si">{</span><span class="n">n</span><span class="o">+</span><span class="mi">1</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Das war&#39;s.&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Schleifendurchlauf </span><span class="si">{</span><span class="n">n</span><span class="o">+</span><span class="mi">1</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Das war's."</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Schleifendurchlauf 1
 Schleifendurchlauf 2
-Das war&#39;s.
+Das war's.
 </pre></div>
 </div>
 </div>
@@ -589,7 +626,7 @@ wollen wir kurz zwei Beispiele aus anderen Programmiersprachen besprechen. In
 FORTRAN 90 könnte eine Schleife folgendermaßen aussehen:</p>
 <div class="highlight-fortran notranslate"><div class="highlight"><pre><span></span><span class="k">PROGRAM </span><span class="n">Quadrat</span>
 <span class="k">DO </span><span class="n">n</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">4</span>
-<span class="w">   </span><span class="k">PRINT</span><span class="w"> </span><span class="s1">&#39;(2I4)&#39;</span><span class="p">,</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="n">n</span><span class="o">**</span><span class="mi">2</span>
+<span class="w">   </span><span class="k">PRINT</span><span class="w"> </span><span class="s1">'(2I4)'</span><span class="p">,</span><span class="w"> </span><span class="n">n</span><span class="p">,</span><span class="w"> </span><span class="n">n</span><span class="o">**</span><span class="mi">2</span>
 <span class="k">END DO</span>
 <span class="k">END PROGRAM </span><span class="n">Quadrat</span>
 </pre></div>
@@ -610,7 +647,7 @@ geschweifte Klammer in Zeile 6 und die schließende geschweifte Klammer in Zeile
 <span class="linenos"> 5</span><span class="w">   </span><span class="kt">int</span><span class="w"> </span><span class="n">quadrat</span><span class="p">;</span>
 <span class="linenos"> 6</span><span class="w">   </span><span class="k">for</span><span class="p">(</span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">5</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">){</span>
 <span class="hll"><span class="linenos"> 7</span><span class="w">         </span><span class="n">quadrat</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">i</span><span class="o">*</span><span class="n">i</span><span class="p">;</span>
-</span><span class="linenos"> 8</span><span class="w">         </span><span class="n">printf</span><span class="p">(</span><span class="s">&quot;%4i %4i</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="n">quadrat</span><span class="p">);</span>
+</span><span class="linenos"> 8</span><span class="w">         </span><span class="n">printf</span><span class="p">(</span><span class="s">"%4i %4i</span><span class="se">\n</span><span class="s">"</span><span class="p">,</span><span class="w"> </span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="n">quadrat</span><span class="p">);</span>
 <span class="linenos"> 9</span><span class="w">   </span><span class="p">}</span>
 <span class="linenos">10</span><span class="p">}</span>
 </pre></div>
@@ -618,7 +655,7 @@ geschweifte Klammer in Zeile 6 und die schließende geschweifte Klammer in Zeile
 <p>Würde man auf die Klammern verzichten, so wäre nur die der <code class="docutils literal notranslate"><span class="pre">for</span></code>-Anweisung folgende
 Zeile, also Zeile 7, Bestandteil der Schleife. Dagegen befände sich Zeile 8 trotz
 der Einrückung nicht mehr im Schleifenkörper.</p>
-<p>Schleifen werden in Python häufig anders organisiert als dies in Sprachen wie
+<p>Schleifen werden in Python häufig anders organisiert, als dies in Sprachen wie
 Fortran und C der Fall ist. Diesen Unterschied können wir durch zwei
 Realisierungen der gleichen Problemstellung illustrieren. Im <a class="reference internal" href="vorschau.html#vorschau"><span class="std std-numref">Kapitel 2</span></a>
 hatten wir eine Implementation des Schere-Papier-Stein-Spiels in Python
@@ -632,7 +669,7 @@ Eine erste Variante besteht darin, mit Hilfe der <code class="xref py py-func do
 ausgegeben werden.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">objekte</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Stein&#39;</span><span class="p">,</span> <span class="s1">&#39;Papier&#39;</span><span class="p">,</span> <span class="s1">&#39;Schere&#39;</span><span class="p">]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">objekte</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Stein'</span><span class="p">,</span> <span class="s1">'Papier'</span><span class="p">,</span> <span class="s1">'Schere'</span><span class="p">]</span>
 <span class="k">for</span> <span class="n">idx</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">3</span><span class="p">):</span>
     <span class="nb">print</span><span class="p">(</span><span class="n">objekte</span><span class="p">[</span><span class="n">idx</span><span class="p">])</span>
 </pre></div>
@@ -656,7 +693,7 @@ Fällen verwendet, in denen die Rechengeschwindigkeit im Vordergrund steht.</p>
 wird.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">objekt</span> <span class="ow">in</span> <span class="p">[</span><span class="s1">&#39;Stein&#39;</span><span class="p">,</span> <span class="s1">&#39;Papier&#39;</span><span class="p">,</span> <span class="s1">&#39;Schere&#39;</span><span class="p">]:</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">objekt</span> <span class="ow">in</span> <span class="p">[</span><span class="s1">'Stein'</span><span class="p">,</span> <span class="s1">'Papier'</span><span class="p">,</span> <span class="s1">'Schere'</span><span class="p">]:</span>
     <span class="nb">print</span><span class="p">(</span><span class="n">objekt</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -673,7 +710,7 @@ Schere
 der Liste geht. Der Code ist insgesamt etwas leichter zu lesen und schneller zu
 schreiben als der Code der ersten Variante und wird daher normalerweise von
 Python-Programmierern bevorzugt.</p>
-<p>Wir betrachten noch ein zweites Beispiel, das von seiner Struktur gerade beim
+<p>Wir betrachten noch ein zweites Beispiel, das von seiner Struktur her gerade beim
 numerischen Arbeiten typisch ist. Dabei wollen wir die Kreiszahl π mit Hilfe
 der Summendarstellung</p>
 <div class="math notranslate nohighlight">
@@ -702,7 +739,7 @@ invers linear mit diesem maximalen Index. Betrachten wir nun den zugehörigen Py
 <p>Den maximalen Summationsindex hätten wir hier auch direkt in das Argument der
 <code class="xref py py-func docutils literal notranslate"><span class="pre">range()</span></code>-Funktion schreiben können. Wollen wir diesen Wert aber ändern, so
 ist die betreffende Stelle leichter zu finden, da der Variablenname <code class="docutils literal notranslate"><span class="pre">nmax</span></code> auf
-die Bedeutung dieses Wert hinweist.</p>
+die Bedeutung dieses Werts hinweist.</p>
 <p>Zwei Aspekte wollen wir an diesem Beispiel betonen. Zum einen übersieht man leicht,
 dass im Nenner nicht einfach <code class="docutils literal notranslate"><span class="pre">n**2</span></code> stehen darf. Dies würde zu einer Division durch
 null führen, da der erste Wert, der von der <code class="xref py py-func docutils literal notranslate"><span class="pre">range()</span></code>-Funktion geliefert wird,
@@ -710,7 +747,7 @@ gerade null ist. Da die Summation bei 1 beginnt, müssen wir also im Nenner <cod
 schreiben.</p>
 <p>Ein zweiter Aspekt wird gerne übersehen. Im Schleifenkörper, der hier nur aus der
 vorletzten Zeile besteht, wird wie bei jeder Zuweisung zunächst die rechte Seite
-ausgewertet. Dabei erwartet der Pythoninterpreter schon beim ersten Durchlauf, dass
+ausgewertet. Dabei erwartet der Python-Interpreter schon beim ersten Durchlauf, dass
 die Variable <code class="docutils literal notranslate"><span class="pre">summe</span></code> einen Wert besitzt. Auch wenn wir einen fehlenden Wert intuitiv
 einfach auf null setzen würden, ist es für Python ein großer Unterschied, ob eine
 Variable den Wert null hat oder überhaupt keinen Wert besitzt. Dies bedeutet, dass
@@ -740,12 +777,14 @@ obigen Zelle behält.</p>
 <div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span><span class="gt">---------------------------------------------------------------------------</span>
 <span class="ne">NameError</span><span class="g g-Whitespace">                                 </span>Traceback (most recent call last)
 <span class="n">Cell</span> <span class="n">In</span><span class="p">[</span><span class="mi">11</span><span class="p">],</span> <span class="n">line</span> <span class="mi">5</span>
+<span class="g g-Whitespace">      </span><span class="mi">1</span> <span class="kn">from</span><span class="w"> </span><span class="nn">math</span><span class="w"> </span><span class="kn">import</span> <span class="n">sqrt</span>
+<span class="g g-Whitespace">      </span><span class="mi">2</span> 
 <span class="g g-Whitespace">      </span><span class="mi">3</span> <span class="n">nmax</span> <span class="o">=</span> <span class="mi">100000</span>
 <span class="g g-Whitespace">      </span><span class="mi">4</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">nmax</span><span class="p">):</span>
 <span class="ne">----&gt; </span><span class="mi">5</span>     <span class="n">summe</span> <span class="o">=</span> <span class="n">summe</span> <span class="o">+</span> <span class="mi">1</span><span class="o">/</span><span class="p">(</span><span class="n">n</span><span class="o">+</span><span class="mi">1</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span>
 <span class="g g-Whitespace">      </span><span class="mi">6</span> <span class="nb">print</span><span class="p">(</span><span class="n">sqrt</span><span class="p">(</span><span class="mi">6</span><span class="o">*</span><span class="n">summe</span><span class="p">))</span>
 
-<span class="ne">NameError</span>: name &#39;summe&#39; is not defined
+<span class="ne">NameError</span>: name 'summe' is not defined
 </pre></div>
 </div>
 </div>
@@ -759,11 +798,11 @@ das die Wahrheitswerttabelle für die logische UND-Verknüpfung (<code class="do
 ODER-Verknüpfung (<code class="docutils literal notranslate"><span class="pre">|</span></code>) darstellt.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;  arg1   arg2   arg1 &amp; arg2   arg1 | arg2 &quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;------------------------------------------&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"  arg1   arg2   arg1 &amp; arg2   arg1 | arg2 "</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"------------------------------------------"</span><span class="p">)</span>
 <span class="k">for</span> <span class="n">arg1</span> <span class="ow">in</span> <span class="p">[</span><span class="kc">False</span><span class="p">,</span> <span class="kc">True</span><span class="p">]:</span>
     <span class="k">for</span> <span class="n">arg2</span> <span class="ow">in</span> <span class="p">[</span><span class="kc">False</span><span class="p">,</span> <span class="kc">True</span><span class="p">]:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot; </span><span class="si">{</span><span class="n">arg1</span><span class="si">!s:</span><span class="s2">5</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">5</span><span class="si">}</span><span class="s2">   </span><span class="si">{</span><span class="n">arg1</span><span class="o">&amp;</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">^11</span><span class="si">}</span><span class="s2">   </span><span class="si">{</span><span class="n">arg1</span><span class="o">|</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">^11</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">" </span><span class="si">{</span><span class="n">arg1</span><span class="si">!s:</span><span class="s2">5</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">5</span><span class="si">}</span><span class="s2">   </span><span class="si">{</span><span class="n">arg1</span><span class="o">&amp;</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">^11</span><span class="si">}</span><span class="s2">   </span><span class="si">{</span><span class="n">arg1</span><span class="o">|</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">^11</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -791,26 +830,26 @@ in der <code class="docutils literal notranslate"><span class="pre">arg2</span><
 abgearbeitet.</p>
 <p>Gerade in einer doppelten Schleife ist die Einrückung wichtig, die darüber bestimmt,
 in welcher Schleife eine Befehlszeile abgearbeitet wird. Da die <code class="docutils literal notranslate"><span class="pre">print</span></code>-Anweisung
-relativ zur inneren Schleife eingerückt ist, wird sie in dieser ausgeführt. und
-entsprechend werden zusätzlich zum Tabellenkopf vier Zeile ausgegeben. Würde man die
+relativ zur inneren Schleife eingerückt ist, wird sie in dieser ausgeführt, und
+entsprechend werden zusätzlich zum Tabellenkopf vier Zeilen ausgegeben. Würde man die
 letzte Zeile nur vier Leerzeichen weit einrücken, würde sie in die äußere Schleife
 wandern und nur zweimal ausgeführt werden.</p>
 <p>Versucht man dies, gibt es zunächst allerdings ein Problem.</p>
 <div class="cell tag_raises-exception docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;  arg1   arg2   arg1 &amp; arg2   arg1 | arg2 &quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;------------------------------------------&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"  arg1   arg2   arg1 &amp; arg2   arg1 | arg2 "</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"------------------------------------------"</span><span class="p">)</span>
 <span class="k">for</span> <span class="n">arg1</span> <span class="ow">in</span> <span class="p">[</span><span class="kc">False</span><span class="p">,</span> <span class="kc">True</span><span class="p">]:</span>
     <span class="k">for</span> <span class="n">arg2</span> <span class="ow">in</span> <span class="p">[</span><span class="kc">False</span><span class="p">,</span> <span class="kc">True</span><span class="p">]:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot; </span><span class="si">{</span><span class="n">arg1</span><span class="si">!s:</span><span class="s2">5</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">5</span><span class="si">}</span><span class="s2">   </span><span class="si">{</span><span class="n">arg1</span><span class="o">&amp;</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">^11</span><span class="si">}</span><span class="s2">   </span><span class="si">{</span><span class="n">arg1</span><span class="o">|</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">^11</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">" </span><span class="si">{</span><span class="n">arg1</span><span class="si">!s:</span><span class="s2">5</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">5</span><span class="si">}</span><span class="s2">   </span><span class="si">{</span><span class="n">arg1</span><span class="o">&amp;</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">^11</span><span class="si">}</span><span class="s2">   </span><span class="si">{</span><span class="n">arg1</span><span class="o">|</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">^11</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
 <div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span>  <span class="n">Cell</span> <span class="n">In</span><span class="p">[</span><span class="mi">13</span><span class="p">],</span> <span class="n">line</span> <span class="mi">5</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot; </span><span class="si">{</span><span class="n">arg1</span><span class="si">!s:</span><span class="s2">5</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">5</span><span class="si">}</span><span class="s2">   </span><span class="si">{</span><span class="n">arg1</span><span class="o">&amp;</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">^11</span><span class="si">}</span><span class="s2">   </span><span class="si">{</span><span class="n">arg1</span><span class="o">|</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">^11</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">" </span><span class="si">{</span><span class="n">arg1</span><span class="si">!s:</span><span class="s2">5</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">5</span><span class="si">}</span><span class="s2">   </span><span class="si">{</span><span class="n">arg1</span><span class="o">&amp;</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">^11</span><span class="si">}</span><span class="s2">   </span><span class="si">{</span><span class="n">arg1</span><span class="o">|</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">^11</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
     <span class="o">^</span>
-<span class="ne">IndentationError</span>: expected an indented block after &#39;for&#39; statement on line 4
+<span class="ne">IndentationError</span>: expected an indented block after 'for' statement on line 4
 </pre></div>
 </div>
 </div>
@@ -823,12 +862,12 @@ dies bei Funktionen vor, in denen sich das gleiche Problem stellt. Dann hilft de
 Befehl <code class="docutils literal notranslate"><span class="pre">pass</span></code> weiter, der Python signalisiert, dass es hier nichts zu tun gibt.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;  arg1   arg2   arg1 &amp; arg2   arg1 | arg2 &quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;------------------------------------------&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"  arg1   arg2   arg1 &amp; arg2   arg1 | arg2 "</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"------------------------------------------"</span><span class="p">)</span>
 <span class="k">for</span> <span class="n">arg1</span> <span class="ow">in</span> <span class="p">[</span><span class="kc">False</span><span class="p">,</span> <span class="kc">True</span><span class="p">]:</span>
     <span class="k">for</span> <span class="n">arg2</span> <span class="ow">in</span> <span class="p">[</span><span class="kc">False</span><span class="p">,</span> <span class="kc">True</span><span class="p">]:</span>
         <span class="k">pass</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot; </span><span class="si">{</span><span class="n">arg1</span><span class="si">!s:</span><span class="s2">5</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">5</span><span class="si">}</span><span class="s2">   </span><span class="si">{</span><span class="n">arg1</span><span class="o">&amp;</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">^11</span><span class="si">}</span><span class="s2">   </span><span class="si">{</span><span class="n">arg1</span><span class="o">|</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">^11</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">" </span><span class="si">{</span><span class="n">arg1</span><span class="si">!s:</span><span class="s2">5</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">5</span><span class="si">}</span><span class="s2">   </span><span class="si">{</span><span class="n">arg1</span><span class="o">&amp;</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">^11</span><span class="si">}</span><span class="s2">   </span><span class="si">{</span><span class="n">arg1</span><span class="o">|</span><span class="n">arg2</span><span class="si">!s:</span><span class="s2">^11</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -851,12 +890,12 @@ zugewiesen wurde, in unserem Fall also <code class="docutils literal notranslate
 <span id="whileloop"></span><h2><span class="section-number">4.2. </span>While-Schleife<a class="headerlink" href="#while-schleife" title="Link to this heading">#</a></h2>
 <p>Bei der gerade besprochenen <code class="docutils literal notranslate"><span class="pre">for</span></code>-Schleife kennt man im Vorhinein die Zahl der
 Durchläufe. Dies ist jedoch nicht immer der Fall. Gelegentlich möchte man eine
-Schleife ausführen, so lange eine bestimmte Bedingung erfüllt ist. Einen eher
+Schleife ausführen, solange eine bestimmte Bedingung erfüllt ist. Einen eher
 untypischen Fall hatten wir in <a class="reference internal" href="vorschau.html#vorschau"><span class="std std-numref">Kapitel 2</span></a> kennengelernt. Dort war die
 Bedingung immer wahr, so dass die Schleife, zumindest im Prinzip, unendlich
 lange laufen konnte. In unserem Beispiel wollen wir dagegen eine Bedingung
 stellen, die entweder wahr oder falsch sein kann.</p>
-<p>Konkret wollen wir uns vorstellen, dass wir mit einem Würfel so lange würfeln
+<p>Konkret wollen wir uns vorstellen, dass wir mit einem Würfel so lange würfeln,
 bis wir eine Sechs erhalten. Wir wollen uns fragen, wie lange es im Mittel
 dauert, bis wir eine Sechs gewürfelt haben und welche Wurfanzahl die häufigste
 ist. Diese Fragen lassen sich mathematisch streng beantworten, aber wir wollen
@@ -881,7 +920,7 @@ nun den Computer heranziehen.</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="_images/d772e9734c3ed90eeed7ac4c47dc0ba8db6787e0acacf5db238c94931964a863.png" src="_images/d772e9734c3ed90eeed7ac4c47dc0ba8db6787e0acacf5db238c94931964a863.png" />
+<img alt="_images/f2a9a514cd983015496c8d727d08f83158b606eac185e1c85b01853749d79a0c.png" src="_images/f2a9a514cd983015496c8d727d08f83158b606eac185e1c85b01853749d79a0c.png" />
 </div>
 </div>
 <p>Das Histogramm gibt die Wahrscheinlichkeit an, dass eine 6 zum ersten Mal nach
@@ -911,7 +950,7 @@ ist, wird der eingerückte Block ausgeführt und anschließend wieder die Beding
 Block fortgesetzt.</p>
 <p>Aufmerksamen Leserinnen und Lesern fällt in diesem Code vielleicht auf, dass der
 Code für das Würfeln wiederholt wird. Am Ende von <a class="reference internal" href="vorschau.html#vorschau"><span class="std std-numref">Kapitel 2</span></a> hatten wir
-darauf angewiesen, dass in solchen Fällen die Gefahr von Programmierfehlern droht.
+darauf hingewiesen, dass in solchen Fällen die Gefahr von Programmierfehlern droht.
 Dies könnte beispielsweise der Fall sein, wenn man statt für einen normalen Würfel
 das Programm auf einen der in <a class="reference internal" href="#fig-wuerfel"><span class="std std-numref">Abb. 4.1</span></a> gezeigten Würfel mit 12 oder 20
 Flächen übertragen möchte. Dann kann es passieren, dass man aus Versehen nur einen
@@ -938,7 +977,7 @@ ausgibt, ist hier in C realisiert.</p>
 <span class="linenos">2</span>
 <span class="linenos">3</span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(){</span>
 <span class="linenos">4</span><span class="w">   </span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">-1</span><span class="p">;</span>
-<span class="linenos">5</span><span class="w">   </span><span class="k">do</span><span class="w"> </span><span class="p">{</span><span class="n">printf</span><span class="p">(</span><span class="s">&quot;%4i %4i</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="n">i</span><span class="o">*</span><span class="n">i</span><span class="p">);</span>
+<span class="linenos">5</span><span class="w">   </span><span class="k">do</span><span class="w"> </span><span class="p">{</span><span class="n">printf</span><span class="p">(</span><span class="s">"%4i %4i</span><span class="se">\n</span><span class="s">"</span><span class="p">,</span><span class="w"> </span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="n">i</span><span class="o">*</span><span class="n">i</span><span class="p">);</span>
 <span class="linenos">6</span><span class="w">       </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">i</span><span class="mi">-1</span><span class="p">;</span>
 <span class="linenos">7</span><span class="w">   </span><span class="p">}</span><span class="w"> </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">i</span><span class="o">&gt;</span><span class="mi">0</span><span class="p">);</span>
 <span class="linenos">8</span><span class="p">}</span>
@@ -962,7 +1001,7 @@ stattdessen die geschweiften Klammerpaare relevant sind.</p>
 <span class="w">  </span><span class="n">i</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="o">-</span><span class="mi">1</span><span class="o">;</span>
 
 <span class="w">  </span><span class="k">repeat</span>
-<span class="w">    </span><span class="nb">writeln</span><span class="p">(</span><span class="n">i</span><span class="o">,</span><span class="w"> </span><span class="s">&#39;   &#39;</span><span class="o">,</span><span class="w"> </span><span class="n">i</span><span class="o">*</span><span class="n">i</span><span class="p">)</span><span class="o">;</span>
+<span class="w">    </span><span class="nb">writeln</span><span class="p">(</span><span class="n">i</span><span class="o">,</span><span class="w"> </span><span class="s">'   '</span><span class="o">,</span><span class="w"> </span><span class="n">i</span><span class="o">*</span><span class="n">i</span><span class="p">)</span><span class="o">;</span>
 <span class="w">    </span><span class="n">i</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">i</span><span class="o">-</span><span class="mi">1</span><span class="o">;</span>
 <span class="w">  </span><span class="k">until</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">0</span><span class="o">;</span>
 
@@ -992,7 +1031,7 @@ vorkommt? Eine Möglichkeit besteht darin, den Aufruf in die Bedingung zu versch
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>6.01197
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>6.00888
 </pre></div>
 </div>
 </div>
@@ -1001,12 +1040,12 @@ vorkommt? Eine Möglichkeit besteht darin, den Aufruf in die Bedingung zu versch
 auf das anschließende Würfeln auf eins gesetzt. Auch die letzten beiden
 Zeilen wurden geändert, was aber nichts mit dem Code in der Funktion
 <code class="docutils literal notranslate"><span class="pre">wait_for_six</span></code>zu tun hat. Diese Änderung soll lediglich dafür sorgen, dass
-statt einem Histogramm der Mittelwert der Würfe ausgegeben wird. Da das
+statt eines Histogramms der Mittelwert der Würfe ausgegeben wird. Da das
 angezeigte Ergebnis auf einer endlichen Anzahl von Versuchen beruht, weicht
 es ein wenig vom analytischen Ergebnis, nämlich 6, ab.</p>
 <p>Ein Nachteil dieser Lösung besteht darin, dass man das Ergebnis des Wurfes
 nicht ausgeben kann, da es keiner Variable zugewiesen wird. Seit Python 3.8
-lässt sich dieses Problem mit dem sogenannten Walroß-Operator <code class="docutils literal notranslate"><span class="pre">:=</span></code> lösen,
+lässt sich dieses Problem mit dem sogenannten Walross-Operator <code class="docutils literal notranslate"><span class="pre">:=</span></code> lösen,
 dessen Name sich auf die Augen und Stoßzähne eines Walrosses bezieht. Der
 Code könnte dann folgendermaßen aussehen.</p>
 <div class="cell docutils container">
@@ -1026,15 +1065,20 @@ Code könnte dann folgendermaßen aussehen.</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>6
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>4
+1
+3
+1
+5
+6
 </pre></div>
 </div>
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>1
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>6
 </pre></div>
 </div>
 </div>
 </div>
-<p>Eine <code class="docutils literal notranslate"><span class="pre">do</span> <span class="pre">…</span> <span class="pre">while</span></code>- oder <code class="docutils literal notranslate"><span class="pre">repeat</span> <span class="pre">…</span> <span class="pre">until</span></code>-Konstruktion, bei der Bedingung
+<p>Eine <code class="docutils literal notranslate"><span class="pre">do</span> <span class="pre">…</span> <span class="pre">while</span></code>- oder <code class="docutils literal notranslate"><span class="pre">repeat</span> <span class="pre">…</span> <span class="pre">until</span></code>-Konstruktion, bei der die Bedingung
 tatsächlich erst am Ende abgeprüft wird, lässt sich in Python mit einer
 Endlosschleife realisieren.</p>
 <div class="cell docutils container">
@@ -1057,7 +1101,7 @@ Endlosschleife realisieren.</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>6.01408
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>6.02182
 </pre></div>
 </div>
 </div>
@@ -1068,10 +1112,10 @@ angepasst werden muss, da das Verlassen erfolgen soll, falls eine
 6 gewürfelt wurde.</p>
 <p>Abschließend sei betont, dass der Programmierer bei der Verwendung von
 <code class="docutils literal notranslate"><span class="pre">while</span></code>-Schleifen und ähnlichen Konstrukten selbst dafür verantwortlich
-ist sicherzustellen, dass die Schleife irgendwann beendet wird.
+ist, sicherzustellen, dass die Schleife irgendwann beendet wird.
 Andernfalls liegt eine Endlosschleife vor und das Programm muss von außen
 abgebrochen werden. Eine Endlosschleife hat dabei nicht immer die mehr
-oder wenige offensichtliche Form wie im obigen Code mit <code class="docutils literal notranslate"><span class="pre">while</span> <span class="pre">1</span></code> oder
+oder weniger offensichtliche Form wie im obigen Code mit <code class="docutils literal notranslate"><span class="pre">while</span> <span class="pre">1</span></code> oder
 <code class="docutils literal notranslate"><span class="pre">while</span> <span class="pre">True</span></code>. Vergisst man zum Beispiel, eine für die Bedingung relevante
 Variable zu aktualisieren, so kann es sein, dass die <code class="docutils literal notranslate"><span class="pre">while</span></code>-Schleife nie
 zu einem Ende kommt. Ein sehr simples Beispiel zeigt das folgende Codestück.</p>
@@ -1107,7 +1151,7 @@ ausgeben lassen.</p>
 <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">nmax</span><span class="p">):</span>
     <span class="n">summe</span> <span class="o">=</span> <span class="n">summe</span> <span class="o">+</span> <span class="mi">1</span><span class="o">/</span><span class="p">(</span><span class="n">n</span><span class="o">+</span><span class="mi">1</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span>
     <span class="k">if</span> <span class="n">n</span> <span class="o">%</span> <span class="mi">10000</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">10</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">summe</span><span class="si">:</span><span class="s2">18.16f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">10</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">summe</span><span class="si">:</span><span class="s2">18.16f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">sqrt</span><span class="p">(</span><span class="mi">6</span><span class="o">*</span><span class="n">summe</span><span class="p">))</span>
 </pre></div>
 </div>
@@ -1134,7 +1178,7 @@ Code-Block wird ausgeführt. Andernfalls wird dieser Block einfach übersprungen
 schon von den <code class="docutils literal notranslate"><span class="pre">for</span></code>- und <code class="docutils literal notranslate"><span class="pre">while</span></code>-Schleifen kennen, ist der Code-Block, der zur <code class="docutils literal notranslate"><span class="pre">if</span></code>-Anweisung
 gehört, durch die Einrückung kenntlich gemacht. Die <code class="docutils literal notranslate"><span class="pre">print</span></code>-Anweisung in der letzten Zeile ist
 nicht mehr eingerückt und gehört damit weder zur <code class="docutils literal notranslate"><span class="pre">if</span></code>-Anweisung noch zur <code class="docutils literal notranslate"><span class="pre">for</span></code>-Schleife. Sie
-wir also erst am Ende des Programmlaufs genau einmal ausgeführt.</p>
+wird also erst am Ende des Programmlaufs genau einmal ausgeführt.</p>
 <p>Besteht der Code-Block einer <code class="docutils literal notranslate"><span class="pre">if</span></code>-Anweisung nur aus einer einzigen Zeile, so kann man den gesamten
 Code in einer einzigen Zeile schreiben. Dies ist allerdings nur sinnvoll, wenn die Anweisung im
 Code-Block relativ kurz ist. Statt</p>
@@ -1143,7 +1187,7 @@ Code-Block relativ kurz ist. Statt</p>
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="o">-</span><span class="mi">4</span>
 <span class="k">if</span> <span class="n">x</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span>
     <span class="n">x</span> <span class="o">=</span> <span class="o">-</span><span class="n">x</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">x</span><span class="w"> </span><span class="si">= }</span><span class="s1"> ist bestimmt nicht negativ.&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">x</span><span class="w"> </span><span class="si">= }</span><span class="s1"> ist bestimmt nicht negativ.'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1158,7 +1202,7 @@ Code-Block relativ kurz ist. Statt</p>
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="o">-</span><span class="mi">4</span>
 <span class="k">if</span> <span class="n">x</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span> <span class="n">x</span> <span class="o">=</span> <span class="o">-</span><span class="n">x</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">x</span><span class="w"> </span><span class="si">= }</span><span class="s1"> ist bestimmt nicht negativ.&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">x</span><span class="w"> </span><span class="si">= }</span><span class="s1"> ist bestimmt nicht negativ.'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1180,7 +1224,7 @@ eines kleinen Programms, das eine Liste von Schaltjahren ausgibt.</p>
     <span class="k">if</span> <span class="n">is_leapyear</span><span class="p">:</span>
         <span class="n">nyear</span> <span class="o">=</span> <span class="n">nyear</span> <span class="o">+</span> <span class="mi">1</span>
         <span class="k">if</span> <span class="n">nyear</span> <span class="o">%</span> <span class="mi">12</span><span class="p">:</span>
-            <span class="nb">print</span><span class="p">(</span><span class="n">year</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s1">&#39; &#39;</span><span class="p">)</span>
+            <span class="nb">print</span><span class="p">(</span><span class="n">year</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s1">' '</span><span class="p">)</span>
         <span class="k">else</span><span class="p">:</span>
             <span class="nb">print</span><span class="p">(</span><span class="n">year</span><span class="p">)</span>
 </pre></div>
@@ -1199,7 +1243,7 @@ eines kleinen Programms, das eine Liste von Schaltjahren ausgibt.</p>
 </div>
 </div>
 </div>
-<p>In der dritten Zeile wird der logische Ausdruck, der auswertet, ob es sich beidem vorgegebenen
+<p>In der dritten Zeile wird der logische Ausdruck, der auswertet, ob es sich bei dem vorgegebenen
 Jahr um ein Schaltjahr handelt, der Variable <code class="docutils literal notranslate"><span class="pre">is_leapyear</span></code> zugewiesen. Nur wenn diese Variable
 den Wert <code class="docutils literal notranslate"><span class="pre">True</span></code> besitzt, wird das Jahr ausgegeben. Alternativ hätte man natürlich auch eine
 Funktion definieren können.</p>
@@ -1213,7 +1257,7 @@ Funktion definieren können.</p>
     <span class="k">if</span> <span class="n">is_leapyear</span><span class="p">(</span><span class="n">year</span><span class="p">):</span>
         <span class="n">nyear</span> <span class="o">=</span> <span class="n">nyear</span> <span class="o">+</span> <span class="mi">1</span>
         <span class="k">if</span> <span class="n">nyear</span> <span class="o">%</span> <span class="mi">12</span><span class="p">:</span>
-            <span class="nb">print</span><span class="p">(</span><span class="n">year</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s1">&#39; &#39;</span><span class="p">)</span>
+            <span class="nb">print</span><span class="p">(</span><span class="n">year</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s1">' '</span><span class="p">)</span>
         <span class="k">else</span><span class="p">:</span>
             <span class="nb">print</span><span class="p">(</span><span class="n">year</span><span class="p">)</span>
 </pre></div>
@@ -1236,7 +1280,7 @@ Funktion definieren können.</p>
 <code class="docutils literal notranslate"><span class="pre">if</span></code>-Anweisung, in der auch eine Alternative im <code class="docutils literal notranslate"><span class="pre">else</span></code>-Zweig vorgesehen ist. Falls <code class="docutils literal notranslate"><span class="pre">nyear</span> <span class="pre">%</span> <span class="pre">12</span></code>
 den Wahrheitswert <code class="docutils literal notranslate"><span class="pre">True</span></code> ergibt, also bei der Division von <code class="docutils literal notranslate"><span class="pre">nyear</span></code> durch 12 ein Rest bleibt, wird
 der <code class="docutils literal notranslate"><span class="pre">if</span></code>-Zweig ausgeführt. Nach der Jahreszahl wird dann noch ein Leerzeichen ausgegeben, der
-Zeilenumbruch entfällt aber. Im allen anderen Fällen, also wenn <code class="docutils literal notranslate"><span class="pre">nyear</span></code> ohne Rest durch 12 teilbar
+Zeilenumbruch entfällt aber. In allen anderen Fällen, also wenn <code class="docutils literal notranslate"><span class="pre">nyear</span></code> ohne Rest durch 12 teilbar
 ist, wird die Anweisung im <code class="docutils literal notranslate"><span class="pre">else</span></code>-Zweig ausgeführt, so dass nach der Ausgabe der Jahreszahl ein
 Zeilenumbruch folgt. Auf diese Weise werden zwölf Jahreszahlen je Zeile ausgegeben.</p>
 <p>Wichtig ist, dass die <code class="docutils literal notranslate"><span class="pre">else</span></code>-Anweisung so weit eingerückt ist, wie die
@@ -1244,7 +1288,7 @@ zugehörige <code class="docutils literal notranslate"><span class="pre">if</spa
 Alternative zur ersten <code class="docutils literal notranslate"><span class="pre">if</span></code>-Anweisung bilden. In diesem Fall würde jedes Jahr
 zwischen 1860 und 2209 mit Ausnahme jedes zwölften Schaltjahres ausgegeben
 werden. Nach den Schaltjahren würde nur ein Leerzeichen gesetzt werden, aber
-auf ein Zeilenumbruch verzichtet werden. Dagegen würde nach jedem Jahr, das
+auf einen Zeilenumbruch verzichtet werden. Dagegen würde nach jedem Jahr, das
 kein Schaltjahr ist, ein Zeilenumbruch vorgenommen werden. Korrektes Einrücken
 ist also essentiell dafür, dass der Code wie gewünscht abgearbeitet wird.</p>
 <div class="cell tag_output_scroll docutils container">
@@ -1255,7 +1299,7 @@ ist also essentiell dafür, dass der Code wie gewünscht abgearbeitet wird.</p>
     <span class="k">if</span> <span class="n">is_leapyear</span><span class="p">:</span>
         <span class="n">nyear</span> <span class="o">=</span> <span class="n">nyear</span> <span class="o">+</span> <span class="mi">1</span>
         <span class="k">if</span> <span class="n">nyear</span> <span class="o">%</span> <span class="mi">12</span><span class="p">:</span>
-            <span class="nb">print</span><span class="p">(</span><span class="n">year</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s1">&#39; &#39;</span><span class="p">)</span>
+            <span class="nb">print</span><span class="p">(</span><span class="n">year</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s1">' '</span><span class="p">)</span>
     <span class="k">else</span><span class="p">:</span>
         <span class="nb">print</span><span class="p">(</span><span class="n">year</span><span class="p">)</span>
 </pre></div>
@@ -1536,7 +1580,7 @@ schreiben. Statt</p>
 <div class="cell tag_skip-execution docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="n">nyear</span> <span class="o">%</span> <span class="mi">12</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="n">year</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s1">&#39; &#39;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">year</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s1">' '</span><span class="p">)</span>
 <span class="k">else</span><span class="p">:</span>
     <span class="nb">print</span><span class="p">(</span><span class="n">year</span><span class="p">)</span>
 </pre></div>
@@ -1546,14 +1590,14 @@ schreiben. Statt</p>
 <p>könnte man auch</p>
 <div class="cell tag_skip-execution docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">end_string</span> <span class="o">=</span> <span class="s1">&#39; &#39;</span> <span class="k">if</span> <span class="n">nyear</span> <span class="o">%</span> <span class="mi">12</span> <span class="k">else</span> <span class="s1">&#39;&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">end_string</span> <span class="o">=</span> <span class="s1">' '</span> <span class="k">if</span> <span class="n">nyear</span> <span class="o">%</span> <span class="mi">12</span> <span class="k">else</span> <span class="s1">''</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">year</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="n">end_string</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 </div>
 <p>verwenden.</p>
-<p>Die <code class="docutils literal notranslate"><span class="pre">if</span> <span class="pre">…</span> <span class="pre">else</span></code>-Konstruktion lässt in der bisher besprochene Weise zwei mögliche Wege abhängig
+<p>Die <code class="docutils literal notranslate"><span class="pre">if</span> <span class="pre">…</span> <span class="pre">else</span></code>-Konstruktion lässt in der bisher besprochenen Weise zwei mögliche Wege abhängig
 davon zu, ob eine Bedingung erfüllt ist oder nicht. Man kann aber auch mehr als zwei Alternativen
 vorsehen. Eine erste Möglichkeit, die noch nicht wirklich optimal ist, beruht auf einer Schachtelung
 von <code class="docutils literal notranslate"><span class="pre">if…else</span></code>-Verzweigungen.</p>
@@ -1561,12 +1605,12 @@ von <code class="docutils literal notranslate"><span class="pre">if…else</span
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">):</span>
     <span class="k">if</span> <span class="n">n</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ist positiv.&#39;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ist positiv.'</span><span class="p">)</span>
     <span class="k">else</span><span class="p">:</span>
         <span class="k">if</span> <span class="n">n</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ist gleich null.&#39;</span><span class="p">)</span>
+            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ist gleich null.'</span><span class="p">)</span>
         <span class="k">else</span><span class="p">:</span>
-            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ist negativ.&#39;</span><span class="p">)</span>
+            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ist negativ.'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1586,11 +1630,11 @@ zusammenzieht, kann man die Verzweigungen etwas weniger hierarchisch hinschreibe
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">):</span>
     <span class="k">if</span> <span class="n">n</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ist positiv.&#39;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ist positiv.'</span><span class="p">)</span>
     <span class="k">elif</span> <span class="n">n</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ist gleich null.&#39;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ist gleich null.'</span><span class="p">)</span>
     <span class="k">else</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ist negativ.&#39;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ist negativ.'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1612,11 +1656,11 @@ wurde. Dieses Verhalten wird im folgenden Beispiel illustriert.</p>
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">):</span>
     <span class="k">if</span> <span class="n">n</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ist positiv.&#39;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ist positiv.'</span><span class="p">)</span>
     <span class="k">elif</span> <span class="n">n</span> <span class="o">%</span> <span class="mi">2</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ist gerade.&#39;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ist gerade.'</span><span class="p">)</span>
     <span class="k">else</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ist negativ und nicht gerade.&#39;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ist negativ und nicht gerade.'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1632,13 +1676,13 @@ wurde. Dieses Verhalten wird im folgenden Beispiel illustriert.</p>
 </div>
 <p>Nachdem die <code class="docutils literal notranslate"><span class="pre">2</span></code> als positive Zahl erkannt und entsprechend behandelt wurde, wurde wegen des in <code class="docutils literal notranslate"><span class="pre">elif</span></code>
 enthaltenen <code class="docutils literal notranslate"><span class="pre">else</span></code> nicht mehr überprüft, ob die Zahl auch gerade ist.</p>
-<p>Im Prinzip kann man mehrere <code class="docutils literal notranslate"><span class="pre">elif</span></code>-Ebenen in einer Verzweigungsstruktur vorsehen. Als erstes muss jedoch
+<p>Im Prinzip kann man mehrere <code class="docutils literal notranslate"><span class="pre">elif</span></code>-Ebenen in einer Verzweigungsstruktur vorsehen. Als Erstes muss jedoch
 immer eine <code class="docutils literal notranslate"><span class="pre">if</span></code>-Verzweigung stehen. Ein abschließendes <code class="docutils literal notranslate"><span class="pre">else</span></code>, das alle nicht behandelten Fälle abfängt,
 kann, muss aber nicht am Ende der Verzweigungsstruktur stehen. Zu bedenken ist allerdings, dass eine lange
-Hierarchie von Verzweigungen insbesondere dann nicht günstig ist, wenn erst eine der unteren Bedingung
+Hierarchie von Verzweigungen insbesondere dann nicht günstig ist, wenn erst eine der unteren Bedingungen
 erfüllt ist, da dann zunächst einmal viele Bedingungen erfolglos ausgewertet werden müssen. In einem solchen
-Fall kann zumindest versuchen, dafür zu sorgen, dass die wahrscheinlichsten Fälle weiter oben stehen. In
-vielen Fällen kann man aber einen zusammengesetzten Datentyp, das so genannte <code class="docutils literal notranslate"><span class="pre">dictionary</span></code> verwenden, das wir
+Fall kann man zumindest versuchen, dafür zu sorgen, dass die wahrscheinlichsten Fälle weiter oben stehen. In
+vielen Fällen kann man aber einen zusammengesetzten Datentyp, das sogenannte <code class="docutils literal notranslate"><span class="pre">dictionary</span></code>, verwenden, das wir
 im <a class="reference internal" href="sequenzen.html#dictionaries"><span class="std std-numref">Kapitel 6.4</span></a> genauer besprechen werden.</p>
 </section>
 <section id="abfangen-von-ausnahmen">
@@ -1650,7 +1694,7 @@ in geeigneter Weise behandeln. Zur Illustration betrachten wir die Funktion</p>
 <div class="math notranslate nohighlight">
 \[f(x)=\frac{\sin(x)}{x}\,.\]</div>
 <p>Eine numerische Auswertung dieser Funktion an der Stelle <span class="math notranslate nohighlight">\(x=0\)</span> führt zu einer Division durch null und
-damit zu einem <code class="docutils literal notranslate"><span class="pre">ZeroDivisionError</span></code> obwohl der Wert der Funktion im Grenzübergang <span class="math notranslate nohighlight">\(x\to 0\)</span> gleich <span class="math notranslate nohighlight">\(1\)</span> ist.</p>
+damit zu einem <code class="docutils literal notranslate"><span class="pre">ZeroDivisionError</span></code>, obwohl der Wert der Funktion im Grenzübergang <span class="math notranslate nohighlight">\(x\to 0\)</span> gleich <span class="math notranslate nohighlight">\(1\)</span> ist.</p>
 <p>Den speziellen Wert bei <span class="math notranslate nohighlight">\(x=0\)</span> könnte man nun mit Hilfe einer Verzweigung behandeln.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -1663,7 +1707,7 @@ damit zu einem <code class="docutils literal notranslate"><span class="pre">Zero
         <span class="k">return</span> <span class="n">sin</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="o">/</span><span class="n">x</span>
 
 <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="p">(</span><span class="o">-</span><span class="mf">0.02</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.01</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mf">0.01</span><span class="p">,</span> <span class="mf">0.02</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">5.2f</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">f</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="si">:</span><span class="s2">8.6f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">5.2f</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">f</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="si">:</span><span class="s2">8.6f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1694,7 +1738,7 @@ Erlaubnis zu fragen. Anstatt also immer erst zu überprüfen, ob <span class="ma
         <span class="k">return</span> <span class="mi">1</span>
 
 <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="p">(</span><span class="o">-</span><span class="mf">0.02</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.01</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mf">0.01</span><span class="p">,</span> <span class="mf">0.02</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">5.2f</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">f</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="si">:</span><span class="s2">8.6f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">5.2f</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">f</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="si">:</span><span class="s2">8.6f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1723,8 +1767,8 @@ da sonst Fehler eventuell unentdeckt bleiben können, wie in dem folgenden Beisp
     <span class="k">except</span><span class="p">:</span>
         <span class="k">return</span> <span class="mi">1</span>
 
-<span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="p">(</span><span class="o">-</span><span class="mf">0.01</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">&#39;xxx&#39;</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">7</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">f</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="si">:</span><span class="s2">8.6f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="p">(</span><span class="o">-</span><span class="mf">0.01</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">'xxx'</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">7</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">f</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="si">:</span><span class="s2">8.6f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1748,7 +1792,7 @@ erzwingt. Dadurch ist es leicht möglich, den <code class="docutils literal notr
 </div>
 <p>Abschließend wollen wir noch kurz demonstrieren, wie man Ausnahmen selbst gezielt zur Fehlerbehandlung
 einsetzen kann. Dazu greifen wir auf die Funktion <code class="docutils literal notranslate"><span class="pre">get_result</span></code> des Spiels zurück, das wir in <a class="reference internal" href="vorschau.html#vorschau"><span class="std std-numref">Kapitel 2</span></a>
-gesprochen hatten. Dabei mussten die beiden Argumente ganze Zahlen zwischen 0 und 2 einschließlich sein.
+besprochen hatten. Dabei mussten die beiden Argumente ganze Zahlen zwischen 0 und 2 einschließlich sein.
 Für unsere Zwecke nehmen wir an, dass sichergestellt sei, dass die Argumente ganze Zahlen sind. Wir
 wollen aber den Fehlerfall von Argumenten außerhalb des vorgegebenen Bereichs behandeln.</p>
 <div class="cell docutils container">
@@ -1758,7 +1802,7 @@ wollen aber den Fehlerfall von Argumenten außerhalb des vorgegebenen Bereichs b
 <span class="k">def</span><span class="w"> </span><span class="nf">get_result</span><span class="p">(</span><span class="n">n_self</span><span class="p">,</span> <span class="n">n_other</span><span class="p">):</span>
     <span class="k">if</span> <span class="ow">not</span><span class="p">(</span><span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">n_self</span> <span class="o">&lt;=</span><span class="mi">2</span> <span class="ow">and</span> <span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">n_other</span> <span class="o">&lt;=</span> <span class="mi">2</span><span class="p">):</span>
         <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-            <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">n_self</span><span class="w"> </span><span class="si">= }</span><span class="s2"> und </span><span class="si">{</span><span class="n">n_other</span><span class="w"> </span><span class="si">= }</span><span class="s2"> müssen beide zwischen 0 und 2 liegen.&quot;</span><span class="p">)</span>
+            <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">n_self</span><span class="w"> </span><span class="si">= }</span><span class="s2"> und </span><span class="si">{</span><span class="n">n_other</span><span class="w"> </span><span class="si">= }</span><span class="s2"> müssen beide zwischen 0 und 2 liegen."</span><span class="p">)</span>
     <span class="k">return</span> <span class="p">(</span><span class="n">n_self</span><span class="o">-</span><span class="n">n_other</span><span class="p">)</span> <span class="o">%</span> <span class="mi">3</span>
 
 <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">5</span><span class="p">):</span>
@@ -1769,16 +1813,16 @@ wollen aber den Fehlerfall von Argumenten außerhalb des vorgegebenen Bereichs b
     <span class="k">except</span> <span class="ne">ValueError</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
         <span class="nb">print</span><span class="p">(</span><span class="n">e</span><span class="p">)</span>
     <span class="k">else</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Ergebnis für </span><span class="si">{</span><span class="n">n_self</span><span class="w"> </span><span class="si">= }</span><span class="s2"> und </span><span class="si">{</span><span class="n">n_other</span><span class="w"> </span><span class="si">= }</span><span class="s2">: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Ergebnis für </span><span class="si">{</span><span class="n">n_self</span><span class="w"> </span><span class="si">= }</span><span class="s2"> und </span><span class="si">{</span><span class="n">n_other</span><span class="w"> </span><span class="si">= }</span><span class="s2">: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Ergebnis für n_self = 1 und n_other = 1: 0
-Ergebnis für n_self = 2 und n_other = 2: 0
-n_self = 3 und n_other = 1 müssen beide zwischen 0 und 2 liegen.
-n_self = 3 und n_other = 2 müssen beide zwischen 0 und 2 liegen.
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Ergebnis für n_self = 0 und n_other = 2: 1
 n_self = 3 und n_other = -1 müssen beide zwischen 0 und 2 liegen.
+n_self = -1 und n_other = 1 müssen beide zwischen 0 und 2 liegen.
+n_self = 1 und n_other = -1 müssen beide zwischen 0 und 2 liegen.
+n_self = 1 und n_other = -1 müssen beide zwischen 0 und 2 liegen.
 </pre></div>
 </div>
 </div>
@@ -1833,7 +1877,7 @@ Darüber hinaus ist es auch möglich, eigene Ausnahmen zu definieren.</p>
 <div class="prev-next-area">
     <a class="left-prev"
        href="datentypen.html"
-       title="previous page">
+       title="Vorherige Seite">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">zurück</p>
@@ -1842,7 +1886,7 @@ Darüber hinaus ist es auch möglich, eigene Ausnahmen zu definieren.</p>
     </a>
     <a class="right-next"
        href="funktionen.html"
-       title="next page">
+       title="Nächste Seite">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">weiter</p>
         <p class="prev-next-title"><span class="section-number">5. </span>Funktionen</p>
@@ -1856,15 +1900,17 @@ Darüber hinaus ist es auch möglich, eigene Ausnahmen zu definieren.</p>
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Inhalt
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#for-schleife">4.1. For-Schleife</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#while-schleife">4.2. While-Schleife</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#verzweigungen">4.3. Verzweigungen</a></li>
@@ -1893,7 +1939,7 @@ Durch Gert-Ludwig Ingold
 
   <p class="copyright">
     
-      © Copyright CC-BY.
+      © Copyright CC-BY
       <br/>
     
   </p>
@@ -1917,8 +1963,8 @@ Durch Gert-Ludwig Ingold
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>

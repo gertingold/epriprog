@@ -16,84 +16,84 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-
-  
-  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
-    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="_static/basic.css?v=9d506d31" />
   
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="_static/documentation_options.js?v=91fba89f"></script>
     <script src="_static/doctools.js?v=9a2dae69"></script>
     <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="_static/copybutton.js?v=f281be69"></script>
-    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
-    <script>let toggleHintShow = 'Click to show';</script>
-    <script>let toggleHintHide = 'Click to hide';</script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Klicken zum Anzeigen';</script>
+    <script>let toggleHintHide = 'Klicken zum Ausblenden';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
     <script src="_static/translations.js?v=79cc9f76"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'sequenzen';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Stichwortverzeichnis" href="genindex.html" />
     <link rel="search" title="Suche" href="search.html" />
     <link rel="next" title="7. Ein- und Ausgabe" href="einausgabe.html" />
     <link rel="prev" title="5. Funktionen" href="funktionen.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="de"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
   </head>
+  <body data-default-mode="">
   
   
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Zum Hauptinhalt springen</a></div>
 
-  
-  
-  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
-    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
+    <i class="fa-solid fa-arrow-up"></i>Zurück zum Anfang</button>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="search.html"
       method="get">
@@ -101,7 +101,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -109,15 +108,59 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
-  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Versionswarnung"></aside>
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Website-Navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="Auf dieser Seite">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
     </header>
   
 
@@ -126,7 +169,8 @@
       
       
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -156,15 +200,11 @@
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Suche</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         <ul class="current nav bd-sidenav">
@@ -188,9 +228,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -321,7 +366,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Vollbildmodus"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -335,25 +380,17 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Farbmodus" data-bs-title="Farbmodus"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Hell"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dunkel"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Systemeinstellungen"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -375,7 +412,7 @@ document.write(`
                 <h2> Inhalt </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#listen">6.1. Listen</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tupel">6.2. Tupel</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zeichenketten">6.3. Zeichenketten</a></li>
@@ -396,7 +433,7 @@ document.write(`
 <section id="listen">
 <span id="id1"></span><h2><span class="section-number">6.1. </span>Listen<a class="headerlink" href="#listen" title="Link to this heading">#</a></h2>
 <p>Bei der Lösung numerischer Probleme spielen die Zahlentypen, die wir im <a class="reference internal" href="datentypen.html#datentypen"><span class="std std-numref">Kapitel 3</span></a>
-kennengelernt haben, also Integers, Gleitkommazahlen oder Floats sowie komplexe Zahlen eine
+kennengelernt haben, also Integers, Gleitkommazahlen oder Floats sowie komplexe Zahlen, eine
 zentrale Rolle. Insbesondere in den Natur- und Ingenieurwissenschaften sind diese Daten aber
 Bestandteile von komplexeren Datentypen wie Vektoren oder Matrizen. Man spricht in diesem
 Zusammenhang von zusammengesetzten Datentypen, die wir im Folgenden behandeln wollen. Dabei
@@ -406,9 +443,9 @@ Zeichenketten.</p>
 die Art der einzelnen Bestandteile betrifft. In Programmiersprachen wie Fortran oder C
 kennt man den Datentyp des Arrays, das eine ein- oder mehrdimensionale Ansammlung von
 Zahlen des gleichen Datentyps umfasst. Jedes Element nimmt im Speicher gleich viel Platz
-in Anspruch und die aufeinanderfolgende Elemente schließen im Speicher nahtlos aneinander
+in Anspruch und die aufeinanderfolgenden Elemente schließen im Speicher nahtlos aneinander
 an. Da die Anordnung der Elemente im Speicher immer eindimensional ist, gibt es für die
-Speicherung mehrdimensionaler Array unterschiedliche Zugänge und tatsächlich unterscheiden
+Speicherung mehrdimensionaler Arrays unterschiedliche Zugänge und tatsächlich unterscheiden
 sich Fortran und C in dieser Hinsicht. Die homogene Struktur von Arrays hat zur Folge,
 dass der Ort eines durch einen Index oder auch mehrere Indizes adressierten Elements im
 Speicher ausgehend von der Startadresse unmittelbar berechnet werden kann. Dadurch kann
@@ -436,7 +473,7 @@ sehen, hatten wir die <code class="xref py py-func docutils literal notranslate"
 </div>
 <div class="cell_output docutils container">
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
-&lt;class &#39;list&#39;&gt;
+&lt;class 'list'&gt;
 </pre></div>
 </div>
 </div>
@@ -448,9 +485,9 @@ bestimmen.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">liste1</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">17</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Länge der ersten Liste:  </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">liste1</span><span class="p">)</span><span class="si">}</span><span class="s1"> Elemente&#39;</span><span class="p">)</span>
-<span class="n">liste2</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Stein&#39;</span><span class="p">,</span> <span class="s1">&#39;Papier&#39;</span><span class="p">,</span> <span class="s1">&#39;Schere&#39;</span><span class="p">]</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Länge der zweiten Liste: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">liste2</span><span class="p">)</span><span class="si">}</span><span class="s1"> Elemente&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Länge der ersten Liste:  </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">liste1</span><span class="p">)</span><span class="si">}</span><span class="s1"> Elemente'</span><span class="p">)</span>
+<span class="n">liste2</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Stein'</span><span class="p">,</span> <span class="s1">'Papier'</span><span class="p">,</span> <span class="s1">'Schere'</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Länge der zweiten Liste: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">liste2</span><span class="p">)</span><span class="si">}</span><span class="s1"> Elemente'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -461,7 +498,7 @@ Länge der zweiten Liste: 3 Elemente
 </div>
 </div>
 </div>
-<p>Eine wichtige Eigenschaft von Listen besteht darin, dass man einzelne Listenelement oder auch
+<p>Eine wichtige Eigenschaft von Listen besteht darin, dass man einzelne Listenelemente oder auch
 Ausschnitte aus der Liste adressieren kann und diese auch verändern kann. Wir demonstrieren
 dies zunächst an einem einzelnen Listenelement.</p>
 <div class="cell docutils container">
@@ -530,13 +567,13 @@ Listeneinträgen versteht.</span><a class="headerlink" href="#fig-slices" title=
 </figcaption>
 </figure>
 <p>Da man in diesem Bild die Liste praktisch wie einen Brotlaib in Scheiben schneidet,
-spricht man bei der Adressierung von <em>slices</em>. Wie <a class="reference internal" href="#fig-slices"><span class="std std-numref">Abb. 6.1</span></a> mit den <em>slices</em>
+spricht man bei der Adressierung von Slices. Wie <a class="reference internal" href="#fig-slices"><span class="std std-numref">Abb. 6.1</span></a> mit den Slices
 <code class="docutils literal notranslate"><span class="pre">[0:5]</span></code> und <code class="docutils literal notranslate"><span class="pre">[5:8]</span></code> zeigt, ist die von Python benutzte Indizierungskonvention auch
-insofern praktisch als aufeinanderfolgende <em>slices</em> den gleichen End -bzw. Anfangsindex
+insofern praktisch, als aufeinanderfolgende Slices den gleichen End- bzw. Anfangsindex
 haben.</p>
-<p>Wie bei der <code class="xref py py-func docutils literal notranslate"><span class="pre">range()</span></code>-Funktion gibt es auch bei den <em>slices</em> die Möglichkeit, die
+<p>Wie bei der <code class="xref py py-func docutils literal notranslate"><span class="pre">range()</span></code>-Funktion gibt es auch bei den Slices die Möglichkeit, die
 Schrittweite zu wählen. Die Bedeutung der Argumente ist in beiden Fällen gleich, nur dass
-in der <em>slice</em>-Notation die Argumente jeweils durch einen Doppelpunkt getrennt sind.</p>
+in der Slice-Notation die Argumente jeweils durch einen Doppelpunkt getrennt sind.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">primzahlen</span><span class="p">[</span><span class="mi">1</span><span class="p">:</span><span class="mi">8</span><span class="p">:</span><span class="mi">2</span><span class="p">])</span>
@@ -552,7 +589,7 @@ in der <em>slice</em>-Notation die Argumente jeweils durch einen Doppelpunkt get
 <p>Hierbei wird aus der obigen Primzahlliste ausgehend vom zweiten Eintrag bis zum achten
 Eintrag jedes zweite Element ausgewählt.</p>
 <p>Wie würde man vorgehen, wenn man ausgehend vom ersten Element jedes dritte Element der
-Primzahlliste ausgeben möchte. Für die vollständige Indexangabe wird man zunächst einmal
+Primzahlliste ausgeben möchte? Für die vollständige Indexangabe wird man zunächst einmal
 die Länge der Liste bestimmen müssen, wenn man diese nicht schon kennt.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -568,7 +605,7 @@ die Länge der Liste bestimmen müssen, wenn man diese nicht schon kennt.</p>
 </div>
 <p>Alternativ kann man aber das Ende der Liste dadurch spezifizieren, dass man den
 entsprechenden Eintrag leer lässt. Das Fehlen des Index ist dabei anhand der Doppelpunkte
-erkenntlich.</p>
+erkennbar.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">primzahlen</span><span class="p">[</span><span class="mi">0</span><span class="p">::</span><span class="mi">3</span><span class="p">])</span>
@@ -581,7 +618,7 @@ erkenntlich.</p>
 </div>
 </div>
 </div>
-<p>Entsprechend könnten man den ersten Index weglassen.</p>
+<p>Entsprechend könnte man den ersten Index weglassen.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">primzahlen</span><span class="p">[::</span><span class="mi">3</span><span class="p">])</span>
@@ -614,7 +651,7 @@ Doppelpunkte wegzulassen.</p>
 </div>
 <p>Alle Listenelemente kann man zwar auch einfach durch die Angabe des Listennamens ausgeben.
 Allerdings werden wir später noch sehen, dass es einen Unterschied macht, ob man nur den
-Listennamen verwendet oder ein <em>slice</em> <code class="docutils literal notranslate"><span class="pre">[:]</span></code>.</p>
+Listennamen verwendet oder ein Slice <code class="docutils literal notranslate"><span class="pre">[:]</span></code>.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="n">primzahlen</span><span class="p">)</span>
@@ -627,7 +664,7 @@ Listennamen verwendet oder ein <em>slice</em> <code class="docutils literal notr
 </div>
 </div>
 </div>
-<p>Insbesondere wenn die Indizes in einem <em>slice</em> durch Programmcode erzeugt werden, kann es
+<p>Insbesondere wenn die Indizes in einem Slice durch Programmcode erzeugt werden, kann es
 passieren, dass ein Index irrtümlich außerhalb des erlaubten Bereichs liegt. In einer solchen
 Situation können verschiedene Dinge passieren. Manche Programmiersprachen berechnen, zumindest
 unter bestimmten Bedingungen, einfach den entsprechenden Ort im Speicher und verwenden die dort
@@ -658,7 +695,7 @@ Exception.</p>
 <p>Dagegen sind negative Indizes in einem gewissen Rahmen erlaubt, nämlich von <code class="docutils literal notranslate"><span class="pre">-1</span></code> bis <code class="docutils literal notranslate"><span class="pre">-N</span></code>,
 wobei <code class="docutils literal notranslate"><span class="pre">N</span></code> die Zahl der Listenelemente ist. Die Zuordnung der Listenindizes ist in
 <a class="reference internal" href="#fig-negativeindices"><span class="std std-numref">Abb. 6.2</span></a> dargestellt. Mit negativen Indizes ist es also möglich,
-Listenelemente vom Ende her zu adressieren ohne die Länge der Liste kennen zu müssen.</p>
+Listenelemente vom Ende her zu adressieren, ohne die Länge der Liste kennen zu müssen.</p>
 <figure class="align-default" id="fig-negativeindices">
 <a class="reference internal image-reference" href="_images/listnumbering2.png"><img alt="_images/listnumbering2.png" src="_images/listnumbering2.png" style="width: 50%;" />
 </a>
@@ -708,7 +745,7 @@ Listenelemente vom Ende her zu adressieren ohne die Länge der Liste kennen zu m
 </div>
 </div>
 <p>Bei der Arbeit mit Listen in Python ist zu beachten, dass sich diese nicht immer so
-verhalten, wie man es vielleicht erwarten würde. So erzeugt die Zuweisung einer Liste zu
+verhalten, wie man es vielleicht erwarten würde. So führt die Zuweisung einer Liste zu
 einer anderen Liste nicht zu einer unabhängigen Liste, sondern nur zu einem zweiten Namen,
 unter dem die ursprüngliche Liste angesprochen werden kann. Man spricht hier auch von
 einem <em>Alias</em>.</p>
@@ -730,7 +767,7 @@ einem <em>Alias</em>.</p>
 </div>
 </div>
 <p>Offenbar wurde hier nicht nur die Liste <code class="docutils literal notranslate"><span class="pre">a</span></code> verändert. Tatsächlich zeigen die beiden Namen
-<code class="docutils literal notranslate"><span class="pre">a</span></code> und <code class="docutils literal notranslate"><span class="pre">b</span></code> auf das gleiche Pythonobjekt.</p>
+<code class="docutils literal notranslate"><span class="pre">a</span></code> und <code class="docutils literal notranslate"><span class="pre">b</span></code> auf das gleiche Python-Objekt.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="nb">id</span><span class="p">(</span><span class="n">a</span><span class="p">),</span> <span class="nb">id</span><span class="p">(</span><span class="n">b</span><span class="p">))</span>
@@ -738,7 +775,7 @@ einem <em>Alias</em>.</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>139693623023104 139693623023104
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>133062999712448 133062999712448
 </pre></div>
 </div>
 </div>
@@ -761,7 +798,7 @@ einem <em>Alias</em>.</p>
 </div>
 </div>
 </div>
-<p>Nun handelt es sich bei den beiden Listen in der Tat auch um verschiedene Pythonobjekte.</p>
+<p>Nun handelt es sich bei den beiden Listen in der Tat auch um verschiedene Python-Objekte.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="nb">id</span><span class="p">(</span><span class="n">a</span><span class="p">),</span> <span class="nb">id</span><span class="p">(</span><span class="n">b</span><span class="p">))</span>
@@ -769,7 +806,7 @@ einem <em>Alias</em>.</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>139693623023360 139693623023424
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>133062999710080 133062999709952
 </pre></div>
 </div>
 </div>
@@ -801,7 +838,7 @@ verändern oder zunächst eine Kopie anfertigen.</p>
 Gegensatz zu den homogenen Arrays anderer Programmiersprachen auch unterschiedliche
 Datentypen als Elemente einer Liste zu. Dies wollen wir an einer Liste demonstrieren, die
 eine mathematische Aufgabe in einer Liste spezifiziert, indem das erste Element ein
-Funktionsobjekt enthält während das zweite Element das zugehörige Argument enthält.</p>
+Funktionsobjekt enthält, während das zweite Element das zugehörige Argument enthält.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">math</span><span class="w"> </span><span class="kn">import</span> <span class="n">sin</span><span class="p">,</span> <span class="n">pi</span>
@@ -844,7 +881,7 @@ können, ist dies nicht wirklich der Fall. Zum einen ist es zwar leicht möglich
 Zeilenvektor aus der Matrix zu extrahieren, wie wir an unserem Beispiel gesehen haben.
 Es ist aber nicht möglich, in entsprechender Weise einen Spaltenvektor zu erhalten. Zudem
 sind keine Matrixoperationen wie zum Beispiel eine Matrixmultiplikation für Listen von
-Listen definiert. Stattdessen verwendet man für diese Zwecke die Numpy-Arrays, die wir in
+Listen definiert. Stattdessen verwendet man für diese Zwecke die NumPy-Arrays, die wir in
 <a class="reference internal" href="scipy.html#scipy"><span class="std std-numref">Kapitel 8</span></a> besprechen werden.</p>
 <p>Andererseits können Listen in <code class="docutils literal notranslate"><span class="pre">for</span></code>-Schleifen nützlich sein. So kann man über die
 einzelnen Listenelemente der Matrix <code class="docutils literal notranslate"><span class="pre">a</span></code> iterieren.</p>
@@ -862,11 +899,11 @@ einzelnen Listenelemente der Matrix <code class="docutils literal notranslate"><
 </div>
 </div>
 </div>
-<p>Häufig ist es in solchen Fälle sinnvoll, die einzelnen Listenelemente gleich zu entpacken.</p>
+<p>Häufig ist es in solchen Fällen sinnvoll, die einzelnen Listenelemente gleich zu entpacken.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">x</span><span class="p">,</span> <span class="n">y</span> <span class="ow">in</span> <span class="n">a</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">x</span><span class="si">}</span><span class="s2"> * </span><span class="si">{</span><span class="n">y</span><span class="si">}</span><span class="s2"> = </span><span class="si">{</span><span class="n">x</span><span class="o">*</span><span class="n">y</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">x</span><span class="si">}</span><span class="s2"> * </span><span class="si">{</span><span class="n">y</span><span class="si">}</span><span class="s2"> = </span><span class="si">{</span><span class="n">x</span><span class="o">*</span><span class="n">y</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -878,7 +915,7 @@ einzelnen Listenelemente der Matrix <code class="docutils literal notranslate"><
 </div>
 </div>
 <p>Wie wir bereits gesehen hatten, können wir Listenelemente verändern. Es ist uns allerdings
-nicht möglich, auf die gleiche Weise Listenelemente hinzufügen. Das folgende Beispiel kann
+nicht möglich, auf die gleiche Weise Listenelemente hinzuzufügen. Das folgende Beispiel kann
 nicht funktionieren, da versucht wird, auf ein nicht existierendes Listenelement
 zuzugreifen.</p>
 <div class="cell tag_raises-exception docutils container">
@@ -916,7 +953,7 @@ anzuhängen.</p>
 </div>
 </div>
 </div>
-<p>Zu beachten ist hier, dass die Liste verändert wird ohne dass eine Zuweisung notwendig
+<p>Zu beachten ist hier, dass die Liste verändert wird, ohne dass eine Zuweisung notwendig
 wäre. Würde man das Ergebnis der <code class="xref py py-func docutils literal notranslate"><span class="pre">append()</span></code>-Methode der Variable <code class="docutils literal notranslate"><span class="pre">a</span></code> zuweisen, so
 würde die Liste mit dem Wert <code class="docutils literal notranslate"><span class="pre">None</span></code> überschrieben werden.</p>
 <div class="cell docutils container">
@@ -1019,11 +1056,12 @@ ist es nicht möglich, auf diese Weise ein einzelnes Listenelement hinzuzufügen
 <div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span><span class="gt">---------------------------------------------------------------------------</span>
 <span class="ne">TypeError</span><span class="g g-Whitespace">                                 </span>Traceback (most recent call last)
 <span class="n">Cell</span> <span class="n">In</span><span class="p">[</span><span class="mi">32</span><span class="p">],</span> <span class="n">line</span> <span class="mi">4</span>
+<span class="g g-Whitespace">      </span><span class="mi">1</span> <span class="n">a</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">]</span>
 <span class="g g-Whitespace">      </span><span class="mi">2</span> <span class="n">b</span> <span class="o">=</span> <span class="p">[</span><span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">]</span>
 <span class="g g-Whitespace">      </span><span class="mi">3</span> <span class="nb">print</span><span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="n">b</span><span class="p">)</span>
 <span class="ne">----&gt; </span><span class="mi">4</span> <span class="nb">print</span><span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="mi">4</span><span class="p">)</span>
 
-<span class="ne">TypeError</span>: can only concatenate list (not &quot;int&quot;) to list
+<span class="ne">TypeError</span>: can only concatenate list (not "int") to list
 </pre></div>
 </div>
 </div>
@@ -1077,7 +1115,7 @@ sein, die den Index des Elements angibt, in dem der gesuchte Wert zum ersten Mal
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">meine_liste</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span>
 <span class="n">idx1</span> <span class="o">=</span> <span class="n">meine_liste</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Index: </span><span class="si">{</span><span class="n">idx1</span><span class="si">}</span><span class="s2">  Wert: </span><span class="si">{</span><span class="n">meine_liste</span><span class="p">[</span><span class="n">idx1</span><span class="p">]</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Index: </span><span class="si">{</span><span class="n">idx1</span><span class="si">}</span><span class="s2">  Wert: </span><span class="si">{</span><span class="n">meine_liste</span><span class="p">[</span><span class="n">idx1</span><span class="p">]</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1093,7 +1131,7 @@ bereits gefundenen Listenelement zu beschränken.</p>
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">offset</span> <span class="o">=</span> <span class="n">idx1</span><span class="o">+</span><span class="mi">1</span>
 <span class="n">idx2</span> <span class="o">=</span> <span class="n">meine_liste</span><span class="p">[</span><span class="n">offset</span><span class="p">:]</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Index: </span><span class="si">{</span><span class="n">offset</span><span class="o">+</span><span class="n">idx2</span><span class="si">}</span><span class="s2">  Wert: </span><span class="si">{</span><span class="n">meine_liste</span><span class="p">[</span><span class="n">offset</span><span class="o">+</span><span class="n">idx2</span><span class="p">]</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Index: </span><span class="si">{</span><span class="n">offset</span><span class="o">+</span><span class="n">idx2</span><span class="si">}</span><span class="s2">  Wert: </span><span class="si">{</span><span class="n">meine_liste</span><span class="p">[</span><span class="n">offset</span><span class="o">+</span><span class="n">idx2</span><span class="p">]</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1126,9 +1164,9 @@ bereits gefundenen Listenelement zu beschränken.</p>
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">7</span><span class="p">):</span>
     <span class="k">try</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Erstes Auftreten von </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">meine_liste</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="n">n</span><span class="p">)</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Erstes Auftreten von </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">meine_liste</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="n">n</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
     <span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s2"> wurde nicht gefunden.&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s2"> wurde nicht gefunden."</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1150,9 +1188,9 @@ nicht daran, wo sich dieser Wert befindet, so kann man den <code class="docutils
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">7</span><span class="p">):</span>
     <span class="k">if</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">meine_liste</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s2"> ist vorhanden&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s2"> ist vorhanden"</span><span class="p">)</span>
     <span class="k">else</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s2"> ist nicht vorhanden&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s2"> ist nicht vorhanden"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1183,8 +1221,8 @@ sortieren kann. Auch dies geschieht <em>in place</em>, es wird also keine neue L
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[32, 13, 4, 66, 5, 20, 99, 51, 82, 6, 86, 27, 68, 14, 38, 15, 60, 4, 63, 29]
-[4, 4, 5, 6, 13, 14, 15, 20, 27, 29, 32, 38, 51, 60, 63, 66, 68, 82, 86, 99]
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[87, 83, 62, 86, 95, 12, 17, 49, 2, 6, 35, 12, 17, 28, 59, 35, 26, 80, 35, 74]
+[2, 6, 12, 12, 17, 17, 26, 28, 35, 35, 35, 49, 59, 62, 74, 80, 83, 86, 87, 95]
 </pre></div>
 </div>
 </div>
@@ -1202,8 +1240,8 @@ bewerkstelligen.</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[35, 32, 58, 81, 71, 36, 66, 60, 51, 92, 19, 81, 96, 75, 63, 29, 18, 4, 9, 61]
-[60, 81, 71, 51, 81, 61, 32, 92, 63, 4, 35, 75, 36, 66, 96, 58, 18, 19, 29, 9]
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[25, 7, 92, 73, 55, 16, 24, 79, 20, 81, 86, 55, 79, 56, 63, 48, 24, 67, 3, 32]
+[20, 81, 92, 32, 73, 63, 3, 24, 24, 25, 55, 55, 16, 86, 56, 7, 67, 48, 79, 79]
 </pre></div>
 </div>
 </div>
@@ -1211,10 +1249,10 @@ bewerkstelligen.</p>
 </section>
 <section id="tupel">
 <span id="id2"></span><h2><span class="section-number">6.2. </span>Tupel<a class="headerlink" href="#tupel" title="Link to this heading">#</a></h2>
-<p>Tupel sind Listen insofern ähnlich als sie als Elemente Objekte beliebigen Typs enthalten
+<p>Tupel sind Listen insofern ähnlich, als sie als Elemente Objekte beliebigen Typs enthalten
 können.  Andererseits sind sie nicht veränderlich. Man sagt auch, dass Listen veränderlich
 (<em>mutable</em>) seien, während Tupel unveränderlich (<em>immutable</em>) sind. Dies bedeutet, dass
-man auf Elemente von Tupeln mit <em>slices</em> wie bei Listen zugreifen kann. Es ist jedoch
+man auf Elemente von Tupeln mit Slices wie bei Listen zugreifen kann. Es ist jedoch
 nicht möglich, diese Elemente zu verändern, und es existiert beispielsweise auch keine
 <code class="xref py py-func docutils literal notranslate"><span class="pre">append()</span></code>-Methode, mit der man Elemente an ein Tupel anhängen könnte. Man kann zwar
 Tupel mit Hilfe des Additionsoperators aneinanderhängen, was von der Funktionalität an die
@@ -1223,20 +1261,20 @@ Tupel mit Hilfe des Additionsoperators aneinanderhängen, was von der Funktional
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">mytuple1</span> <span class="o">=</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
 <span class="n">mytuple2</span> <span class="o">=</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="nb">id</span><span class="p">(</span><span class="n">mytuple1</span><span class="p">)</span><span class="w"> </span><span class="si">= }</span><span class="s1">&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="nb">id</span><span class="p">(</span><span class="n">mytuple2</span><span class="p">)</span><span class="w"> </span><span class="si">= }</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="nb">id</span><span class="p">(</span><span class="n">mytuple1</span><span class="p">)</span><span class="w"> </span><span class="si">= }</span><span class="s1">'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="nb">id</span><span class="p">(</span><span class="n">mytuple2</span><span class="p">)</span><span class="w"> </span><span class="si">= }</span><span class="s1">'</span><span class="p">)</span>
 
 <span class="n">mytuple1</span> <span class="o">=</span> <span class="n">mytuple1</span> <span class="o">+</span> <span class="n">mytuple2</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">mytuple1</span><span class="w"> </span><span class="si">= }</span><span class="s1">&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="nb">id</span><span class="p">(</span><span class="n">mytuple1</span><span class="p">)</span><span class="w"> </span><span class="si">= }</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">mytuple1</span><span class="w"> </span><span class="si">= }</span><span class="s1">'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="nb">id</span><span class="p">(</span><span class="n">mytuple1</span><span class="p">)</span><span class="w"> </span><span class="si">= }</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>id(mytuple1) = 139693622925632
-id(mytuple2) = 139693623006208
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>id(mytuple1) = 133063254369920
+id(mytuple2) = 133062999654464
 mytuple1 = (1, 2, 3, 4)
-id(mytuple1) = 139693623395488
+id(mytuple1) = 133063000127056
 </pre></div>
 </div>
 </div>
@@ -1261,7 +1299,7 @@ werden wir später noch sehen, dass Tupel, im Gegensatz zu Listen, auch als Schl
 <em>dictionaries</em> Verwendung finden können. Es gibt also gute Gründe, warum es neben den veränderlichen
 Listen auch noch die unveränderlichen Tupel gibt.</p>
 <p>Während Listen durch eckige Klammern eingeschlossen werden, verwendet man für Tupel runde Klammern. Dies
-ändert jedoch nichts daran, dass bei der Indizierung mit <em>slices</em> eckige Klammern zu verwenden sind.</p>
+ändert jedoch nichts daran, dass bei der Indizierung mit Slices eckige Klammern zu verwenden sind.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">primzahlen</span> <span class="o">=</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">11</span><span class="p">,</span> <span class="mi">13</span><span class="p">,</span> <span class="mi">17</span><span class="p">,</span> <span class="mi">19</span><span class="p">,</span> <span class="mi">23</span><span class="p">,</span> <span class="mi">29</span><span class="p">,</span> <span class="mi">31</span><span class="p">)</span>
@@ -1279,7 +1317,7 @@ Listen auch noch die unveränderlichen Tupel gibt.</p>
 </div>
 </div>
 </div>
-<p>Wie schon erwähnt ist es nicht möglich, Einträge in Tupeln zu verändern.</p>
+<p>Wie schon erwähnt, ist es nicht möglich, Einträge in Tupeln zu verändern.</p>
 <div class="cell tag_raises-exception docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">mein_tupel</span> <span class="o">=</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">17</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
@@ -1294,13 +1332,13 @@ Listen auch noch die unveränderlichen Tupel gibt.</p>
 <span class="g g-Whitespace">      </span><span class="mi">1</span> <span class="n">mein_tupel</span> <span class="o">=</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">17</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
 <span class="ne">----&gt; </span><span class="mi">2</span> <span class="n">mein_tupel</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="mi">2</span>
 
-<span class="ne">TypeError</span>: &#39;tuple&#39; object does not support item assignment
+<span class="ne">TypeError</span>: 'tuple' object does not support item assignment
 </pre></div>
 </div>
 </div>
 </div>
 <p>Möchte man ein Tupel mit nur einem einzigen Element erzeugen, so muss nach dem ersten Element ein
-Komma angegeben werden obwohl kein zweites Element folgt. Dies ist erforderlich, da sonst das Objekt
+Komma angegeben werden, obwohl kein zweites Element folgt. Dies ist erforderlich, da sonst das Objekt
 den Datentyp des eingeklammerten Elements besitzen würde.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -1312,13 +1350,13 @@ den Datentyp des eingeklammerten Elements besitzen würde.</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;int&#39;&gt;
-&lt;class &#39;tuple&#39;&gt;
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class 'int'&gt;
+&lt;class 'tuple'&gt;
 </pre></div>
 </div>
 </div>
 </div>
-<p>Im ersten Fall erhält man also einen Integer und nur im zweiten Fall ein Tupel.</p>
+<p>Im ersten Fall erhält man also eine Integer und nur im zweiten Fall ein Tupel.</p>
 <p>In <a class="reference internal" href="datentypen.html#variablen"><span class="std std-numref">Kapitel 3.5</span></a> und <a class="reference internal" href="funktionen.html#fdef"><span class="std std-numref">Kapitel 5.1</span></a> hatten wir Situationen kennengelernt, in denen
 Tupel verwendet werden ohne dass dies durch eine Klammerung explizit ersichtlich ist. Das
 folgende Beispiel, das einige Elemente der Fibonacci-Reihe berechnet, enthält in der Funktion
@@ -1333,7 +1371,7 @@ folgende Beispiel, das einige Elemente der Fibonacci-Reihe berechnet, enthält i
 <span class="n">n2</span> <span class="o">=</span> <span class="mi">1</span>
 <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">15</span><span class="p">):</span>
     <span class="n">n1</span><span class="p">,</span> <span class="n">n2</span> <span class="o">=</span> <span class="n">fibonacci_step</span><span class="p">(</span><span class="n">n1</span><span class="p">,</span> <span class="n">n2</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="n">n2</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s1">&#39; &#39;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">n2</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s1">' '</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1346,7 +1384,7 @@ folgende Beispiel, das einige Elemente der Fibonacci-Reihe berechnet, enthält i
 <p>In der ersten Zeile des Funktionskörpers wird ein Tupel einem anderen Tupel zugewiesen, wobei
 die einzelnen Werte gleich entpackt werden. In <a class="reference internal" href="datentypen.html#variablen"><span class="std std-numref">Kapitel 3.5</span></a> hatten wir eine entsprechende
 Konstruktion verwendet, um die Werte zweier Variablen zu vertauschen. Die Rückgabe der beiden
-Funktionsresultate geschieht letztlich auch mit Hilfe eines Tupels ohne dass eine Klammerung
+Funktionsresultate geschieht letztlich auch mit Hilfe eines Tupels, ohne dass eine Klammerung
 erforderlich wäre.</p>
 <p>Die Funktionalitäten, die wir von Listen her kennen und die nicht zu einer Modifikation der
 Liste führen, existieren auch für Tupel. So können wir beispielsweise die Länge eines Tupels
@@ -1369,9 +1407,9 @@ wie von Listen her gewohnt bestimmen.</p>
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">10</span><span class="p">):</span>
     <span class="k">if</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">primzahlen</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ist eine Primzahl.&#39;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ist eine Primzahl.'</span><span class="p">)</span>
     <span class="k">else</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ist keine Primzahl.&#39;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ist keine Primzahl.'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1396,7 +1434,7 @@ wir die einzelnen Tupel gleich entpacken können.</p>
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">math</span><span class="w"> </span><span class="kn">import</span> <span class="n">hypot</span>
 
 <span class="k">for</span> <span class="n">x</span><span class="p">,</span> <span class="n">y</span> <span class="ow">in</span> <span class="p">((</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="mi">4</span><span class="p">),</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">0</span><span class="p">)):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Abstand des Punktes (</span><span class="si">{</span><span class="n">x</span><span class="si">}</span><span class="s1">, </span><span class="si">{</span><span class="n">y</span><span class="si">}</span><span class="s1">) vom Ursprung: </span><span class="si">{</span><span class="n">hypot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">y</span><span class="p">)</span><span class="si">:</span><span class="s1">6.3f</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Abstand des Punktes (</span><span class="si">{</span><span class="n">x</span><span class="si">}</span><span class="s1">, </span><span class="si">{</span><span class="n">y</span><span class="si">}</span><span class="s1">) vom Ursprung: </span><span class="si">{</span><span class="n">hypot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">y</span><span class="p">)</span><span class="si">:</span><span class="s1">6.3f</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1426,14 +1464,14 @@ In Python gibt es dagegen nur Zeichenketten. Diese bestehen aus einem oder mehre
 Unicodezeichen und sind wie die Tupel, die wir gerade kennengelernt haben, <em>immutable</em>,
 also unveränderlich.</p>
 <p>Zeichenketten werden in Python wahlweise von Hochkommas (<code class="docutils literal notranslate"><span class="pre">'</span></code>) oder Anführungszeichen (<code class="docutils literal notranslate"><span class="pre">&quot;</span></code>,
-aber keine typographischen Anführungszeichen wie “”„‟), wobei am Anfang und am Ende das
+aber keine typografischen Anführungszeichen wie “”„‟) begrenzt, wobei am Anfang und am Ende das
 gleiche Zeichen verwendet werden muss. Während Python die Art der Begrenzer egal ist, kann
 diese Wahl beim Programmieren praktisch sein, wenn das andere Zeichen im Text selbst
 vorkommt.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s1</span> <span class="o">=</span> <span class="s1">&#39;Hallo&#39;</span>
-<span class="n">s2</span> <span class="o">=</span> <span class="s2">&quot;Hallo&quot;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s1</span> <span class="o">=</span> <span class="s1">'Hallo'</span>
+<span class="n">s2</span> <span class="o">=</span> <span class="s2">"Hallo"</span>
 <span class="n">s1</span> <span class="o">==</span> <span class="n">s2</span>
 </pre></div>
 </div>
@@ -1449,13 +1487,13 @@ vorgestellten Backslash (<code class="docutils literal notranslate"><span class=
 werden.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="s1">&#39;&quot;God said, </span><span class="se">\&#39;</span><span class="s1">Let Newton be!</span><span class="se">\&#39;</span><span class="s1"> and all was light&quot; (Alexander Pope)&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="s1">'"God said, </span><span class="se">\'</span><span class="s1">Let Newton be!</span><span class="se">\'</span><span class="s1"> and all was light" (Alexander Pope)'</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">s</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&quot;God said, &#39;Let Newton be!&#39; and all was light&quot; (Alexander Pope)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>"God said, 'Let Newton be!' and all was light" (Alexander Pope)
 </pre></div>
 </div>
 </div>
@@ -1465,7 +1503,7 @@ besondere Bedeutung als Steuerzeichen zu geben. Verwendet man <code class="docut
 Ausgabe einen Zeilenumbruch erzeugen.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="s2">&quot;Eine Zeile</span><span class="se">\n</span><span class="s2">und noch eine Zeile&quot;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="s2">"Eine Zeile</span><span class="se">\n</span><span class="s2">und noch eine Zeile"</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">s</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -1479,32 +1517,32 @@ und noch eine Zeile
 </div>
 <p>Einige weitere Steuerzeichen findet man in <a class="reference internal" href="unicode.html#table-steuerzeichen"><span class="std std-numref">Tab. 12.1</span></a>.</p>
 <p>Soll der Backslash nicht dazu dienen, ein Steuerzeichen anzudeuten, muss man seine
-Spezialfunktion entweder mit einem weiteren Backshlash außer Kraft setzen oder die
+Spezialfunktion entweder mit einem weiteren Backslash außer Kraft setzen oder die
 Zeichenkette durch Voranstellen des Zeichens <code class="docutils literal notranslate"><span class="pre">r</span></code> als <em>raw string</em> kennzeichnen.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s1</span> <span class="o">=</span> <span class="s2">&quot;Eine Zeile</span><span class="se">\\</span><span class="s2">nund noch eine Zeile&quot;</span>
-<span class="n">s2</span> <span class="o">=</span> <span class="sa">r</span><span class="s2">&quot;Eine Zeile\nund noch eine Zeile&quot;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s1</span> <span class="o">=</span> <span class="s2">"Eine Zeile</span><span class="se">\\</span><span class="s2">nund noch eine Zeile"</span>
+<span class="n">s2</span> <span class="o">=</span> <span class="sa">r</span><span class="s2">"Eine Zeile\nund noch eine Zeile"</span>
 <span class="n">s1</span><span class="p">,</span> <span class="n">s2</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(&#39;Eine Zeile\\nund noch eine Zeile&#39;, &#39;Eine Zeile\\nund noch eine Zeile&#39;)
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>('Eine Zeile\\nund noch eine Zeile', 'Eine Zeile\\nund noch eine Zeile')
 </pre></div>
 </div>
 </div>
 </div>
 <p>Aus der Ausgabe kann man entnehmen, dass beide Varianten für Python vollkommen äquivalent
 sind.</p>
-<p>Wir wir in <a class="reference internal" href="funktionen.html#dokumentation"><span class="std std-numref">Kapitel 5.2</span></a> gesehen haben, ist es in Python auch möglich,
+<p>Wie wir in <a class="reference internal" href="funktionen.html#dokumentation"><span class="std std-numref">Kapitel 5.2</span></a> gesehen haben, ist es in Python auch möglich,
 mehrzeilige Zeichenketten direkt als solche zu definieren. Dazu muss man am Anfang und
-am Ende der Zeichenkette statt nur einem Begrenzer, also <code class="docutils literal notranslate"><span class="pre">'</span></code> oder <code class="docutils literal notranslate"><span class="pre">&quot;</span></code>, jeweils drei
+am Ende der Zeichenkette statt nur eines Begrenzers, also <code class="docutils literal notranslate"><span class="pre">'</span></code> oder <code class="docutils literal notranslate"><span class="pre">&quot;</span></code>, jeweils drei
 dieser Begrenzer setzen.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="s1">&#39;&#39;&#39;Eine Zeile</span>
-<span class="s1">und noch eine Zeile&#39;&#39;&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="s1">'''Eine Zeile</span>
+<span class="s1">und noch eine Zeile'''</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">s</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -1522,9 +1560,9 @@ automatisch zu einer Zeichenkette zusammenfügt, so dass man das nicht selbst ex
 muss.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="p">(</span><span class="s1">&#39;Dies ist eine etwas längere Zeile, &#39;</span>
-     <span class="s1">&#39;die noch weiter geht &#39;</span>
-     <span class="s1">&#39;und noch weiter und noch weiter ...&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'Dies ist eine etwas längere Zeile, '</span>
+     <span class="s1">'die noch weiter geht '</span>
+     <span class="s1">'und noch weiter und noch weiter ...'</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">s</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -1540,8 +1578,8 @@ lassen, so kann man mit dem Steuerzeichen <code class="docutils literal notransl
 angeben oder mit dem Steuerzeichen <code class="docutils literal notranslate"><span class="pre">\N</span></code> die entsprechende Unicode-Beschreibung.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\u263a</span><span class="s1"> </span><span class="se">\N{WHITE SMILING FACE}</span><span class="s1">&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\u210f</span><span class="s1"> </span><span class="se">\N{PLANCK CONSTANT OVER TWO PI}</span><span class="s1">&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\u263a</span><span class="s1"> </span><span class="se">\N{WHITE SMILING FACE}</span><span class="s1">'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'</span><span class="se">\u210f</span><span class="s1"> </span><span class="se">\N{PLANCK CONSTANT OVER TWO PI}</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1554,9 +1592,9 @@ angeben oder mit dem Steuerzeichen <code class="docutils literal notranslate"><s
 </div>
 <div class="admonition-weiterfuhrender-hinweis admonition">
 <p class="admonition-title">Weiterführender Hinweis</p>
-<p>Zur Darstellung einer Zeichenkette verwendet Python standardmäßig die UTF8-Kodierung,
-was in vielen Fällen die richtige Wahl sein wird. Benötigt man eine andere Kodierung,
-so muss je nach Anwendungfall die Kodierung spezifiziert werden oder die
+<p>Zur Darstellung einer Zeichenkette verwendet Python standardmäßig die UTF-8-Codierung,
+was in vielen Fällen die richtige Wahl sein wird. Benötigt man eine andere Codierung,
+so muss je nach Anwendungsfall die Codierung spezifiziert werden oder die
 Unicode-Zeichenkette unter Angabe des <code class="docutils literal notranslate"><span class="pre">encoding</span></code>-Arguments in die entsprechende
 Byte-Darstellung umgewandelt werden.</p>
 </div>
@@ -1566,17 +1604,17 @@ bei Tupeln schon gesehen hatten. Allerdings wird dabei immer eine neue Zeichenke
 erzeugt, und dieses Vorgehen ist nicht sonderlich effizient.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s1</span> <span class="o">=</span> <span class="s1">&#39;Dies ist ein &#39;</span>
-<span class="n">s2</span> <span class="o">=</span> <span class="s1">&#39;Test&#39;</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="nb">id</span><span class="p">(</span><span class="n">s1</span><span class="p">)</span><span class="w"> </span><span class="si">= }</span><span class="s1"> | </span><span class="si">{</span><span class="nb">id</span><span class="p">(</span><span class="n">s2</span><span class="p">)</span><span class="w"> </span><span class="si">= }</span><span class="s1">&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s1</span> <span class="o">=</span> <span class="s1">'Dies ist ein '</span>
+<span class="n">s2</span> <span class="o">=</span> <span class="s1">'Test'</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="nb">id</span><span class="p">(</span><span class="n">s1</span><span class="p">)</span><span class="w"> </span><span class="si">= }</span><span class="s1"> | </span><span class="si">{</span><span class="nb">id</span><span class="p">(</span><span class="n">s2</span><span class="p">)</span><span class="w"> </span><span class="si">= }</span><span class="s1">'</span><span class="p">)</span>
 <span class="n">s1</span> <span class="o">=</span> <span class="n">s1</span> <span class="o">+</span> <span class="n">s2</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="nb">id</span><span class="p">(</span><span class="n">s1</span><span class="p">)</span><span class="w"> </span><span class="si">= }</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="nb">id</span><span class="p">(</span><span class="n">s1</span><span class="p">)</span><span class="w"> </span><span class="si">= }</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>id(s1) = 139693621559536 | id(s2) = 139693745917360
-id(s1) = 139693621561136
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>id(s1) = 133063000159600 | id(s2) = 133063255213280
+id(s1) = 133063000160048
 </pre></div>
 </div>
 </div>
@@ -1585,15 +1623,15 @@ id(s1) = 139693621561136
 Liste zu sammeln, und sie anschließend mit der <code class="xref py py-func docutils literal notranslate"><span class="pre">join()</span></code>-Methode zusammenzufügen.
 Dabei handelt es sich um die Methode einer Zeichenkette, die zwischen die in der Liste
 aufgeführten Zeichenketten gesetzt wird. Es kann sich dabei um eine leere Zeichenkette
-handeln, wenn man die einzelnen Zeichenketten nahtlos aneinander fügen möchte. Im
+handeln, wenn man die einzelnen Zeichenketten nahtlos aneinanderfügen möchte. Im
 folgenden Beispiel ist dagegen eine Zeichenkette sinnvoll, die aus einem Leerzeichen
 besteht, aber im Prinzip könnte die Zeichenkette auch mehrere Zeichen umfassen.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">stringlist</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;Einführung&#39;</span><span class="p">,</span> <span class="s1">&#39;in&#39;</span><span class="p">,</span> <span class="s1">&#39;Prinzipien&#39;</span><span class="p">,</span> <span class="s1">&#39;der&#39;</span><span class="p">,</span> <span class="s1">&#39;Programmierung&#39;</span><span class="p">]</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;&#39;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">stringlist</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39; &#39;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">stringlist</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;--&#39;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">stringlist</span><span class="p">))</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">stringlist</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Einführung'</span><span class="p">,</span> <span class="s1">'in'</span><span class="p">,</span> <span class="s1">'Prinzipien'</span><span class="p">,</span> <span class="s1">'der'</span><span class="p">,</span> <span class="s1">'Programmierung'</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">''</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">stringlist</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">' '</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">stringlist</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'--'</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">stringlist</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -1606,12 +1644,12 @@ Einführung--in--Prinzipien--der--Programmierung
 </div>
 </div>
 <p>Neben dem Additionsoperator ist auch der Multiplikationsoperator zwischen einer
-Zeichenkette und einem Integer definiert ähnlich wie wir das bereits bei Listen
-gesehen hatten. Die ist beispielsweise praktisch, wenn man in einer Ausgabe
+Zeichenkette und einer Integer definiert, ähnlich wie wir das bereits bei Listen
+gesehen hatten. Dies ist beispielsweise praktisch, wenn man in einer Ausgabe
 einen Trennstrich einer bestimmten Länge setzen möchte.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">'-'</span><span class="o">*</span><span class="mi">40</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1622,23 +1660,23 @@ einen Trennstrich einer bestimmten Länge setzen möchte.</p>
 </div>
 </div>
 <p>Für Zeichenketten gibt es die gleichen Möglichkeiten des <em>slicing</em>, die wir auch von den
-Tupeln her kennen. Eine Veränderung einzelner oder mehrere Zeichen analog zu den Listen
+Tupeln her kennen. Eine Veränderung einzelner oder mehrerer Zeichen analog zu den Listen
 ist dagegen nicht möglich.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="s1">&#39;Einführung in Prinzipien der Programmierung&#39;</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">s</span><span class="p">[</span><span class="mi">14</span><span class="p">:</span><span class="mi">24</span><span class="p">]</span><span class="w"> </span><span class="si">= }</span><span class="s1">&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">s</span><span class="p">[</span><span class="o">-</span><span class="mi">14</span><span class="p">:]</span><span class="w"> </span><span class="si">= }</span><span class="s1">&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">s</span><span class="p">[</span><span class="mi">1</span><span class="p">::</span><span class="mi">2</span><span class="p">]</span><span class="w"> </span><span class="si">= }</span><span class="s1">&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">s</span><span class="p">[::</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="si">= }</span><span class="s1">&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="s1">'Einführung in Prinzipien der Programmierung'</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">s</span><span class="p">[</span><span class="mi">14</span><span class="p">:</span><span class="mi">24</span><span class="p">]</span><span class="w"> </span><span class="si">= }</span><span class="s1">'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">s</span><span class="p">[</span><span class="o">-</span><span class="mi">14</span><span class="p">:]</span><span class="w"> </span><span class="si">= }</span><span class="s1">'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">s</span><span class="p">[</span><span class="mi">1</span><span class="p">::</span><span class="mi">2</span><span class="p">]</span><span class="w"> </span><span class="si">= }</span><span class="s1">'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">s</span><span class="p">[::</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="si">= }</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>s[14:24] = &#39;Prinzipien&#39;
-s[-14:] = &#39;Programmierung&#39;
-s[1::2] = &#39;ifhugi rniindrPormirn&#39;
-s[::-1] = &#39;gnureimmargorP red neipiznirP ni gnurhüfniE&#39;
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>s[14:24] = 'Prinzipien'
+s[-14:] = 'Programmierung'
+s[1::2] = 'ifhugi rniindrPormirn'
+s[::-1] = 'gnureimmargorP red neipiznirP ni gnurhüfniE'
 </pre></div>
 </div>
 </div>
@@ -1649,10 +1687,10 @@ erhält man einen <code class="docutils literal notranslate"><span class="pre">V
 wie wir in <a class="reference internal" href="kontrollstrukturen.html#exceptions"><span class="std std-numref">Kapitel 4.4</span></a> gesehen hatten.</p>
 <div class="cell tag_raises-exception docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="s1">&#39;Einführung in Prinzipien der Programmierung&#39;</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;in&#39;</span> <span class="ow">in</span> <span class="n">s</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="s1">&#39;in&#39;</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="s1">&#39;x&#39;</span><span class="p">))</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="s1">'Einführung in Prinzipien der Programmierung'</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'in'</span> <span class="ow">in</span> <span class="n">s</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="s1">'in'</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="s1">'x'</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -1664,9 +1702,10 @@ wie wir in <a class="reference internal" href="kontrollstrukturen.html#exception
 <div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span><span class="gt">---------------------------------------------------------------------------</span>
 <span class="ne">ValueError</span><span class="g g-Whitespace">                                </span>Traceback (most recent call last)
 <span class="n">Cell</span> <span class="n">In</span><span class="p">[</span><span class="mi">62</span><span class="p">],</span> <span class="n">line</span> <span class="mi">4</span>
-<span class="g g-Whitespace">      </span><span class="mi">2</span> <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;in&#39;</span> <span class="ow">in</span> <span class="n">s</span><span class="p">)</span>
-<span class="g g-Whitespace">      </span><span class="mi">3</span> <span class="nb">print</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="s1">&#39;in&#39;</span><span class="p">))</span>
-<span class="ne">----&gt; </span><span class="mi">4</span> <span class="nb">print</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="s1">&#39;x&#39;</span><span class="p">))</span>
+<span class="g g-Whitespace">      </span><span class="mi">1</span> <span class="n">s</span> <span class="o">=</span> <span class="s1">'Einführung in Prinzipien der Programmierung'</span>
+<span class="g g-Whitespace">      </span><span class="mi">2</span> <span class="nb">print</span><span class="p">(</span><span class="s1">'in'</span> <span class="ow">in</span> <span class="n">s</span><span class="p">)</span>
+<span class="g g-Whitespace">      </span><span class="mi">3</span> <span class="nb">print</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="s1">'in'</span><span class="p">))</span>
+<span class="ne">----&gt; </span><span class="mi">4</span> <span class="nb">print</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="s1">'x'</span><span class="p">))</span>
 
 <span class="ne">ValueError</span>: substring not found
 </pre></div>
@@ -1677,7 +1716,7 @@ wie wir in <a class="reference internal" href="kontrollstrukturen.html#exception
 erhält dann nacheinander die einzelnen Zeichen der Zeichenkette.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="s1">&#39;ABC&#39;</span><span class="p">:</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="s1">'ABC'</span><span class="p">:</span>
     <span class="nb">print</span><span class="p">(</span><span class="n">c</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -1695,16 +1734,16 @@ wir hier nur eine kleine Auswahl ansprechen wollen. Einen vollständigen Überbl
 Dokumentation unter dem Stichwort
 <a class="reference external" href="https://docs.python.org/3/library/stdtypes.html#string-methods">String Methods</a>.</p>
 <p>Häufig steht man vor der Aufgabe, überschüssige Leerzeichen um eine Zeichenkette herum oder
-einen Zeilenumbruch am Ende einer Zeichenkette zu entfernen. Die geht mit den Methoden <code class="xref py py-func docutils literal notranslate"><span class="pre">strip()</span></code>
+einen Zeilenumbruch am Ende einer Zeichenkette zu entfernen. Dies geht mit den Methoden <code class="xref py py-func docutils literal notranslate"><span class="pre">strip()</span></code>
 für beide Seiten, <code class="xref py py-func docutils literal notranslate"><span class="pre">lstrip()</span></code> für die linke und <code class="xref py py-func docutils literal notranslate"><span class="pre">rstrip()</span></code> für die rechte Seite der
 Zeichenkette. Ohne Argumente werden dabei Leerzeichen entfernt. Alternativ kann man eine Zeichenkette
 angeben, die die zu entfernenden Zeichen enthält.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="s1">&#39;   Hallo &#39;</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;|</span><span class="si">{</span><span class="n">s</span><span class="o">.</span><span class="n">lstrip</span><span class="p">()</span><span class="si">}</span><span class="s1">|&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;|</span><span class="si">{</span><span class="n">s</span><span class="o">.</span><span class="n">rstrip</span><span class="p">()</span><span class="si">}</span><span class="s1">|&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;|</span><span class="si">{</span><span class="n">s</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span><span class="si">}</span><span class="s1">|&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="s1">'   Hallo '</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'|</span><span class="si">{</span><span class="n">s</span><span class="o">.</span><span class="n">lstrip</span><span class="p">()</span><span class="si">}</span><span class="s1">|'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'|</span><span class="si">{</span><span class="n">s</span><span class="o">.</span><span class="n">rstrip</span><span class="p">()</span><span class="si">}</span><span class="s1">|'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'|</span><span class="si">{</span><span class="n">s</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span><span class="si">}</span><span class="s1">|'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1718,11 +1757,11 @@ angeben, die die zu entfernenden Zeichen enthält.</p>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="s1">&#39;Hallo</span><span class="se">\n</span><span class="s1">&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="s1">'Hallo</span><span class="se">\n</span><span class="s1">'</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">s</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="o">*</span><span class="mi">10</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">rstrip</span><span class="p">(</span><span class="s1">&#39;</span><span class="se">\n</span><span class="s1">&#39;</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="o">*</span><span class="mi">10</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'-'</span><span class="o">*</span><span class="mi">10</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">rstrip</span><span class="p">(</span><span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'-'</span><span class="o">*</span><span class="mi">10</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1742,7 +1781,7 @@ der Ausgabe.</p>
 Kleinschreibung zu sein. Dann helfen die Methoden <code class="xref py py-func docutils literal notranslate"><span class="pre">upper()</span></code> und <code class="xref py py-func docutils literal notranslate"><span class="pre">lower()</span></code> weiter.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="s1">&#39;Hallo&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="s1">'Hallo'</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">s</span><span class="o">.</span><span class="n">upper</span><span class="p">(),</span> <span class="n">s</span><span class="o">.</span><span class="n">lower</span><span class="p">())</span>
 </pre></div>
 </div>
@@ -1754,7 +1793,7 @@ Kleinschreibung zu sein. Dann helfen die Methoden <code class="xref py py-func d
 </div>
 </div>
 <p>Das abschließende Beispiel demonstriert, wie man einen Bruch formatiert darstellen kann. Die perfekte
-Ausrichtung funktioniert natürlich nur, wenn beide Zahlen eine gerade oder eine beide eine
+Ausrichtung funktioniert natürlich nur, wenn beide Zahlen eine gerade oder beide eine
 ungerade Anzahl von Stellen haben.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -1764,7 +1803,7 @@ ungerade Anzahl von Stellen haben.</p>
 <span class="n">s_nenner</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">nenner</span><span class="p">)</span>
 <span class="n">maxlaenge</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">s_zaehler</span><span class="p">),</span> <span class="nb">len</span><span class="p">(</span><span class="n">s_nenner</span><span class="p">))</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">s_zaehler</span><span class="o">.</span><span class="n">center</span><span class="p">(</span><span class="n">maxlaenge</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="o">*</span><span class="n">maxlaenge</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'-'</span><span class="o">*</span><span class="n">maxlaenge</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">s_nenner</span><span class="o">.</span><span class="n">center</span><span class="p">(</span><span class="n">maxlaenge</span><span class="p">))</span>
 </pre></div>
 </div>
@@ -1780,7 +1819,7 @@ ungerade Anzahl von Stellen haben.</p>
 </section>
 <section id="dictionaries">
 <span id="id3"></span><h2><span class="section-number">6.4. </span>Dictionaries<a class="headerlink" href="#dictionaries" title="Link to this heading">#</a></h2>
-<p>Den letzten zusammengesetzten Datentyp, den wir in diesem Kapitel besprechen
+<p>Der letzte zusammengesetzte Datentyp, den wir in diesem Kapitel besprechen
 wollen, sind Dictionaries oder auch <em>hash tables</em>, die Schlüsseln (<em>key</em>) Werte
 (<em>value</em>) zuordnen. Man kann sich diese Objekte wie Telefonbücher oder Wörterbücher
 vorstellen, in denen man unter geordneten Schlüsseln schnell den richtigen Eintrag
@@ -1789,8 +1828,8 @@ finden kann und dort die gesuchte Information nachschlagen kann.</p>
 Konkret wollen wir Informationen über die Atommasse einiger Elemente zusammenstellen.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">atommasse</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;H&#39;</span><span class="p">:</span> <span class="mf">1.008</span><span class="p">,</span> <span class="s1">&#39;He&#39;</span><span class="p">:</span> <span class="mf">4.002602</span><span class="p">,</span> <span class="s1">&#39;Li&#39;</span><span class="p">:</span> <span class="mf">6.94</span><span class="p">,</span> <span class="s1">&#39;Be&#39;</span><span class="p">:</span> <span class="mf">9.0121831</span><span class="p">}</span>
-<span class="n">atommasse</span><span class="p">[</span><span class="s1">&#39;Li&#39;</span><span class="p">]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">atommasse</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'H'</span><span class="p">:</span> <span class="mf">1.008</span><span class="p">,</span> <span class="s1">'He'</span><span class="p">:</span> <span class="mf">4.002602</span><span class="p">,</span> <span class="s1">'Li'</span><span class="p">:</span> <span class="mf">6.94</span><span class="p">,</span> <span class="s1">'Be'</span><span class="p">:</span> <span class="mf">9.0121831</span><span class="p">}</span>
+<span class="n">atommasse</span><span class="p">[</span><span class="s1">'Li'</span><span class="p">]</span>
 </pre></div>
 </div>
 </div>
@@ -1811,26 +1850,26 @@ Doppelpunkt getrennt sind.</p>
 <p>Welche Objekte sind nun als Schlüssel und Wert zugelassen? Für Schlüssel muss
 sich ein sogenannter Hashwert berechnen lassen, also eine ganze Zahl, die den
 Schlüssel charakterisiert. Da sich ein Hashwert nur für unveränderliche Objekte
-wie numerische Datentypen, Tupel oder Zeichenketten definieren lassen, sind Listen
-und Dictionaries selbst nicht für Schlüssel zulässig. An dieser Stellen erkennen wir
+wie numerische Datentypen, Tupel oder Zeichenketten definieren lässt, sind Listen
+und Dictionaries selbst nicht für Schlüssel zulässig. An dieser Stelle erkennen wir
 einen Vorteil, den Tupel gegenüber Listen bieten. Andererseits können die Werte sowohl
-unveränderliche als auch unveränderliche Objekte sein. Das bedeutet zum Beispiel, dass
+veränderliche als auch unveränderliche Objekte sein. Das bedeutet zum Beispiel, dass
 eine Liste ein Wert sein könnte und diese Liste im Programmlauf potentiell auch verändert
 werden kann. Im Übrigen ist es nicht notwendig, dass alle Schlüssel vom gleichen Datentyp
 sein müssen und auch für die Werte ist dies nicht erforderlich.</p>
 <p>Wie wir gerade schon angedeutet haben, sind Dictionaries veränderbar, also <em>mutable</em>. Zu
 einem Dictionary kann man weitere Schlüssel-Wert-Paare hinzufügen. Dazu verwendet man wie
 schon beim Auslesen von Werten in unserem ersten Beispiel eckige Klammern, die den Schlüssel
-einschließen. Diese Notation ist analog zur Indizierung von Listen mit Hilfe von <em>slices</em>.</p>
+einschließen. Diese Notation ist analog zur Indizierung von Listen mit Hilfe von Slices.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">atommasse</span><span class="p">[</span><span class="s1">&#39;B&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="mf">10.81</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">atommasse</span><span class="p">[</span><span class="s1">'B'</span><span class="p">]</span> <span class="o">=</span> <span class="mf">10.81</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">atommasse</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>{&#39;H&#39;: 1.008, &#39;He&#39;: 4.002602, &#39;Li&#39;: 6.94, &#39;Be&#39;: 9.0121831, &#39;B&#39;: 10.81}
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>{'H': 1.008, 'He': 4.002602, 'Li': 6.94, 'Be': 9.0121831, 'B': 10.81}
 </pre></div>
 </div>
 </div>
@@ -1844,7 +1883,7 @@ eine neue Implementation von Dictionaries enthielt.</p>
 man einen <code class="docutils literal notranslate"><span class="pre">KeyError</span></code>, den man mit der üblichen <code class="docutils literal notranslate"><span class="pre">try…except</span></code>-Konstruktion behandeln könnte</p>
 <div class="cell tag_raises-exception docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">atommasse</span><span class="p">[</span><span class="s1">&#39;O&#39;</span><span class="p">]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">atommasse</span><span class="p">[</span><span class="s1">'O'</span><span class="p">]</span>
 </pre></div>
 </div>
 </div>
@@ -1852,9 +1891,9 @@ man einen <code class="docutils literal notranslate"><span class="pre">KeyError<
 <div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span><span class="gt">---------------------------------------------------------------------------</span>
 <span class="ne">KeyError</span><span class="g g-Whitespace">                                  </span>Traceback (most recent call last)
 <span class="n">Cell</span> <span class="n">In</span><span class="p">[</span><span class="mi">70</span><span class="p">],</span> <span class="n">line</span> <span class="mi">1</span>
-<span class="ne">----&gt; </span><span class="mi">1</span> <span class="n">atommasse</span><span class="p">[</span><span class="s1">&#39;O&#39;</span><span class="p">]</span>
+<span class="ne">----&gt; </span><span class="mi">1</span> <span class="n">atommasse</span><span class="p">[</span><span class="s1">'O'</span><span class="p">]</span>
 
-<span class="ne">KeyError</span>: &#39;O&#39;
+<span class="ne">KeyError</span>: 'O'
 </pre></div>
 </div>
 </div>
@@ -1863,7 +1902,7 @@ man einen <code class="docutils literal notranslate"><span class="pre">KeyError<
 nicht für den zugehörigen Wert, kann man folgendermaßen vorgehen.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="s1">&#39;B&#39;</span> <span class="ow">in</span> <span class="n">atommasse</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="s1">'B'</span> <span class="ow">in</span> <span class="n">atommasse</span>
 </pre></div>
 </div>
 </div>
@@ -1877,7 +1916,7 @@ nicht für den zugehörigen Wert, kann man folgendermaßen vorgehen.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">atommasse</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="n">k</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s2">&quot;, &quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">k</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s2">", "</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1894,7 +1933,7 @@ zu bezeichnen.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">atommasse</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">k</span><span class="si">:</span><span class="s1">2s</span><span class="si">}</span><span class="s1"> | </span><span class="si">{</span><span class="n">v</span><span class="si">:</span><span class="s1">5.2f</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">k</span><span class="si">:</span><span class="s1">2s</span><span class="si">}</span><span class="s1"> | </span><span class="si">{</span><span class="n">v</span><span class="si">:</span><span class="s1">5.2f</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1920,12 +1959,12 @@ bilden und die zugehörigen Werte die Zähler darstellen, die sukzessive hochgez
 werden. Dazu beginnen wir mit einem leeren Dictionary <code class="docutils literal notranslate"><span class="pre">counter</span></code>. Bei der Iteration
 über die Zeichen des Textes inkrementieren wir immer den entsprechenden Eintrag.
 Allerdings wird bei jedem neuen Zeichen ein <code class="docutils literal notranslate"><span class="pre">KeyError</span></code> auftreten, da der entsprechende
-Eintrag noch nicht vorhanden ist. Wir können dieses Problem mit in einer
+Eintrag noch nicht vorhanden ist. Wir können dieses Problem mit einer
 <code class="docutils literal notranslate"><span class="pre">try…except</span></code>-Konstruktion behandeln oder aber einfach den Wert zu dem neuen Schlüssel
 initialisieren.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">text</span> <span class="o">=</span> <span class="s1">&#39;Abrakadabra&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">text</span> <span class="o">=</span> <span class="s1">'Abrakadabra'</span>
 <span class="n">counter</span> <span class="o">=</span> <span class="p">{}</span>
 <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">text</span><span class="p">:</span>
     <span class="k">if</span> <span class="n">c</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">counter</span><span class="p">:</span>
@@ -1934,7 +1973,7 @@ initialisieren.</p>
 
 <span class="n">occurrences</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">counter</span><span class="o">.</span><span class="n">items</span><span class="p">())</span>
 <span class="k">for</span> <span class="n">c</span><span class="p">,</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">occurrences</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="o">-</span><span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">]):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">c</span><span class="si">}</span><span class="s1">: </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">c</span><span class="si">}</span><span class="s1">: </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1952,8 +1991,8 @@ d: 1
 <p>Im unteren Teil der Lösung konstruieren wir uns zunächst eine Liste aus Tupeln, die
 jeweils den Schlüssel und den zugehörigen Wert enthalten. Um in der Ausgabe die
 häufigsten Buchstaben zuerst auflisten zu können, verwenden wir hier eine Lambda-Funktion,
-die nach dem zweiten Element des Tuples, also dem Wert im Dictionary, sortiert. Das
-Minuszeichen sorgt dabei dafür, dass die höheren Wert zuerst kommen.</p>
+die nach dem zweiten Element des Tupels, also dem Wert im Dictionary, sortiert. Das
+Minuszeichen sorgt dabei dafür, dass die höheren Werte zuerst kommen.</p>
 <div class="admonition-weiterfuhrender-hinweis admonition">
 <p class="admonition-title">Weiterführender Hinweis</p>
 <p>Die drei Zeilen in der ersten <code class="docutils literal notranslate"><span class="pre">for</span></code>-Schleife lassen sich in Python einfacher schreiben,
@@ -1965,29 +2004,29 @@ existiert. In der <code class="docutils literal notranslate"><span class="pre">f
 </div>
 <p>schreiben.</p>
 <p>Wenn man öfters Objekte zählen muss, lohnt ein Blick in die Standardbibliothek von
-Python. Unter Verwendung des <code class="docutils literal notranslate"><span class="pre">collections</span></code>-Modul lässt sich unser Beispiel noch
+Python. Unter Verwendung des <code class="docutils literal notranslate"><span class="pre">collections</span></code>-Moduls lässt sich unser Beispiel noch
 einfacher realisieren.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">collections</span><span class="w"> </span><span class="kn">import</span> <span class="n">Counter</span>
-<span class="n">text</span> <span class="o">=</span> <span class="s2">&quot;Abrakadabra&quot;</span>
+<span class="n">text</span> <span class="o">=</span> <span class="s2">"Abrakadabra"</span>
 <span class="k">for</span> <span class="n">character</span><span class="p">,</span> <span class="n">frequency</span> <span class="ow">in</span> <span class="n">Counter</span><span class="p">(</span><span class="n">text</span><span class="p">)</span><span class="o">.</span><span class="n">most_common</span><span class="p">():</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">character</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">frequency</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">character</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">frequency</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>Aber wir wollten ja eigentlich lernen, wie man mit Dictionaries umgeht.</p>
 </div>
 <p>Um die Verwendung von Listen als Werten von Dictionaries zu illustrieren, wollen wir nun
-eine Liste von Worten nach ihrer Länge in Gruppen einteilen. Das Vorgehen ist ähnlich
-wie im vorigen Beispiel. Allerdings müssen wir hier zunächst den Schlüssel bestimmen
+eine Liste von Wörtern nach ihrer Länge in Gruppen einteilen. Das Vorgehen ist ähnlich
+wie im vorigen Beispiel. Allerdings müssen wir hier zunächst den Schlüssel bestimmen,
 was wir einmal zu Beginn jedes Durchlaufs durch die <code class="docutils literal notranslate"><span class="pre">for</span></code>-Schleife erledigen. Wie wir
 am Ende der Schleife sehen, können wir den neuen Eintrag direkt an die betreffende Liste
 im Dictionary anhängen. Es ist also nicht nötig, eine neue Liste zu erzeugen und diese
 im Dictionary dem entsprechenden Eintrag zuzuweisen. Die Ausgabe des Dictionaries vereinfachen
-wir dadurch, dass wir <code class="xref py py-func docutils literal notranslate"><span class="pre">pprint()</span></code>-Funktion aus dem <a class="reference external" href="https://docs.python.org/3/library/pprint.html">pprint-Modul der Standardbibliothek</a> verwenden.</p>
+wir dadurch, dass wir die <code class="xref py py-func docutils literal notranslate"><span class="pre">pprint()</span></code>-Funktion aus dem <a class="reference external" href="https://docs.python.org/3/library/pprint.html">pprint-Modul der Standardbibliothek</a> verwenden.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">pprint</span><span class="w"> </span><span class="kn">import</span> <span class="n">pprint</span>
 
-<span class="n">fruechte</span> <span class="o">=</span> <span class="p">(</span><span class="s1">&#39;Apfel&#39;</span><span class="p">,</span> <span class="s1">&#39;Birne&#39;</span><span class="p">,</span> <span class="s1">&#39;Banane&#39;</span><span class="p">,</span> <span class="s1">&#39;Heidelbeere&#39;</span><span class="p">,</span> <span class="s1">&#39;Kirsche&#39;</span><span class="p">,</span> <span class="s1">&#39;Traube&#39;</span><span class="p">)</span> 
+<span class="n">fruechte</span> <span class="o">=</span> <span class="p">(</span><span class="s1">'Apfel'</span><span class="p">,</span> <span class="s1">'Birne'</span><span class="p">,</span> <span class="s1">'Banane'</span><span class="p">,</span> <span class="s1">'Heidelbeere'</span><span class="p">,</span> <span class="s1">'Kirsche'</span><span class="p">,</span> <span class="s1">'Traube'</span><span class="p">)</span> 
 <span class="n">gruppen</span> <span class="o">=</span> <span class="p">{}</span>
 <span class="k">for</span> <span class="n">frucht</span> <span class="ow">in</span> <span class="n">fruechte</span><span class="p">:</span>
     <span class="n">key</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">frucht</span><span class="p">)</span>
@@ -2000,10 +2039,10 @@ wir dadurch, dass wir <code class="xref py py-func docutils literal notranslate"
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>{5: [&#39;Apfel&#39;, &#39;Birne&#39;],
- 6: [&#39;Banane&#39;, &#39;Traube&#39;],
- 7: [&#39;Kirsche&#39;],
- 11: [&#39;Heidelbeere&#39;]}
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>{5: ['Apfel', 'Birne'],
+ 6: ['Banane', 'Traube'],
+ 7: ['Kirsche'],
+ 11: ['Heidelbeere']}
 </pre></div>
 </div>
 </div>
@@ -2042,7 +2081,7 @@ in der Programmiersprache Pascal.</p>
 <span class="k">end</span>
 </pre></div>
 </div>
-<p>Hierbei wird abhängig vom Wert des Integers <code class="docutils literal notranslate"><span class="pre">i</span></code> eine von verschiedenen mathematischen
+<p>Hierbei wird abhängig vom Wert der Integervariablen <code class="docutils literal notranslate"><span class="pre">i</span></code> eine von verschiedenen mathematischen
 Funktionen ausgeführt. Diese Problemstellung könnten wir in Python mit einer <code class="docutils literal notranslate"><span class="pre">if…elif</span></code>-Konstruktion
 realisieren. Besser ist aber die Lösung mit Hilfe eines Dictionaries, wobei als Schlüssel
 die Zahlen 0 bis 4 verwendet werden und die zugehörigen Werte die gewünschten Funktionen sind.</p>
@@ -2075,7 +2114,7 @@ die Zahlen 0 bis 4 verwendet werden und die zugehörigen Werte die gewünschten 
 <p>Hier haben wir ausgenutzt, dass Funktionen in Python Bürger erster Klasse sind,
 die somit auch als Werte in Dictionaries in Frage kommen. Außerdem haben wir es
 im ersten Eintrag des Dictionaries mit einer Lambda-Funktion vermieden, extra
-eine Funktion zu definieren, die nichts anderes tut als den Wert Null
+eine Funktion zu definieren, die nichts anderes tut, als den Wert Null
 zurückzugeben. Betrachten wir noch die letzte Zeile, die auf den ersten Blick
 vielleicht etwas verwirrend aussieht. Hier wird mit <code class="docutils literal notranslate"><span class="pre">funktion[i]</span></code> zunächst das
 benötigte Funktionsobjekt beschafft, wobei die Variable <code class="docutils literal notranslate"><span class="pre">i</span></code> den entsprechenden
@@ -2116,7 +2155,7 @@ womit sich der Funktionsaufruf <code class="docutils literal notranslate"><span 
 <div class="prev-next-area">
     <a class="left-prev"
        href="funktionen.html"
-       title="previous page">
+       title="Vorherige Seite">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">zurück</p>
@@ -2125,7 +2164,7 @@ womit sich der Funktionsaufruf <code class="docutils literal notranslate"><span 
     </a>
     <a class="right-next"
        href="einausgabe.html"
-       title="next page">
+       title="Nächste Seite">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">weiter</p>
         <p class="prev-next-title"><span class="section-number">7. </span>Ein- und Ausgabe</p>
@@ -2139,15 +2178,17 @@ womit sich der Funktionsaufruf <code class="docutils literal notranslate"><span 
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Inhalt
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#listen">6.1. Listen</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tupel">6.2. Tupel</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zeichenketten">6.3. Zeichenketten</a></li>
@@ -2176,7 +2217,7 @@ Durch Gert-Ludwig Ingold
 
   <p class="copyright">
     
-      © Copyright CC-BY.
+      © Copyright CC-BY
       <br/>
     
   </p>
@@ -2200,8 +2241,8 @@ Durch Gert-Ludwig Ingold
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>

@@ -16,45 +16,48 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-
-  
-  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
-    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="_static/basic.css?v=9d506d31" />
   
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="_static/documentation_options.js?v=91fba89f"></script>
     <script src="_static/doctools.js?v=9a2dae69"></script>
     <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="_static/copybutton.js?v=f281be69"></script>
-    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
-    <script>let toggleHintShow = 'Click to show';</script>
-    <script>let toggleHintHide = 'Click to hide';</script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Klicken zum Anzeigen';</script>
+    <script>let toggleHintHide = 'Klicken zum Ausblenden';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
     <script src="_static/translations.js?v=79cc9f76"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
@@ -62,40 +65,37 @@
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'datentypen';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Stichwortverzeichnis" href="genindex.html" />
     <link rel="search" title="Suche" href="search.html" />
     <link rel="next" title="4. Kontrollstrukturen" href="kontrollstrukturen.html" />
     <link rel="prev" title="2. Eine Vorschau" href="vorschau.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="de"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
   </head>
+  <body data-default-mode="">
   
   
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Zum Hauptinhalt springen</a></div>
 
-  
-  
-  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
-    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
+    <i class="fa-solid fa-arrow-up"></i>Zurück zum Anfang</button>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="search.html"
       method="get">
@@ -103,7 +103,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -111,15 +110,59 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
-  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Versionswarnung"></aside>
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Website-Navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="Auf dieser Seite">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
     </header>
   
 
@@ -128,7 +171,8 @@
       
       
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -158,15 +202,11 @@
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Suche</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Suche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         <ul class="current nav bd-sidenav">
@@ -190,9 +230,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -323,7 +368,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Vollbildmodus"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -337,25 +382,17 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Farbmodus" data-bs-title="Farbmodus"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Hell"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dunkel"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Systemeinstellungen"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Suche" aria-label="Suche" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -377,7 +414,7 @@ document.write(`
                 <h2> Inhalt </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ganze-zahlen">3.1. Ganze Zahlen</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#gleitkommazahlen">3.2. Gleitkommazahlen</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#funktionen-fur-reelle-zahlen">3.3. Funktionen für reelle Zahlen</a></li>
@@ -404,7 +441,7 @@ Benutzereingabe in eine ganze Zahl oder als Ergebnis der
 <code class="xref py py-func docutils literal notranslate"><span class="pre">randrange()</span></code>-Funktion erzeugt wurden. Des Weiteren kamen Wahrheitswerte
 vor. Ganz explizit war dies bei <code class="docutils literal notranslate"><span class="pre">True</span></code> der Fall, das zur Konstruktion einer
 Dauerschleife verwendet wurde.</p>
-<p>Diese beiden Datentypen, ganze Zahlen und Wahrheitswerte gehören zu den
+<p>Diese beiden Datentypen, ganze Zahlen und Wahrheitswerte, gehören zu den
 einfachen Datentypen. Daneben gibt es auch zusammengesetzte Datentypen, für die
 wir in <a class="reference internal" href="vorschau.html#vorschau"><span class="std std-numref">Kapitel 2</span></a> ebenfalls schon Beispiele gesehen hatten. Dazu
 gehören die Zeichenketten, zum Beispiel in den Zeilen 12 bis 15 des
@@ -434,21 +471,21 @@ etwas genauer damit zu beschäftigen. Zahlen werden, wie andere Objekte auch, im
 Computer intern immer mit Hilfe von Nullen und Einsen dargestellt. Begrenzt man
 den Speicherplatz je Zahl, so ist der darstellbare Zahlenbereich eingeschränkt.
 Daher werden wir im Folgenden statt von »ganzen Zahlen«, die wir für das mathematische
-Objekt verwenden wollen, lieber von »Integers« sprechen, die sich auf die im
+Objekt verwenden wollen, lieber von Integern sprechen, die sich auf die im
 Computer realisierbaren Zahlen beziehen.</p>
 <p>Die Frage nach den im Computer darstellbaren Zahlen ist insofern wichtig, als
 ein Überschreiten des Zahlenbereichs zu Problemen führt. Bei den
 Gleitkommazahlen, die wir im nächsten Kapitel besprechen werden, führt eine
 begrenzte Zahl von Nachkommastellen zusätzlich zu dem Problem von
 Rundungsfehlern.</p>
-<p>Doch kommen wir zurück zu den Integers. Wenn Python im Prinzip betragsmäßig
+<p>Doch kommen wir zurück zu den Integern. Wenn Python im Prinzip betragsmäßig
 beliebig große Zahlen erlaubt, könnte man meinen, dass man sich um die Größe
 des Zahlenbereichs nicht weiter kümmern muss. Das ist allerdings nicht ganz
 richtig.  Zum einen ist jeder reale Computerspeicher begrenzt, so dass der
 Zahlenbereich letztlich doch eingeschränkt ist. In der Praxis spielt diese
 Einschränkung kaum eine Rolle, sondern eher die Zeit, die eine Rechenoperation
-mit sehr großen Integers benötigt. In anderen Programmiersprachen dagegen ist
-der Bereich der möglichen Integers eingeschränkt. Da die für uns wichtigen
+mit sehr großen Integern benötigt. In anderen Programmiersprachen dagegen ist
+der Bereich der möglichen Integerwerte eingeschränkt. Da die für uns wichtigen
 numerischen Programmbibliotheken NumPy und SciPy zu großen Teilen auf in C oder
 Fortran geschriebenen Programmen basieren, werden dort auch unter Python die
 Einschränkungen des Zahlenbereichs wichtig. Zu erwähnen wäre noch, dass die Integers,
@@ -460,8 +497,8 @@ größenmäßige Einschränkung des Zahlenbereichs bedeutet, werden wir in einem
 Anhang in <a class="reference internal" href="zahlensysteme.html#anhang-zahlensysteme"><span class="std std-numref">Kapitel 10</span></a> diskutieren.  Dort werden auch die
 Grundlagen des Dualsystems erklärt, das der Darstellung von Zahlen mit Hilfe
 von Nullen und Einsen zugrunde liegt. Hier wollen wir uns nun stärker der
-praktischen Arbeit mit Integers zuwenden.</p>
-<p>Als erstes wollen wir zeigen, dass Integers in Python tatsächlich sehr groß werden
+praktischen Arbeit mit Integern zuwenden.</p>
+<p>Als Erstes wollen wir zeigen, dass Integers in Python tatsächlich sehr groß werden
 können, indem wir die tausendste Potenz von 2 ausrechnen lassen. Der doppelte Stern
 <code class="docutils literal notranslate"><span class="pre">**</span></code> steht dabei für den Exponentierungsoperator.</p>
 <div class="cell docutils container">
@@ -482,7 +519,7 @@ und würde dann ein Ergebnis mit 30103 Stellen erhalten.</p>
 <p class="admonition-title">Hinweis</p>
 <p>Bei der Ausgabe von so großen Zahlen existiert in neueren Python-Versionen eine
 Beschränkung auf 4300 Stellen. Dies beeinträchtigt jedoch nicht die Möglichkeit,
-mit sehr große Zahlen zu rechnen. Zudem lässt sich die Grenze für die
+mit sehr großen Zahlen zu rechnen. Zudem lässt sich die Grenze für die
 Umwandlung in eine Zeichenkette bei Bedarf erhöhen.</p>
 </div>
 <p>Natürlich gibt es neben positiven Integers auch solche mit negativem Vorzeichen.</p>
@@ -498,10 +535,10 @@ Umwandlung in eine Zeichenkette bei Bedarf erhöhen.</p>
 </div>
 </div>
 </div>
-<p>Die Leerzeichen um das Minuszeichen der Eingabe spielen für den Pythoninterpreter
+<p>Die Leerzeichen um das Minuszeichen der Eingabe spielen für den Python-Interpreter
 keine Rolle, sondern dienen hier der besseren Lesbarkeit.</p>
 <p>In Python kann man auch mit Dual-, Oktal- und Hexadezimalzahlen arbeiten. Eine
-Einführung in Zahlensysteme, insbesondere das Dual- und das Hexadezimalsystem
+Einführung in Zahlensysteme, insbesondere das Dual- und das Hexadezimalsystem,
 wird in <a class="reference internal" href="zahlensysteme.html#anhang-zahlensysteme"><span class="std std-numref">Kapitel 10</span></a> gegeben. Um zwischen den verschiedenen
 Zahlensystemen unterscheiden zu können, werden Präfixe verwendet, und zwar
 <code class="docutils literal notranslate"><span class="pre">0b</span></code> oder <code class="docutils literal notranslate"><span class="pre">0B</span></code> für das Dualsystem, <code class="docutils literal notranslate"><span class="pre">0o</span></code> oder <code class="docutils literal notranslate"><span class="pre">0O</span></code> für das Oktalsystem
@@ -528,7 +565,7 @@ Funktionen <code class="docutils literal notranslate"><span class="pre">bin</spa
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(&#39;0b11001&#39;, &#39;0o31&#39;, &#39;0x19&#39;)
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>('0b11001', '0o31', '0x19')
 </pre></div>
 </div>
 </div>
@@ -627,7 +664,7 @@ Hier liefert</p>
 <div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;stdio.h&gt;</span>
 
 <span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<span class="w">  </span><span class="n">printf</span><span class="p">(</span><span class="s">&quot;%d %d</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span><span class="w"> </span><span class="mi">15</span><span class="o">/</span><span class="mi">7</span><span class="p">,</span><span class="w"> </span><span class="mi">-15</span><span class="o">/</span><span class="mi">7</span><span class="p">);</span>
+<span class="w">  </span><span class="n">printf</span><span class="p">(</span><span class="s">"%d %d</span><span class="se">\n</span><span class="s">"</span><span class="p">,</span><span class="w"> </span><span class="mi">15</span><span class="o">/</span><span class="mi">7</span><span class="p">,</span><span class="w"> </span><span class="mi">-15</span><span class="o">/</span><span class="mi">7</span><span class="p">);</span>
 <span class="p">}</span>
 </pre></div>
 </div>
@@ -635,7 +672,7 @@ Hier liefert</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="mi">2</span> <span class="o">-</span><span class="mi">2</span>
 </pre></div>
 </div>
-<p>Im Gegensatz zu Python 3 führt in C die Division zweier Integers wieder auf einen
+<p>Im Gegensatz zu Python 3 führt in C die Division zweier Integers wieder auf eine
 Integer. Zudem wird hier zur Null hin abgeschnitten. Im zweiten Fall ergibt sich also
 nicht -3 wie bei Python 3, sondern -2. Genauso verhält sich auch der entsprechende
 Fortran-Code</p>
@@ -853,7 +890,7 @@ werden. Das Fortranprogramm</p>
 </pre></div>
 </div>
 <p>Gemäß der Deklaration zu Beginn des Programms handelt es sich bei der Variable <code class="docutils literal notranslate"><span class="pre">n</span></code> um
-einen Integer, während <code class="docutils literal notranslate"><span class="pre">x</span></code> ein Float ist, der in Fortran mit <code class="docutils literal notranslate"><span class="pre">real</span></code> bezeichnet wird. In
+eine Integer, während <code class="docutils literal notranslate"><span class="pre">x</span></code> ein Float ist, der in Fortran mit <code class="docutils literal notranslate"><span class="pre">real</span></code> bezeichnet wird. In
 der hervorgehobenen Zeile findet bei der Zuweisung automatisch die Umwandlung zwischen
 den beiden Datentypen statt.</p>
 <p>Im Gegensatz dazu ist eine Festlegung des Datentyps in Python nicht erforderlich.
@@ -869,12 +906,12 @@ sich auch ein Drache scheinbar wie eine Ente verhalten kann.</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;int&#39;&gt;
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class 'int'&gt;
 </pre></div>
 </div>
 </div>
 </div>
-<p>Eine Umwandlung von einem Integer zu einem Float lässt sich in Python mit Hilfe der
+<p>Eine Umwandlung von einer Integer zu einem Float lässt sich in Python mit Hilfe der
 <code class="xref py py-func docutils literal notranslate"><span class="pre">float()</span></code>-Funktion vornehmen, wobei wir in diesem Beispiel gleich überprüfen, ob
 die Umwandlung tatsächlich stattgefunden hat.</p>
 <div class="cell docutils container">
@@ -885,7 +922,7 @@ die Umwandlung tatsächlich stattgefunden hat.</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;float&#39;&gt;
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class 'float'&gt;
 </pre></div>
 </div>
 </div>
@@ -913,12 +950,12 @@ interpretiert:</p>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;float&#39;&gt;
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class 'float'&gt;
 </pre></div>
 </div>
 </div>
 </div>
-<p>Für Floats gibt es zwei mögliche Schreibweisen. Zum einen die kann man die
+<p>Für Floats gibt es zwei mögliche Schreibweisen. Zum einen kann man die
 Dezimalbruchschreibweise verwenden, bei der ein Dezimalpunkt erwartet wird.
 Stehen vor oder nach dem Dezimalpunkt keine Ziffern, so wird der entsprechende
 Anteil gleich Null gesetzt.</p>
@@ -1039,7 +1076,7 @@ zum Beispiel eine von Null verschiedene Zahl ein wichtiger Effekt ist oder ledig
 die Folge eines Rundungsfehlers.</p>
 <p>Wie bereits gesagt, sind Floats in ihrer Größe begrenzt und sie können auch
 nicht beliebig dicht liegen. Informationen hierzu lassen sich in Python abfragen.
-Die größtmögliche Zahl, die sich als Float darstellen lässt lautet</p>
+Die größtmögliche Zahl, die sich als Float darstellen lässt, lautet</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
@@ -1084,7 +1121,7 @@ um die Null herum eine Lücke, die jedoch deutlich kleiner ist als die Lücke zw
 der Eins und der darauf folgenden Zahl.</p>
 <div class="tip admonition">
 <p class="admonition-title">Hinweis</p>
-<p>Seit Python 3.9 lässt sich die kleinste darstellbare Zahl, also <code class="docutils literal notranslate"><span class="pre">5e-324</span></code>
+<p>Seit Python 3.9 lässt sich die kleinste darstellbare Zahl, also <code class="docutils literal notranslate"><span class="pre">5e-324</span></code>,
 mit Hilfe von <code class="docutils literal notranslate"><span class="pre">math.ulp(0)</span></code> erhalten.</p>
 </div>
 <p>Der Zahlenbereich für Floats sowie die Lücken um die Null und die Eins ergeben
@@ -1101,7 +1138,7 @@ beseitigen. Im schlimmsten Fall kann man in Python zum
 mit mehr als den standardmäßigen 15 signifikanten Stellen zu rechnen.</p>
 <p>Was passiert aber, wenn man den zulässigen Zahlenbereich von Floats überschreitet?
 In diesem Fall setzt Python die entsprechende Zahl auf Unendlich oder <code class="docutils literal notranslate"><span class="pre">inf</span></code> vom
-vom englischen <em>infinity</em>.</p>
+englischen <em>infinity</em>.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">sys</span><span class="o">.</span><span class="n">float_info</span><span class="o">.</span><span class="n">max</span><span class="o">*</span><span class="mf">1.00000001</span>
@@ -1127,7 +1164,7 @@ vom englischen <em>infinity</em>.</p>
 </div>
 </div>
 </div>
-<p>In manchen Situation kann man mit dem Ergebnis sogar noch weiterrechnen.</p>
+<p>In manchen Situationen kann man mit dem Ergebnis sogar noch weiterrechnen.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="n">sys</span><span class="o">.</span><span class="n">float_info</span><span class="o">.</span><span class="n">max</span><span class="o">*</span><span class="mf">1.00000001</span>
@@ -1155,7 +1192,7 @@ vom englischen <em>infinity</em>.</p>
 </div>
 </div>
 <p>Hierbei steht <code class="docutils literal notranslate"><span class="pre">nan</span></code> für »not a number«.</p>
-<p>Anders als man nach dieser Diskussion vielleicht denke könnte, hat eine Division durch Null
+<p>Anders als man nach dieser Diskussion vielleicht denken könnte, hat eine Division durch Null
 nicht das Ergebnis <code class="docutils literal notranslate"><span class="pre">inf</span></code>. Vielmehr gibt es einen <code class="docutils literal notranslate"><span class="pre">ZeroDivisionError</span></code>.</p>
 <div class="cell tag_raises-exception docutils container">
 <div class="cell_input docutils container">
@@ -1174,7 +1211,7 @@ nicht das Ergebnis <code class="docutils literal notranslate"><span class="pre">
 </div>
 </div>
 </div>
-<p>Hierbei handelt es sich um eine so genannte Ausnahme oder Englisch <em>exception</em>, die man geeignet
+<p>Hierbei handelt es sich um eine sogenannte Ausnahme oder Englisch <em>exception</em>, die man geeignet
 behandeln kann, wie wir später noch sehen werden.</p>
 </section>
 <section id="funktionen-fur-reelle-zahlen">
@@ -1194,7 +1231,7 @@ Exponentialfunktion auszuwerten, führt jedoch nicht unmittelbar zum Erfolg.</p>
 <span class="n">Cell</span> <span class="n">In</span><span class="p">[</span><span class="mi">39</span><span class="p">],</span> <span class="n">line</span> <span class="mi">1</span>
 <span class="ne">----&gt; </span><span class="mi">1</span> <span class="n">exp</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
 
-<span class="ne">NameError</span>: name &#39;exp&#39; is not defined
+<span class="ne">NameError</span>: name 'exp' is not defined
 </pre></div>
 </div>
 </div>
@@ -1218,10 +1255,10 @@ dass wir die Exponentiation einfach in der Julia-Shell ausprobieren können.</p>
 <span class="w">               </span><span class="n">_</span>
 <span class="w">   </span><span class="n">_</span><span class="w">       </span><span class="n">_</span><span class="w"> </span><span class="n">_</span><span class="p">(</span><span class="n">_</span><span class="p">)</span><span class="n">_</span><span class="w">     </span><span class="o">|</span><span class="w">  </span><span class="n">Documentation</span><span class="o">:</span><span class="w"> </span><span class="n">https</span><span class="o">://</span><span class="n">docs</span><span class="o">.</span><span class="n">julialang</span><span class="o">.</span><span class="n">org</span>
 <span class="w">  </span><span class="p">(</span><span class="n">_</span><span class="p">)</span><span class="w">     </span><span class="o">|</span><span class="w"> </span><span class="p">(</span><span class="n">_</span><span class="p">)</span><span class="w"> </span><span class="p">(</span><span class="n">_</span><span class="p">)</span><span class="w">    </span><span class="o">|</span>
-<span class="w">   </span><span class="n">_</span><span class="w"> </span><span class="n">_</span><span class="w">   </span><span class="n">_</span><span class="o">|</span><span class="w"> </span><span class="o">|</span><span class="n">_</span><span class="w">  </span><span class="n">__</span><span class="w"> </span><span class="n">_</span><span class="w">   </span><span class="o">|</span><span class="w">  </span><span class="kt">Type</span><span class="w"> </span><span class="s">&quot;?&quot;</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="n">help</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;]?&quot;</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="n">Pkg</span><span class="w"> </span><span class="n">help</span><span class="o">.</span>
+<span class="w">   </span><span class="n">_</span><span class="w"> </span><span class="n">_</span><span class="w">   </span><span class="n">_</span><span class="o">|</span><span class="w"> </span><span class="o">|</span><span class="n">_</span><span class="w">  </span><span class="n">__</span><span class="w"> </span><span class="n">_</span><span class="w">   </span><span class="o">|</span><span class="w">  </span><span class="kt">Type</span><span class="w"> </span><span class="s">"?"</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="n">help</span><span class="p">,</span><span class="w"> </span><span class="s">"]?"</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="n">Pkg</span><span class="w"> </span><span class="n">help</span><span class="o">.</span>
 <span class="w">  </span><span class="o">|</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="o">|/</span><span class="w"> </span><span class="sa">_</span><span class="sb">` |  |</span>
 <span class="sb">  | | |_| | | | (_| |  |  Version 1.12.1 (2025-10-17)</span>
-<span class="sb"> _/ |\__&#39;_|_|_|\__&#39;_|  |  Official https://julialang.org release</span>
+<span class="sb"> _/ |\__'_|_|_|\__'_|  |  Official https://julialang.org release</span>
 <span class="sb">|__/                   |</span>
 
 <span class="sb">julia&gt; exp(2)</span>
@@ -1230,7 +1267,7 @@ dass wir die Exponentiation einfach in der Julia-Shell ausprobieren können.</p>
 </div>
 <p>Wesentlich komplizierter ist das Vorgehen in Python allerdings auch nicht. Man
 muss nur daran denken, zunächst das Modul <code class="xref py py-mod docutils literal notranslate"><span class="pre">math</span></code>, das Bestandteil der
-Python-Standardbibliothek ist zu laden.</p>
+Python-Standardbibliothek ist, zu laden.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
@@ -1251,33 +1288,33 @@ einer mathematischen Funktion in der Programmiersprache C illustriert:</p>
 </span>
 <span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 <span class="w">  </span><span class="kt">double</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">2</span><span class="p">;</span>
-<span class="w">  </span><span class="n">printf</span><span class="p">(</span><span class="s">&quot;Die Exponentialfunktion von %f ist %f</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">exp</span><span class="p">(</span><span class="n">x</span><span class="p">));</span>
+<span class="w">  </span><span class="n">printf</span><span class="p">(</span><span class="s">"Die Exponentialfunktion von %f ist %f</span><span class="se">\n</span><span class="s">"</span><span class="p">,</span><span class="w"> </span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">exp</span><span class="p">(</span><span class="n">x</span><span class="p">));</span>
 <span class="p">}</span>
 </pre></div>
 </div>
 <p>Hier entspricht die hervorgehobene Zeile dem <code class="docutils literal notranslate"><span class="pre">import</span></code>-Befehl in Python. Zudem muss
-man beim Kompilieren, also der Übersetzung des Programms in maschinenlesbaren Code
-mit <code class="docutils literal notranslate"><span class="pre">-lm</span></code> noch die Mathematikbibliothek hinzuzulinken.</p>
+man beim Kompilieren, also der Übersetzung des Programms in maschinenlesbaren Code,
+mit <code class="docutils literal notranslate"><span class="pre">-lm</span></code> noch die Mathematikbibliothek hinzulinken.</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>$<span class="w"> </span>cc<span class="w"> </span>-o<span class="w"> </span>bsp_exp<span class="w"> </span>bsp_exp.c<span class="w"> </span>-lm
 $<span class="w"> </span>./bsp_exp
 Die<span class="w"> </span>Exponentialfunktion<span class="w"> </span>von<span class="w"> </span><span class="m">2</span>.000000<span class="w"> </span>ist<span class="w"> </span><span class="m">7</span>.389056
 </pre></div>
 </div>
 <p>In der ersten Zeile wird mit <code class="docutils literal notranslate"><span class="pre">-o</span> <span class="pre">bsp_exp</span></code> festgelegt, dass die Ausgabedatei
-den Namen <code class="docutils literal notranslate"><span class="pre">bsp_exp</span></code> heißen soll. Diese wird in der zweiten Zeile ausgeführt
+den Namen <code class="docutils literal notranslate"><span class="pre">bsp_exp</span></code> tragen soll. Diese wird in der zweiten Zeile ausgeführt
 und wir erhalten in der dritten Zeile die erwartete Ausgabe.</p>
 <div class="toggle admonition">
 <p class="admonition-title">Weiterführendes (rechts aufklappen)</p>
 <p>Nach der Kompilierung des obigen C-Programms entsteht als Zwischenprodukt
-ein so genanntes Assembler-Programm, das schon sehr maschinennah ist und
+ein sogenanntes Assembler-Programm, das schon sehr maschinennah ist und
 von einem Assembler in den von einem Computer les- und ausführbaren
 Maschinencode umgewandelt wird.</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>            .file   &quot;bsp_exp.c&quot;
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>            .file   "bsp_exp.c"
             .text
             .section        .rodata
             .align 8
     .LC1:
-            .string &quot;Die Exponentialfunktion von %f ist %f\n&quot;
+            .string "Die Exponentialfunktion von %f ist %f\n"
             .text
             .globl  main
             .type   main, @function
@@ -1315,15 +1352,15 @@ Maschinencode umgewandelt wird.</p>
     .LC0:
             .long   0
             .long   1073741824
-            .ident  &quot;GCC: (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0&quot;
-            .section        .note.GNU-stack,&quot;&quot;,@progbits
+            .ident  "GCC: (Ubuntu 7.5.0-3ubuntu1~18.04) 7.5.0"
+            .section        .note.GNU-stack,"",@progbits
 </pre></div>
 </div>
 </div>
 <p>Kommen wir nach diesem Ausflug in andere Programmiersprachen zurück zum Import von
 Funktionen aus dem <code class="xref py py-mod docutils literal notranslate"><span class="pre">math</span></code>-Modul der Python-Standardbibliothek. Die obige Form
-des Imports ist nur eine von mehrere möglichen Varianten, die Vor- und Nachteile haben.</p>
-<p>In der ersten Variante, die wir weiter oben verwendet haben, wird das Modul, hier <code class="docutils literal notranslate"><span class="pre">math</span></code>
+des Imports ist nur eine von mehreren möglichen Varianten, die Vor- und Nachteile haben.</p>
+<p>In der ersten Variante, die wir weiter oben verwendet haben, wird das Modul, hier <code class="docutils literal notranslate"><span class="pre">math</span></code>,
 dem eigenen Code bekannt gemacht. Dies geschieht in unserem Beispiel mit <code class="docutils literal notranslate"><span class="pre">import</span> <span class="pre">math</span></code>.
 Der Nachteil hiervon ist, dass man jedes Mal, wenn man sich auf ein Objekt aus dem Modul
 beziehen will, den Modulnamen voranstellen muss. Deswegen mussten wir <code class="docutils literal notranslate"><span class="pre">math.exp</span></code> schreiben.
@@ -1346,7 +1383,7 @@ der Modulname voranzustellen ist.</p>
 </div>
 </div>
 <p>Schließlich gibt es noch die Möglichkeit,  sämtliche Objekte eines Moduls auf einmal
-einbinden</p>
+einzubinden</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">math</span><span class="w"> </span><span class="kn">import</span> <span class="o">*</span>
@@ -1367,7 +1404,7 @@ des Programms beeinträchtigt werden kann. Einer solchen Situation werden wir im
 Abschnitt noch begegnen.</p>
 <p>Jetzt wollen wir uns aber zunächst einen Überblick über die Funktionalität verschaffen,
 die uns das <code class="xref py py-mod docutils literal notranslate"><span class="pre">math</span></code>-Modul zur Verfügung stellt. Nachdem wir das Modul schon weiter
-oben importiert haben, können wir uns eine Hilfetext ausgeben lassen, der alle definierten
+oben importiert haben, können wir uns einen Hilfetext ausgeben lassen, der alle definierten
 Funktionen und Konstanten zusammen mit einem erläuternden Text aufführt. Wir werden im Folgenden
 einige Aspekte diskutieren. Zuvor können Sie sich aber gerne anhand des Hilfetextes einen
 ersten Überblick über die Möglichkeiten verschaffen, die das <code class="xref py py-mod docutils literal notranslate"><span class="pre">math</span></code>-Modul bietet.
@@ -1388,6 +1425,9 @@ NAME
 DESCRIPTION
     This module provides access to the mathematical functions
     defined by the C standard.
+
+SUBMODULES
+    integer
 
 FUNCTIONS
     acos(x, /)
@@ -1437,7 +1477,6 @@ FUNCTIONS
         to the coefficient of k-th term in polynomial expansion of the
         expression (1 + x)**n.
 
-        Raises TypeError if either of the arguments are not integers.
         Raises ValueError if either of the arguments are negative.
 
     copysign(x, y, /)
@@ -1497,6 +1536,12 @@ FUNCTIONS
 
         Compute (x * y) + z with a single round.
 
+    fmax(x, y, /)
+        Return the larger of two floating-point arguments.
+
+    fmin(x, y, /)
+        Return the smaller of two floating-point arguments.
+
     fmod(x, y, /)
         Return fmod(x, y), according to platform C.
 
@@ -1505,8 +1550,9 @@ FUNCTIONS
     frexp(x, /)
         Return the mantissa and exponent of x, as pair (m, e).
 
-        m is a float and e is an int, such that x = m * 2.**e.
-        If x is 0, m and e are both 0.  Else 0.5 &lt;= abs(m) &lt; 1.0.
+        If x is a finite nonzero number, then m is a float with
+        0.5 &lt;= abs(m) &lt; 1.0 and an integer e is such that
+        x == m * 2**e exactly.  Else, return (x, 0).
 
     fsum(seq, /)
         Return an accurate floating-point sum of values in the iterable seq.
@@ -1537,10 +1583,10 @@ FUNCTIONS
         Determine whether two floating-point numbers are close in value.
 
           rel_tol
-            maximum difference for being considered &quot;close&quot;, relative to the
+            maximum difference for being considered "close", relative to the
             magnitude of the input values
           abs_tol
-            maximum difference for being considered &quot;close&quot;, regardless of the
+            maximum difference for being considered "close", regardless of the
             magnitude of the input values
 
         Return True if a is close in value to b, and False otherwise.
@@ -1561,8 +1607,14 @@ FUNCTIONS
     isnan(x, /)
         Return True if x is a NaN (not a number), and False otherwise.
 
+    isnormal(x, /)
+        Return True if x is normal, and False otherwise.
+
     isqrt(n, /)
         Return the integer part of the square root of the input.
+
+    issubnormal(x, /)
+        Return True if x is subnormal, and False otherwise.
 
     lcm(*integers)
         Least Common Multiple.
@@ -1602,8 +1654,8 @@ FUNCTIONS
 
         If steps is not specified or is None, it defaults to 1.
 
-        Raises a TypeError, if x or y is not a double, or if steps is not an integer.
-        Raises ValueError if steps is negative.
+        Raises a TypeError, if x or y is not a double, or if steps is not
+        an integer.  Raises ValueError if steps is negative.
 
     perm(n, k=None, /)
         Number of ways to choose k items from n items without repetition and with order.
@@ -1614,7 +1666,6 @@ FUNCTIONS
         If k is not specified or is None, then k defaults to n
         and the function returns n!.
 
-        Raises TypeError if either of the arguments are not integers.
         Raises ValueError if either of the arguments are negative.
 
     pow(x, y, /)
@@ -1638,6 +1689,9 @@ FUNCTIONS
         Return x - n*y where n*y is the closest integer multiple of y.
         In the case where x is exactly halfway between two multiples of
         y, the nearest even value of n is used. The result is always exact.
+
+    signbit(x, /)
+        Return True if the sign of x is negative and False otherwise.
 
     sin(x, /)
         Return the sine of x (measured in radians).
@@ -1688,7 +1742,7 @@ FILE
 <p>Zunächst stellen wir fest, dass die wichtigsten Funktionsklassen wie
 trigonometrische und hyperbolische Funktionen sowie ihre Inversen, Logarithmen
 und die Exponentialfunktion vorhanden sind. Hinzu kommt noch eine kleine Zahl
-speziellere Funktionen wie die Gamma- oder die Fehlerfunktion. Für andere
+speziellerer Funktionen wie die Gamma- oder die Fehlerfunktion. Für andere
 spezielle Funktionen, beispielsweise Besselfunktionen, steht die numerische Bibliothek
 <strong class="program">SciPy</strong> zur Verfügung.</p>
 <p>Bei den trigonometrischen Funktionen muss man sich immer die Frage stellen, ob Winkel
@@ -1718,9 +1772,9 @@ als <a class="reference external" href="https://tauday.com/tau-manifesto">fundam
 <p>Wie man sieht, liefert das Argument in Grad nicht das vielleicht erwartete
 Ergebnis <code class="docutils literal notranslate"><span class="pre">1</span></code>.  Anders ist dies, wenn man das Argument im Bogenmaß einsetzt. In
 diesem Beispiel haben wir übrigens auch ausgenutzt, dass das <code class="xref py py-mod docutils literal notranslate"><span class="pre">math</span></code>-Modul
-einige konstanten definiert, unter anderem eben die Kreiszahl π und die
+einige Konstanten definiert, unter anderem eben die Kreiszahl π und die
 eulersche Zahl e.</p>
-<p>Die Umrechnung zwischen Bogenmaß und Grad kann explizit mit einem Faktor <code class="docutils literal notranslate"><span class="pre">180/π</span></code>
+<p>Die Umrechnung zwischen Bogenmaß und Grad kann man explizit mit einem Faktor <code class="docutils literal notranslate"><span class="pre">180/π</span></code>
 vornehmen oder die Funktionen <code class="xref py py-func docutils literal notranslate"><span class="pre">degrees()</span></code> und <code class="xref py py-func docutils literal notranslate"><span class="pre">radians()</span></code> heranziehen.
 Letzteres kann für die Lesbarkeit hilfreich sein. Damit können wir unser obiges
 Beispiel für Argumente in Grad anpassen.</p>
@@ -1796,7 +1850,7 @@ durch die Funktion <code class="xref py py-func docutils literal notranslate"><s
 </div>
 </div>
 <p>Hier kommt es überhaupt nicht zur Berechnung des Arkustangens, da schon die Division
-fehlschlägt. Das andere Probleme besteht darin, dass man nicht zwischen einem Punkt
+fehlschlägt. Das andere Problem besteht darin, dass man nicht zwischen einem Punkt
 und dem am Ursprung gespiegelten Punkt unterscheiden kann.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -1834,7 +1888,7 @@ atan2(y, x, /)
 </div>
 </div>
 <p>Wichtig ist hier, dass das erste Argument der Zahl entspricht, die normalerweise im Zähler
-des Bruches stehen würde, bei uns also <code class="docutils literal notranslate"><span class="pre">y</span></code>. Unsere Beispiel würde dann folgendermaßen
+des Bruches stehen würde, bei uns also <code class="docutils literal notranslate"><span class="pre">y</span></code>. Unser Beispiel würde dann folgendermaßen
 aussehen:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -1886,7 +1940,7 @@ Code lesbarer zu machen.</p>
 </div>
 </div>
 </div>
-<p>Der Name dieser Funktion erklärt sich daraus, dass hier die Länge der Hypothenuse
+<p>Der Name dieser Funktion erklärt sich daraus, dass hier die Länge der Hypotenuse
 berechnet wird. Verwandt hiermit ist die <code class="xref py py-func docutils literal notranslate"><span class="pre">dist()</span></code>-Funktion, die den Abstand
 zweier Punkte berechnet. Sowohl <code class="xref py py-func docutils literal notranslate"><span class="pre">dist()</span></code> als auch <code class="xref py py-func docutils literal notranslate"><span class="pre">hypot()</span></code> funktionieren
 auch in mehr als zwei Dimensionen.</p>
@@ -1911,10 +1965,10 @@ erfordert mindestens Python 3.8.</p>
 </div>
 <p>Eine weitere wichtige Klasse von Funktionen, die vom <code class="xref py py-mod docutils literal notranslate"><span class="pre">math</span></code>-Modul zur Verfügung
 gestellt werden, sind die Logarithmen und die Exponentialfunktion. Hier muss man
-vor allem zwischen dem natürlichen Logarithmus, der häufig als „ln‟ geschrieben wird,
+vor allem zwischen dem natürlichen Logarithmus, der häufig als „ln“ geschrieben wird,
 und dem Zehner- oder dekadischen Logarithmus unterscheiden. In Python wird der natürliche
 Logarithmus mit Hilfe der <code class="xref py py-func docutils literal notranslate"><span class="pre">log()</span></code>-Funktion berechnet und für den dekadischen Logarithmus
-gibt es die <code class="xref py py-func docutils literal notranslate"><span class="pre">log10()</span></code>-Funktion. Die gleiche Namensbezeichnungen werden zum Beispiel
+gibt es die <code class="xref py py-func docutils literal notranslate"><span class="pre">log10()</span></code>-Funktion. Die gleichen Namensbezeichnungen werden zum Beispiel
 in C, Fortran und Julia verwendet.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -1968,7 +2022,7 @@ die <code class="xref py py-func docutils literal notranslate"><span class="pre"
 </div>
 <p>Mit Hilfe der führenden Terme der zugehörigen Taylorreihe wird deutlich, dass das Resultat
 der <code class="xref py py-func docutils literal notranslate"><span class="pre">expm1()</span></code>-Funktion das richtige ist. Die weiteren Terme sind zu klein, um einen
-Unterschied zu machen, und da sie positiv sind, würden Sie den Abstand zum Resultat der
+Unterschied zu machen, und da sie positiv sind, würden sie den Abstand zum Resultat der
 <code class="xref py py-func docutils literal notranslate"><span class="pre">exp()</span></code>-Funktion ohnehin nur weiter vergrößern.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -1985,7 +2039,7 @@ Unterschied zu machen, und da sie positiv sind, würden Sie den Abstand zum Resu
 </div>
 <p>In <a class="reference internal" href="#fig-expm1"><span class="std std-numref">Abb. 3.1</span></a> ist der Unterschied der beiden Berechnungsweisen als Funktion von x
 zu sehen. Die durchgezogene Linie ist mit der <code class="xref py py-func docutils literal notranslate"><span class="pre">expm1()</span></code>-Funktion berechnet. Sie läuft
-in korrekter Weise gegen den Grenzwerten, was man in dieser Auftragung daran sieht, dass
+in korrekter Weise gegen den Grenzwert, was man in dieser Auftragung daran sieht, dass
 die Abweichung <span class="math notranslate nohighlight">\(f(x)-1\)</span> vom Grenzwert gegen Null geht. Die blauen Punkte sind dagegen mit
 der <code class="xref py py-func docutils literal notranslate"><span class="pre">exp()</span></code>-Funktion berechnet. Hier sieht man deutliche Abweichungen unterhalb von
 <span class="math notranslate nohighlight">\(x \lesssim 10^{-8}\)</span>, die in der Praxis das gesuchte Ergebnis unter Umständen entscheidend
@@ -2015,7 +2069,7 @@ natürlichen Logarithmus die Funktion <code class="xref py py-func docutils lite
 </div>
 </div>
 </div>
-<p>Auch hier kann man sich durch Auswertung der führenden Term der Taylorreihe von</p>
+<p>Auch hier kann man sich durch Auswertung der führenden Terme der Taylorreihe von</p>
 <div class="math notranslate nohighlight">
 \[\log(1+x) = \sum_{n=1}^\infty\frac{(-1)^{n+1}x^n}{n}\]</div>
 <p>davon überzeugen, dass <code class="xref py py-func docutils literal notranslate"><span class="pre">log1p()</span></code> bis auf Rundungsfehler den korrekten Wert liefert.</p>
@@ -2036,7 +2090,7 @@ natürlichen Logarithmus die Funktion <code class="xref py py-func docutils lite
 <section id="komplexe-zahlen">
 <span id="complex"></span><h2><span class="section-number">3.4. </span>Komplexe Zahlen<a class="headerlink" href="#komplexe-zahlen" title="Link to this heading">#</a></h2>
 <p>Neben reellen Zahlen benötigt man immer wieder auch komplexe Zahlen. Dabei
-erzeugt man einen Imaginärteil durch Anhängen des Buchstabens <code class="docutils literal notranslate"><span class="pre">j</span></code> oder <code class="docutils literal notranslate"><span class="pre">J</span></code>, das
+erzeugt man einen Imaginärteil durch Anhängen des Buchstabens <code class="docutils literal notranslate"><span class="pre">j</span></code> oder <code class="docutils literal notranslate"><span class="pre">J</span></code>, den
 Ingenieure häufig statt des in der Mathematik und Physik üblichen <code class="docutils literal notranslate"><span class="pre">i</span></code> verwenden.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -2102,7 +2156,7 @@ beachten, dass die folgenden beiden Wege nicht zum Ziel führen.</p>
 <span class="g g-Whitespace">      </span><span class="mi">2</span> <span class="n">y</span> <span class="o">=</span> <span class="mi">9</span>
 <span class="ne">----&gt; </span><span class="mi">3</span> <span class="n">z</span> <span class="o">=</span> <span class="n">x</span><span class="o">+</span><span class="n">yj</span>
 
-<span class="ne">NameError</span>: name &#39;yj&#39; is not defined
+<span class="ne">NameError</span>: name 'yj' is not defined
 </pre></div>
 </div>
 </div>
@@ -2140,7 +2194,7 @@ undefinierte Variable angesehen und so erklärt sich dann auch die Fehlermeldung
 <span class="n">Cell</span> <span class="n">In</span><span class="p">[</span><span class="mi">64</span><span class="p">],</span> <span class="n">line</span> <span class="mi">1</span>
 <span class="ne">----&gt; </span><span class="mi">1</span> <span class="n">z</span> <span class="o">=</span> <span class="n">x</span><span class="o">+</span><span class="n">y</span><span class="o">*</span><span class="n">j</span>
 
-<span class="ne">NameError</span>: name &#39;j&#39; is not defined
+<span class="ne">NameError</span>: name 'j' is not defined
 </pre></div>
 </div>
 </div>
@@ -2282,19 +2336,20 @@ FUNCTIONS
         Determine whether two complex numbers are close in value.
 
           rel_tol
-            maximum difference for being considered &quot;close&quot;, relative to the
+            maximum difference for being considered "close", relative to the
             magnitude of the input values
           abs_tol
-            maximum difference for being considered &quot;close&quot;, regardless of the
+            maximum difference for being considered "close", regardless of the
             magnitude of the input values
 
         Return True if a is close in value to b, and False otherwise.
 
-        For the values to be considered close, the difference between them must be
-        smaller than at least one of the tolerances.
+        For the values to be considered close, the difference between them must
+        be smaller than at least one of the tolerances.
 
-        -inf, inf and NaN behave similarly to the IEEE 754 Standard. That is, NaN is
-        not close to anything, even itself. inf and -inf are only close to themselves.
+        -inf, inf and NaN behave similarly to the IEEE 754 Standard.  That is,
+        NaN is not close to anything, even itself. inf and -inf are only close
+        to themselves.
 
     isfinite(z, /)
         Return True if both the real and imaginary parts of z are finite, else False.
@@ -2308,7 +2363,8 @@ FUNCTIONS
     log(z, base=&lt;unrepresentable&gt;, /)
         log(z[, base]) -&gt; the logarithm of z to the given base.
 
-        If the base is not specified, returns the natural logarithm (base e) of z.
+        If the base is not specified, returns the natural logarithm (base e)
+        of z.
 
     log10(z, /)
         Return the base-10 logarithm of z.
@@ -2374,8 +2430,8 @@ importieren:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span><span class="o">,</span><span class="w"> </span><span class="nn">cmath</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;reelle Exponentialfunktion:   </span><span class="si">{</span><span class="n">math</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;komplexe Exponentialfunktion: </span><span class="si">{</span><span class="n">cmath</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="mf">0.25</span><span class="n">j</span><span class="o">*</span><span class="n">math</span><span class="o">.</span><span class="n">pi</span><span class="p">)</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'reelle Exponentialfunktion:   </span><span class="si">{</span><span class="n">math</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'komplexe Exponentialfunktion: </span><span class="si">{</span><span class="n">cmath</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="mf">0.25</span><span class="n">j</span><span class="o">*</span><span class="n">math</span><span class="o">.</span><span class="n">pi</span><span class="p">)</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -2388,14 +2444,14 @@ komplexe Exponentialfunktion: (0.7071067811865476+0.7071067811865475j)
 </div>
 <p>Bei dieser Art des Imports ist durch die Notwendigkeit, das Modul anzugeben,
 immer klar, um welche Funktion es sich handelt.</p>
-<p>Eine andere Möglichkeit wäre ein Umbenennung von einer der beiden Funktionen,
-wobei der Name nicht zwingend <code class="docutils literal notranslate"><span class="pre">cexp</span></code> sein müsste..</p>
+<p>Eine andere Möglichkeit wäre eine Umbenennung von einer der beiden Funktionen,
+wobei der Name nicht zwingend <code class="docutils literal notranslate"><span class="pre">cexp</span></code> sein müsste.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">math</span><span class="w"> </span><span class="kn">import</span> <span class="n">exp</span><span class="p">,</span> <span class="n">pi</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">cmath</span><span class="w"> </span><span class="kn">import</span> <span class="n">exp</span> <span class="k">as</span> <span class="n">cexp</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;reelle Exponentialfunktion:   </span><span class="si">{</span><span class="n">exp</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;komplexe Exponentialfunktion: </span><span class="si">{</span><span class="n">cexp</span><span class="p">(</span><span class="mf">0.25</span><span class="n">j</span><span class="o">*</span><span class="n">math</span><span class="o">.</span><span class="n">pi</span><span class="p">)</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'reelle Exponentialfunktion:   </span><span class="si">{</span><span class="n">exp</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'komplexe Exponentialfunktion: </span><span class="si">{</span><span class="n">cexp</span><span class="p">(</span><span class="mf">0.25</span><span class="n">j</span><span class="o">*</span><span class="n">math</span><span class="o">.</span><span class="n">pi</span><span class="p">)</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -2409,7 +2465,7 @@ komplexe Exponentialfunktion: (0.7071067811865476+0.7071067811865475j)
 <div class="admonition-frage admonition">
 <p class="admonition-title">Frage</p>
 <p>Welche Funktion wird verwendet, wenn man nacheinander die Funktion
-<code class="xref py py-func docutils literal notranslate"><span class="pre">exp()</span></code> aus dem Modul <code class="xref py py-mod docutils literal notranslate"><span class="pre">math</span></code> und aus dem Modul <code class="xref py py-mod docutils literal notranslate"><span class="pre">cmath</span></code> importiert
+<code class="xref py py-func docutils literal notranslate"><span class="pre">exp()</span></code> aus dem Modul <code class="xref py py-mod docutils literal notranslate"><span class="pre">math</span></code> und aus dem Modul <code class="xref py py-mod docutils literal notranslate"><span class="pre">cmath</span></code> importiert,
 ohne wie im vorigen Beispiel eine Umbenennung durchzuführen? Probieren Sie es
 einfach mal aus.</p>
 </div>
@@ -2463,7 +2519,7 @@ der noch nicht einmal Umlaute kennt, den ISO-8859-1-Standard, der diesen
 Mangel behebt, aber dennoch im Umfang sehr beschränkt ist, bis hin zum
 Unicode-Standard, der mehr als hunderttausend Zeichen umfasst. Für den
 Unicode-Standard gibt es wiederum verschiedene Codierungen, insbesondere die in
-der westlichen Welt sinnvolle UTF-8-Kodierung. Etwas mehr Details zu diesem
+der westlichen Welt sinnvolle UTF-8-Codierung. Etwas mehr Details zu diesem
 Thema sind im <a class="reference internal" href="unicode.html#appendixunicode"><span class="std std-numref">Kapitel 12</span></a> zu finden.</p>
 <aside class="margin sidebar">
 <p class="sidebar-title"></p>
@@ -2477,7 +2533,7 @@ Thema sind im <a class="reference internal" href="unicode.html#appendixunicode">
 dass Buchstaben in Bezeichnern alle Zeichen sein können, die im
 Unicode-Standard als Buchstaben angesehen werden, also neben Umlauten zum
 Beispiel auch griechische Zeichen. Ob es wirklich sinnvoll ist, Buchstaben von
-außerhalb des Bereiche <code class="docutils literal notranslate"><span class="pre">A-Z</span></code> und <code class="docutils literal notranslate"><span class="pre">a-z</span></code> zu verwenden, sollte man sich im
+außerhalb des Bereichs <code class="docutils literal notranslate"><span class="pre">A-Z</span></code> und <code class="docutils literal notranslate"><span class="pre">a-z</span></code> zu verwenden, sollte man sich im
 Einzelfall gut überlegen. Man muss sich nur vor Augen halten, was es für Folgen
 hätte, wenn man ein Programm analysieren müsste, das unter Verwendung von
 chinesischen Schriftzeichen geschrieben wurde. Auch wenn das folgende Beispiel
@@ -2531,7 +2587,7 @@ aussagekräftige Bezeichner zu verwenden, auch wenn diese im Allgemeinen etwas
 länger ausfallen. Dabei kann es sinnvoll sein, einen Bezeichner aus mehreren
 Wörtern zusammenzusetzen. Um die einzelnen Bestandteile erkennen zu können,
 sind verschiedene Varianten üblich. Man kann zur Trennung einen Unterstrich
-verwenden, z.B. <code class="docutils literal notranslate"><span class="pre">sortiere_liste</span></code>. Alternativ kann man neue Worte mit einem
+verwenden, z.B. <code class="docutils literal notranslate"><span class="pre">sortiere_liste</span></code>. Alternativ kann man neue Wörter mit einem
 Großbuchstaben beginnen, wobei der erste Buchstabe des Bezeichners groß oder
 klein geschrieben werden kann, z.B. <code class="docutils literal notranslate"><span class="pre">sortiereListe</span></code> oder <code class="docutils literal notranslate"><span class="pre">SortiereListe</span></code>.
 Im ersten Fall spricht man von <em>mixedCase</em>, im zweiten Fall von <em>CamelCase</em>, da
@@ -2549,7 +2605,7 @@ können, ist das Ergebnis der reservierten Schlüsselwörter.</p>
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">keyword</span><span class="w"> </span><span class="kn">import</span> <span class="n">kwlist</span>
 
 <span class="k">for</span> <span class="n">nr</span><span class="p">,</span> <span class="n">kw</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">kwlist</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">kw</span><span class="si">:</span><span class="s1">&lt;16s</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s1">&#39;&#39;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">kw</span><span class="si">:</span><span class="s1">&lt;16s</span><span class="si">}</span><span class="s1">'</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span>
     <span class="k">if</span> <span class="n">nr</span> <span class="o">%</span> <span class="mi">5</span> <span class="o">==</span> <span class="mi">4</span><span class="p">:</span>
         <span class="nb">print</span><span class="p">()</span>
 </pre></div>
@@ -2571,7 +2627,7 @@ return          try             while           with            yield
 <p class="admonition-title">Wichtiger Hinweis</p>
 <p>Da griechische Buchstaben in der Physik relativ häufig sind, ist
 insbesondere darauf zu achten, dass <code class="docutils literal notranslate"><span class="pre">lambda</span></code> reserviert ist. Der Grund hierfür
-liegt darin, dass Python so genannte Lambdafunktionen zur Verfügung stellt, die
+liegt darin, dass Python sogenannte Lambda-Funktionen zur Verfügung stellt, die
 wir im <a class="reference internal" href="funktionen.html#lambdafunktionen"><span class="std std-numref">Kapitel 5.6</span></a> diskutieren werden.</p>
 </div>
 <p>Variablen kann nun ein Wert zugewiesen werden. Die Zuweisung wird dabei durch
@@ -2579,9 +2635,9 @@ ein Gleichheitszeichen gekennzeichnet.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="mi">1</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;nach der ersten Zuweisung:  x = </span><span class="si">{</span><span class="n">x</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'nach der ersten Zuweisung:  x = </span><span class="si">{</span><span class="n">x</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 <span class="n">x</span> <span class="o">=</span> <span class="n">x</span> <span class="o">+</span> <span class="mi">1</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;nach der zweiten Zuweisung: x = </span><span class="si">{</span><span class="n">x</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'nach der zweiten Zuweisung: x = </span><span class="si">{</span><span class="n">x</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -2600,7 +2656,7 @@ der rechten Seite des Gleichheitszeichens ausgewertet. Zu diesem Zeitpunkt hat
 <code class="docutils literal notranslate"><span class="pre">x</span></code> noch den Wert 1, so dass sich nach der Addition der Wert 2 ergibt. Dieser
 Wert wird anschließend der Variablen <code class="docutils literal notranslate"><span class="pre">x</span></code> zugewiesen, die nun den Wert 2 besitzt.
 Die Zuweisung ist also eher als <code class="docutils literal notranslate"><span class="pre">x+1</span></code> → <code class="docutils literal notranslate"><span class="pre">x</span></code> zu verstehen.</p>
-<p>Sich die zeitliche Abfolge von Zuweisungen klar zu machen, ist zum Beispiel wichtig,
+<p>Sich die zeitliche Abfolge von Zuweisungen klarzumachen, ist zum Beispiel wichtig,
 wenn man zwei Werte vertauschen möchte. Im folgenden Beispiel weisen wir der Variable
 <code class="docutils literal notranslate"><span class="pre">x</span></code> den Wert 1 zu und der Variable <code class="docutils literal notranslate"><span class="pre">y</span></code> den Wert 2. Wir möchten die beiden Werte nun
 vertauschen, so dass <code class="docutils literal notranslate"><span class="pre">x</span></code> den Wert 2 bekommt und <code class="docutils literal notranslate"><span class="pre">y</span></code> den Wert 1. Das soll unabhängig
@@ -2665,8 +2721,8 @@ zuzuweisen, der in <code class="docutils literal notranslate"><span class="pre">
 </div>
 </div>
 </div>
-<p>Dies Lösung vermeidet die Einführung einer weiteren Variablen und erfordert auch keine
-drei Zeile Code, deren Funktion man erst analysieren muss. Vielmehr stellt die dritte
+<p>Diese Lösung vermeidet die Einführung einer weiteren Variablen und erfordert auch keine
+drei Zeilen Code, deren Funktion man erst analysieren muss. Vielmehr stellt die dritte
 Zeile sehr kompakt dar, was passiert. Genau genommen wird hier ein aus zwei Variablen
 bestehendes Tupel einem anderen Tupel zugewiesen. Dies geschieht parallel, so dass es
 zu keiner unerwünschten Überschreibung wie zuvor kommen kann. Ein Tupel ist ein
@@ -2681,7 +2737,7 @@ an die wesentlichen der in PEP 8 enthaltenen Empfehlungen zu halten, um anderen
 Personen das Lesen des Codes zu erleichtern.</p>
 <p>Eine weitere Empfehlung lautet, eine Zeilenlänge von 79 Zeichen nicht zu
 überschreiten, auch wenn diese Vorgabe in Zeiten großer Bildschirme nicht mehr
-ganz so streng gesehen wird Bei überlangen Zeilen kann man mit einem Backslash
+ganz so streng gesehen wird. Bei überlangen Zeilen kann man mit einem Backslash
 (<code class="docutils literal notranslate"><span class="pre">\</span></code>) am Zeilenende eine Fortsetzungszeile erzeugen. In gewissen Fällen erkennt der
 Python-Interpreter, dass eine Fortsetzungszeile folgen muss, so dass dann der
 Backslash entfallen kann. Dies ist insbesondere der Fall, wenn in einer Zeile
@@ -2730,8 +2786,8 @@ zugehörigen schließenden Klammer liest.</p>
 <h2><span class="section-number">3.6. </span>Wahrheitswerte<a class="headerlink" href="#wahrheitswerte" title="Link to this heading">#</a></h2>
 <p>Im <a class="reference internal" href="vorschau.html#vorschau"><span class="std std-numref">Kapitel 2</span></a> hatten wir schon gesehen, dass man den Ablauf eines
 Programms in Abhängigkeit davon beeinflussen kann, ob eine bestimmte Bedingung
-erfüllt ist oder nicht. In diesem Zusammenhang spielen Wahrheitswerte oder so
-genannte boolesche Variable eine Rolle.</p>
+erfüllt ist oder nicht. In diesem Zusammenhang spielen Wahrheitswerte oder
+sogenannte boolesche Variablen eine Rolle.</p>
 <p>Mit einem Wahrheitswert kann die Gültigkeit einer Aussage mit »wahr« oder
 »falsch« spezifiziert werden.  Mögliche Werte in Python sind entsprechend
 <code class="docutils literal notranslate"><span class="pre">True</span></code> und <code class="docutils literal notranslate"><span class="pre">False</span></code>, wobei die Großschreibung des ersten Zeichens wichtig
@@ -2794,7 +2850,7 @@ Wahrheitswert <code class="docutils literal notranslate"><span class="pre">True<
 </div>
 </div>
 </div>
-<p>Die <code class="docutils literal notranslate"><span class="pre">or</span></code>-Operation ergibt <code class="docutils literal notranslate"><span class="pre">True</span></code> wenn mindestens einer der beiden beteiligten Ausdrücke
+<p>Die <code class="docutils literal notranslate"><span class="pre">or</span></code>-Operation ergibt <code class="docutils literal notranslate"><span class="pre">True</span></code>, wenn mindestens einer der beiden beteiligten Ausdrücke
 den Wahrheitswert <code class="docutils literal notranslate"><span class="pre">True</span></code> hat. Diese Operation muss vom exklusiven Oder unterschieden werden,
 das nur <code class="docutils literal notranslate"><span class="pre">True</span></code> ergibt, wenn genau einer der beiden Wahrheitswerte gleich <code class="docutils literal notranslate"><span class="pre">True</span></code> ist.</p>
 <div class="cell docutils container">
@@ -2809,7 +2865,7 @@ das nur <code class="docutils literal notranslate"><span class="pre">True</span>
 </div>
 </div>
 </div>
-<p>Logische Ausdrücke werden in Python von links nach rechts ausgewertet und zwar
+<p>Logische Ausdrücke werden in Python von links nach rechts ausgewertet, und zwar
 nur so weit, wie es für die Entscheidung über den Wahrheitswert erforderlich ist.
 Dies wird in dem folgenden Beispiel illustriert. Im ersten Fall steht das Ergebnis der
 <code class="docutils literal notranslate"><span class="pre">or</span></code>-Verknüpfung schon dadurch fest, dass <code class="docutils literal notranslate"><span class="pre">x</span></code> gleich <code class="docutils literal notranslate"><span class="pre">True</span></code> ist, so dass die Division
@@ -2920,14 +2976,14 @@ bekannten Folgen einer Division durch Null.</p>
 <p>Ein beliebter Fehler besteht darin, beim Test auf Gleichheit nur eines
 statt zwei Gleichheitszeichen zu verwenden.</p>
 </div>
-<p>In Python kann man Vergleichsoperation auch verketten wie das folgende Beispiel zeigt.</p>
+<p>In Python kann man Vergleichsoperationen auch verketten, wie das folgende Beispiel zeigt.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">10</span><span class="p">):</span>
     <span class="k">if</span> <span class="mi">2</span> <span class="o">&lt;=</span> <span class="n">n</span> <span class="o">&lt;=</span> <span class="mi">5</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ✓&#39;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ✓'</span><span class="p">)</span>
     <span class="k">else</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ✗&#39;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s1"> ✗'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -2979,7 +3035,7 @@ Gleitkommazahlen eine vertretbare Schwelle unterschreitet.</p>
 </div>
 </div>
 <p>In diesem Zusammenhang kann auch die Funktion <code class="xref py py-func docutils literal notranslate"><span class="pre">isclose()</span></code> aus dem <code class="xref py py-mod docutils literal notranslate"><span class="pre">math</span></code>-Modul
-hilfreich sein, das sowohl absolute als auch relative Abweichungen berücksichtigen kann.</p>
+hilfreich sein, die sowohl absolute als auch relative Abweichungen berücksichtigen kann.</p>
 <div class="cell tag_output_scroll docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
@@ -2994,10 +3050,10 @@ isclose(a, b, *, rel_tol=1e-09, abs_tol=0.0)
     Determine whether two floating-point numbers are close in value.
 
       rel_tol
-        maximum difference for being considered &quot;close&quot;, relative to the
+        maximum difference for being considered "close", relative to the
         magnitude of the input values
       abs_tol
-        maximum difference for being considered &quot;close&quot;, regardless of the
+        maximum difference for being considered "close", regardless of the
         magnitude of the input values
 
     Return True if a is close in value to b, and False otherwise.
@@ -3017,7 +3073,7 @@ isclose(a, b, *, rel_tol=1e-09, abs_tol=0.0)
 <span id="formatierung"></span><h2><span class="section-number">3.7. </span>Formatierung von Ausgaben<a class="headerlink" href="#formatierung-von-ausgaben" title="Link to this heading">#</a></h2>
 <p>Wenn man ein Programm ausführt, möchte man in den meisten Fällen eine Ausgabe
 haben, die im einfachsten Fall auf dem Bildschirm erfolgen kann. In den
-Codezellen eines Jupyter Notebooks, wie wir sie in diesem Manuskript verwenden,
+Codezellen eines Jupyter-Notebooks, wie wir sie in diesem Manuskript verwenden,
 kann man am Ende der Zelle einfach eine Variable oder einen Ausdruck
 hinschreiben. Dieser wird ausgewertet und das Ergebnis ausgegeben. Dabei
 handelt es sich zwar um eine bequeme Art der Ausgabe, die aber in Python im
@@ -3033,7 +3089,7 @@ numerischen Datentypen, die wir zu Beginn dieses Kapitels eingeführt hatten, m�
 man unter Umständen in der Lage sein, die Zahl der Nachkommastellen festzulegen oder
 eine Exponentialschreibweise zu wählen.</p>
 <p>Die Möglichkeit, das Format der Ausgabe festzulegen, ist zumindest in allen für
-das wissenschaftliche Arbeiten relevanten Programmiersprache gegeben. Die
+das wissenschaftliche Arbeiten relevanten Programmiersprachen gegeben. Die
 Beschreibung des Formats funktioniert typischerweise mit Hilfe eines <em>format
 strings</em>, der in den verschiedenen Programmiersprachen ähnlich aufgebaut ist,
 auch wenn es im Detail durchaus Unterschiede geben kann. Wie die auszugebenden
@@ -3060,15 +3116,15 @@ Zeichenkette zu verstehen.</p>
 </div>
 </div>
 </div>
-<p>Die Zeile 3, die zur ersten Ausgabezeile führt, zeigt, dass in er
+<p>Die Zeile 3, die zur ersten Ausgabezeile führt, zeigt, dass man in der
 <code class="xref py py-func docutils literal notranslate"><span class="pre">print()</span></code>-Funktion nicht nur Variablen angeben kann, sondern auch ganze
 Ausdrücke, wie hier das Quadrat der Variablen <code class="docutils literal notranslate"><span class="pre">x</span></code>. Daneben ist es möglich,
-mehrere Variable gleichzeitig auszugeben. Dazu werden diese im Argument der
+mehrere Variablen gleichzeitig auszugeben. Dazu werden diese im Argument der
 <code class="xref py py-func docutils literal notranslate"><span class="pre">print()</span></code>-Funktion durch ein Komma getrennt. Das Leerzeichen nach dem Komma
 ist für Python nicht relevant, verbessert aber die Lesbarkeit des Codes und ist
 daher üblich. Auf jeden Fall wird Python in der Ausgabe zwischen den Werten der
 beiden Variablen immer ein Leerzeichen setzen.</p>
-<p>Um die Bedeutung der ausgegebenen Wert anzudeuten, möchte man häufig gerne noch
+<p>Um die Bedeutung der ausgegebenen Werte anzudeuten, möchte man häufig gerne noch
 einen Text ausgeben. Im einfachsten Fall kann man diesen Text einfach als
 weiteres Argument der <code class="xref py py-func docutils literal notranslate"><span class="pre">print()</span></code>-Funktion in Form einer Zeichenkette
 angeben. Zeichenketten werden wir erst im <a class="reference internal" href="sequenzen.html#strings"><span class="std std-numref">Kapitel 6.3</span></a> genauer besprechen.
@@ -3078,7 +3134,7 @@ auch einfache Anführungszeichen (<code class="docutils literal notranslate"><sp
 Zeichenkette das gleiche Zeichen verwendet wird.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Näherung für π/3:&quot;</span><span class="p">,</span> <span class="n">y</span><span class="o">/</span><span class="mi">3</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"Näherung für π/3:"</span><span class="p">,</span> <span class="n">y</span><span class="o">/</span><span class="mi">3</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -3094,7 +3150,7 @@ dass man beispielsweise die Zahl der Nachkommastellen kontrollieren will. In uns
 Beispiel wäre eine Beschränkung auf fünf Nachkommastellen sinnvoll.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Näherung für π/3: </span><span class="si">{</span><span class="n">y</span><span class="o">/</span><span class="mi">3</span><span class="si">:</span><span class="s2">.5f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Näherung für π/3: </span><span class="si">{</span><span class="n">y</span><span class="o">/</span><span class="mi">3</span><span class="si">:</span><span class="s2">.5f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -3107,12 +3163,12 @@ Beispiel wäre eine Beschränkung auf fünf Nachkommastellen sinnvoll.</p>
 <p>Bevor wir das Vorgehen bei der Formatierung in Python systematischer
 diskutieren, sehen wir uns zunächst das Argument der <code class="xref py py-func docutils literal notranslate"><span class="pre">print()</span></code>-Funktion in
 diesem Beispiel genauer an. Durch die Anführungszeichen wird die Zeichenkette
-begrenzt die ausgegeben wird. Um diese Zeichenkette als f-String zu kennzeichnen,
+begrenzt, die ausgegeben wird. Um diese Zeichenkette als f-String zu kennzeichnen,
 muss ein <code class="docutils literal notranslate"><span class="pre">f</span></code> vorangestellt werden. Die eigentliche Zeichenkette enthält zum einen
 einfach Text, wobei wir an dem griechischen Buchstaben sehen, dass wir im Prinzip
-beliebige Unicodezeichen in UTF-8-Kodierung angeben können.</p>
+beliebige Unicodezeichen in UTF-8-Codierung angeben können.</p>
 <p>Daneben enthält die Zeichenkette noch einen Teil, der durch geschweifte Klammern
-gekennzeichnet ist, und der eine von Python auszuwertenden Ausdruck sowie eine
+gekennzeichnet ist, und der einen von Python auszuwertenden Ausdruck sowie eine
 Formatierungsangabe enthält, die durch einen Doppelpunkt voneinander getrennt sind.
 Der <em>format string</em> lautet hier also <code class="docutils literal notranslate"><span class="pre">.5f</span></code> und gibt mit Hilfe des Buchstabens <code class="docutils literal notranslate"><span class="pre">f</span></code>,
 der für <em>float</em> steht, an, dass eine Gleitkommadarstellung gewünscht wird. Die <code class="docutils literal notranslate"><span class="pre">5</span></code>
@@ -3124,7 +3180,7 @@ gerundet.</p>
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="mi">2</span>
 <span class="n">power</span> <span class="o">=</span> <span class="mf">0.5</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">x</span><span class="si">}</span><span class="s2">**</span><span class="si">{</span><span class="n">power</span><span class="si">}</span><span class="s2"> = </span><span class="si">{</span><span class="n">x</span><span class="o">**</span><span class="n">power</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">x</span><span class="si">}</span><span class="s2">**</span><span class="si">{</span><span class="n">power</span><span class="si">}</span><span class="s2"> = </span><span class="si">{</span><span class="n">x</span><span class="o">**</span><span class="n">power</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -3147,10 +3203,10 @@ Wert einer Variablen auszugeben.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">myvar</span> <span class="o">=</span> <span class="mi">2</span><span class="o">**</span><span class="mf">0.5</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">myvar</span><span class="w"> </span><span class="si">= }</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">myvar</span><span class="w"> </span><span class="si">=}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">myvar</span><span class="si">= }</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">myvar</span><span class="si">=}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">myvar</span><span class="w"> </span><span class="si">= }</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">myvar</span><span class="w"> </span><span class="si">=}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">myvar</span><span class="si">= }</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">myvar</span><span class="si">=}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -3164,11 +3220,11 @@ myvar=1.4142135623730951
 </div>
 </div>
 <p>In diesem Beispiel wird deutlich, dass man die Ausgabe von Leerzeichen um das
-Gleichheitszeichen herum leicht beeinflussen kann. Für ältere Pythonversionen
-müsste man stattdessen den Variablennamen de facto zweimal angeben.</p>
+Gleichheitszeichen herum leicht beeinflussen kann. Früher musste man stattdessen den
+Variablennamen de facto zweimal angeben.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;myvar = </span><span class="si">{</span><span class="n">myvar</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"myvar = </span><span class="si">{</span><span class="n">myvar</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -3190,7 +3246,7 @@ wollen wir nun die ganze Breite der Ausgabe festlegen.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="mi">2</span><span class="o">**</span><span class="mf">0.5</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;|</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">6.3f</span><span class="si">}</span><span class="s2">|&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"|</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">6.3f</span><span class="si">}</span><span class="s2">|"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -3209,7 +3265,7 @@ Bleibt dann noch Platz, so wird dieser durch Leerzeichen aufgefüllt. Von
 der gesamten Feldbreite durch einen Punkt abgetrennt wird die Zahl der
 Nachkommastellen angegeben. In unserem Fall benötigt der Wert von <code class="docutils literal notranslate"><span class="pre">x</span></code> eine
 Vorkommastelle und drei Nachkommastellen. Zusammen mit dem Dezimalpunkt macht
-dies fünf Zeichen, so dass sich noch ein Leerzeichen ergibt. Das abschließend
+dies fünf Zeichen, so dass sich noch ein Leerzeichen ergibt. Das abschließende
 <code class="docutils literal notranslate"><span class="pre">f</span></code> gibt an, dass der Wert von <code class="docutils literal notranslate"><span class="pre">x</span></code> als Gleitkommazahl ausgegeben werden soll,
 also nicht in Exponentialschreibweise.</p>
 <p>Wählt man die Feldbreite zu klein, so wird zwar immer noch die gesamte Zahl
@@ -3217,7 +3273,7 @@ ausgegeben, aber untereinanderstehende Zahlen werden unter Umständen nicht
 mehr wie gewünscht zueinander ausgerichtet.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;|</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">4.3f</span><span class="si">}</span><span class="s2">|&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"|</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">4.3f</span><span class="si">}</span><span class="s2">|"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -3231,8 +3287,8 @@ mehr wie gewünscht zueinander ausgerichtet.</p>
 da dann immer die minimal benötigte Breite belegt wird.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">x</span><span class="o">**</span><span class="mi">7</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">x</span><span class="o">**</span><span class="mi">7</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -3247,15 +3303,15 @@ da dann immer die minimal benötigte Breite belegt wird.</p>
 man angeben, wie bei einer positiven Zahl verfahren wird. Durch Eingabe eines
 Pluszeichens, eines Leerzeichens oder eines Minuszeichens in der
 Formatierungsangabe wird für positive Zahlen ein Plus, ein Leerzeichen bzw. gar
-nichts ausgegeben wie die folgenden Beispiele zeigen.</p>
+nichts ausgegeben, wie die folgenden Beispiele zeigen.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;|</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">+4.2f</span><span class="si">}</span><span class="s2">|&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;|</span><span class="si">{</span><span class="o">-</span><span class="n">x</span><span class="si">:</span><span class="s2">+4.2f</span><span class="si">}</span><span class="s2">|&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;|</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2"> 4.2f</span><span class="si">}</span><span class="s2">|&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;|</span><span class="si">{</span><span class="o">-</span><span class="n">x</span><span class="si">:</span><span class="s2"> 4.2f</span><span class="si">}</span><span class="s2">|&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;|</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">-4.2f</span><span class="si">}</span><span class="s2">|&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;|</span><span class="si">{</span><span class="o">-</span><span class="n">x</span><span class="si">:</span><span class="s2">-4.2f</span><span class="si">}</span><span class="s2">|&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"|</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">+4.2f</span><span class="si">}</span><span class="s2">|"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"|</span><span class="si">{</span><span class="o">-</span><span class="n">x</span><span class="si">:</span><span class="s2">+4.2f</span><span class="si">}</span><span class="s2">|"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"|</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2"> 4.2f</span><span class="si">}</span><span class="s2">|"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"|</span><span class="si">{</span><span class="o">-</span><span class="n">x</span><span class="si">:</span><span class="s2"> 4.2f</span><span class="si">}</span><span class="s2">|"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"|</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">-4.2f</span><span class="si">}</span><span class="s2">|"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"|</span><span class="si">{</span><span class="o">-</span><span class="n">x</span><span class="si">:</span><span class="s2">-4.2f</span><span class="si">}</span><span class="s2">|"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -3277,9 +3333,9 @@ kleinen oder sehr großen Zahlen eine feste Anzahl von Nachkommastellen nicht
 unbedingt geeignet ist.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">10.8f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">x</span><span class="o">/</span><span class="mf">10e6</span><span class="si">:</span><span class="s2">10.8f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">x</span><span class="o">*</span><span class="mf">10e6</span><span class="si">:</span><span class="s2">10.8f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">10.8f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">x</span><span class="o">/</span><span class="mf">10e6</span><span class="si">:</span><span class="s2">10.8f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">x</span><span class="o">*</span><span class="mf">10e6</span><span class="si">:</span><span class="s2">10.8f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -3298,10 +3354,10 @@ Exponentialdarstellung zu verlangen, die man mit Hilfe des Buchstabens <code cla
 an Stelle des bisherigen <code class="docutils literal notranslate"><span class="pre">f</span></code> erhält.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;|</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">10.8e</span><span class="si">}</span><span class="s2">|&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;|</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">10.4e</span><span class="si">}</span><span class="s2">|&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;|</span><span class="si">{</span><span class="n">x</span><span class="o">/</span><span class="mf">10e6</span><span class="si">:</span><span class="s2">14.8e</span><span class="si">}</span><span class="s2">|&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;|</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">20.8e</span><span class="si">}</span><span class="s2">|&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"|</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">10.8e</span><span class="si">}</span><span class="s2">|"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"|</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">10.4e</span><span class="si">}</span><span class="s2">|"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"|</span><span class="si">{</span><span class="n">x</span><span class="o">/</span><span class="mf">10e6</span><span class="si">:</span><span class="s2">14.8e</span><span class="si">}</span><span class="s2">|"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"|</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">20.8e</span><span class="si">}</span><span class="s2">|"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -3334,10 +3390,10 @@ auszugebende Zahl hinreichend groß oder klein ist. Ein solches Verhalten
 erreicht man durch Angabe des Buchstabens <code class="docutils literal notranslate"><span class="pre">g</span></code>.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;|</span><span class="si">{</span><span class="n">x</span><span class="o">/</span><span class="mf">10e4</span><span class="si">:</span><span class="s2">15.8g</span><span class="si">}</span><span class="s2">|&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;|</span><span class="si">{</span><span class="n">x</span><span class="o">/</span><span class="mf">10e3</span><span class="si">:</span><span class="s2">15.8g</span><span class="si">}</span><span class="s2">|&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;|</span><span class="si">{</span><span class="n">x</span><span class="o">*</span><span class="mf">10e6</span><span class="si">:</span><span class="s2">15.8g</span><span class="si">}</span><span class="s2">|&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;|</span><span class="si">{</span><span class="n">x</span><span class="o">*</span><span class="mf">10e7</span><span class="si">:</span><span class="s2">15.8g</span><span class="si">}</span><span class="s2">|&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"|</span><span class="si">{</span><span class="n">x</span><span class="o">/</span><span class="mf">10e4</span><span class="si">:</span><span class="s2">15.8g</span><span class="si">}</span><span class="s2">|"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"|</span><span class="si">{</span><span class="n">x</span><span class="o">/</span><span class="mf">10e3</span><span class="si">:</span><span class="s2">15.8g</span><span class="si">}</span><span class="s2">|"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"|</span><span class="si">{</span><span class="n">x</span><span class="o">*</span><span class="mf">10e6</span><span class="si">:</span><span class="s2">15.8g</span><span class="si">}</span><span class="s2">|"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"|</span><span class="si">{</span><span class="n">x</span><span class="o">*</span><span class="mf">10e7</span><span class="si">:</span><span class="s2">15.8g</span><span class="si">}</span><span class="s2">|"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -3360,7 +3416,7 @@ nachlesen, die auch alle weiteren Aspekte der Formatierung detailliert beschreib
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">n</span> <span class="o">=</span> <span class="mi">42</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;|</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s2">|</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">5</span><span class="si">}</span><span class="s2">|</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">05</span><span class="si">}</span><span class="s2">|&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"|</span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s2">|</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">5</span><span class="si">}</span><span class="s2">|</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">05</span><span class="si">}</span><span class="s2">|"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -3379,7 +3435,7 @@ Zahlensystemen interessant sein. Python unterstützt insbesondere die Ausgabe im
 Binärformat (<code class="docutils literal notranslate"><span class="pre">b</span></code>), Oktalformat (<code class="docutils literal notranslate"><span class="pre">o</span></code>) und im Hexadezimalformat (<code class="docutils literal notranslate"><span class="pre">x</span></code>).</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;|</span><span class="si">{</span><span class="n">n</span><span class="si">:}</span><span class="s2">|</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">8b</span><span class="si">}</span><span class="s2">|</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">8o</span><span class="si">}</span><span class="s2">|</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">8x</span><span class="si">}</span><span class="s2">|</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">08b</span><span class="si">}</span><span class="s2">|&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"|</span><span class="si">{</span><span class="n">n</span><span class="si">:}</span><span class="s2">|</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">8b</span><span class="si">}</span><span class="s2">|</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">8o</span><span class="si">}</span><span class="s2">|</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">8x</span><span class="si">}</span><span class="s2">|</span><span class="si">{</span><span class="n">n</span><span class="si">:</span><span class="s2">08b</span><span class="si">}</span><span class="s2">|"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -3401,9 +3457,9 @@ jedoch nicht immer gewünscht und lässt sich mit Hilfe der Option <code class="
 beeinflussen. Folgendes Beispiel zeigt die Funktionsweise.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;x&quot;</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s2">&quot;..&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;x&quot;</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s2">&quot;&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;x&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s2">".."</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s2">""</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"x"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -3453,7 +3509,7 @@ Zusätzlich wird ein Zeilenumbruch erzeugt, da das Argument <code class="docutil
 <div class="prev-next-area">
     <a class="left-prev"
        href="vorschau.html"
-       title="previous page">
+       title="Vorherige Seite">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">zurück</p>
@@ -3462,7 +3518,7 @@ Zusätzlich wird ein Zeilenumbruch erzeugt, da das Argument <code class="docutil
     </a>
     <a class="right-next"
        href="kontrollstrukturen.html"
-       title="next page">
+       title="Nächste Seite">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">weiter</p>
         <p class="prev-next-title"><span class="section-number">4. </span>Kontrollstrukturen</p>
@@ -3476,15 +3532,17 @@ Zusätzlich wird ein Zeilenumbruch erzeugt, da das Argument <code class="docutil
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Inhalt
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ganze-zahlen">3.1. Ganze Zahlen</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#gleitkommazahlen">3.2. Gleitkommazahlen</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#funktionen-fur-reelle-zahlen">3.3. Funktionen für reelle Zahlen</a></li>
@@ -3516,7 +3574,7 @@ Durch Gert-Ludwig Ingold
 
   <p class="copyright">
     
-      © Copyright CC-BY.
+      © Copyright CC-BY
       <br/>
     
   </p>
@@ -3540,8 +3598,8 @@ Durch Gert-Ludwig Ingold
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>
