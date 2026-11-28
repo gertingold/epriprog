@@ -9,13 +9,13 @@ kernelspec:
 
 Ein Programm, das eine sinnvolle Aufgabe bearbeitet, wird immer in irgendeiner Weise
 kommunizieren, also Informationen entgegennehmen und insbesondere die Resultate
-ausgeben. Für beiden Prozesse sind verschiedene Szenarien denkbar.
+ausgeben. Für beide Prozesse sind verschiedene Szenarien denkbar.
 
 Im {numref}`vorschau` hatten wir bereits die {func}`input`-Funktion
 kennengelernt, die es erlaubt, aus dem Programm heraus den Benutzer um eine
 Eingabe zu bitten. Eine Alternative wäre die Angabe von Parametern direkt beim
 Aufruf des Programms von der Kommandozeile. Auch die Verwendung eines
-graphischen Benutzerinterfaces ist denkbar.
+grafischen Benutzerinterfaces ist denkbar.
 
 Bei komplexeren Problemstellungen ist es aber häufig nicht sinnvoll, alle
 Parameter per Hand einzugeben, und vor allem diesen Prozess beim Programmstart
@@ -26,7 +26,7 @@ aus dem Internet in das Programm zu laden.
 
 Auch die Ausgabe von Ergebnissen kann auf verschiedene Weise erfolgen. In unseren
 Beispielen haben wir bisher die Möglichkeit genutzt, Daten auf dem Bildschirm
-auszugeben. Benutzt man ein graphisches Benutzerinterface, könnte man auch dort
+auszugeben. Benutzt man ein grafisches Benutzerinterface, könnte man auch dort
 Informationen ausgeben. Größere Datenmengen wird man dagegen in den meisten Fällen
 in einer Datei abspeichern. Natürlich ist es auch möglich, die Ausgabe ins Internet
 zu senden, eine Aufgabe, die jeder Webserver erledigt.
@@ -48,7 +48,7 @@ knapp auf die Eingabe über die Kommandozeile und die Tastatur eingehen und auch
 noch einmal einen kurzen Blick auf die {func}`print`-Funktion werfen. Danach werden
 wir uns vor allem mit dem Lesen und Schreiben von Dateien beschäftigen. Für speziellere
 Aspekte werden wir in weiterführenden Hinweisen zeigen, dass Python für viele der
-potentiell anfallenden Aufgaben nützliche Module in der Standardbibliothek bereit hält.
+potentiell anfallenden Aufgaben nützliche Module in der Standardbibliothek bereithält.
 
 (commandline)=
 ## Eingabe über die Kommandozeile und die Tastatur
@@ -60,7 +60,7 @@ im Programmcode selbst zu definieren, hat den Nachteil, dass man zur Änderung e
 Parameters den Code verändern muss, was im Allgemeinen keine gute Idee ist, unter anderem
 weil man dabei vielleicht andere unbeabsichtigte Änderungen am Programm vornehmen könnte.
 
-Wir demonstrieren das Vorgehen mit einem kleinen Beispielprogramme namens
+Wir demonstrieren das Vorgehen mit einem kleinen Beispielprogramm namens
 `beispiel_1.py`, das einen vom Benutzer vorgegebenen Text mehrfach ausgeben kann. Das
 erste Argument beim Aufruf soll der Text sein, das zweite Argument gibt dann die
 Zahl der Wiederholungen an.
@@ -77,12 +77,12 @@ nmax = int(sys.argv[2])
 for n in range(nmax):
     print(str)
 ```
-Wir verwenden hier das `argv`-Attribute aus dem `sys`-Modul der Python-Standardbibliothek.
+Wir verwenden hier das `argv`-Attribut aus dem `sys`-Modul der Python-Standardbibliothek.
 Hierbei steht `argv` für *argument vector*. In Zeile 4 geben wir dieses Attribut zunächst
 aus, um zu sehen, was es alles enthält. Anschließend bestimmen wir aus zwei Einträgen in
 diesem Attribut in den Zeilen 5 und 6 den auszugebenden Text und die Zahl der Wiederholungen.
 
-Führen wir das Programm `beispiel_1.py` mit den Parametern `hallo` und `3` aus, so erhalten wir die
+Führen wir das Programm `beispiel_1.py` mit den Parametern `Hallo` und `3` aus, so erhalten wir die
 folgende Ausgabe.
 ```{code-block}
 ---
@@ -97,8 +97,8 @@ Hallo
 Zeile 1 gibt nach dem $-Prompt nochmals die Eingabe an, und dann folgt in den Zeilen 2 bis 5
 die erzeugte Ausgabe. In Zeile 2 sehen wir, dass `sys.argv` eine Liste enthält, deren erster
 Eintrag dem Namen des Python-Skripts entspricht, dem sich in den folgenden Einträgen die
-angegebenen Parameter anschließen. Wie wir sehen, sind die alle Einträge Zeichenketten. Damit
-erklärt sich, warum wir in Zeile 6 unseres Beispielskripts eine Umwandlung in einen Integer
+angegebenen Parameter anschließen. Wie wir sehen, sind alle Einträge Zeichenketten. Damit
+erklärt sich, warum wir in Zeile 6 unseres Beispielskripts eine Umwandlung in eine Integer
 vornehmen mussten. Die obigen Zeilen 3 bis 5 enthalten dann die erwartete Ausgabe, nämlich
 dreimal den Text `Hallo`.
 
@@ -106,7 +106,7 @@ dreimal den Text `Hallo`.
 Es kann vorkommen, dass die Zahl der Parameter deutlich größer ist als in unserem kleinen Beispiel
 und dass für eine Reihe von Parametern Defaultwerte definiert sind. Man wird dann meistens nur
 eine reduzierte Zahl von Parametern angeben, die entsprechend gekennzeichnet werden müssen, um
-eine eindeutige Zuordnung zu erlauben. Diese Situation ähnelt dem was wir im {numref}`kwargs`
+eine eindeutige Zuordnung zu erlauben. Diese Situation ähnelt dem, was wir im {numref}`kwargs`
 für Funktionsaufrufe mit Schlüsselworten und Defaultwerten kennengelernt hatten. In solchen
 Fällen ist es ratsam, sich das [`argparse`-Modul](https://docs.python.org/3/library/argparse.html)
 der Python-Standardbibliothek anzusehen. Da dieses Modul relativ komplexe Möglichkeiten bietet, steht
@@ -140,7 +140,7 @@ for n in range(nmax):
     print(str)
 ```
 Nach dem Aufruf des Programms werden nun die Parameter abgefragt, wobei die Anzahl der
-Wiederholungen wiederum in einen Integer umgewandelt werden muss. Anschließend erfolgt
+Wiederholungen wiederum in eine Integer umgewandelt werden muss. Anschließend erfolgt
 die mehrfache Ausgabe des eingegebenen Textes.
 ```{code-block}
 $ python beispiel_2.py
@@ -152,12 +152,12 @@ Hallo
 ```
 Wir haben uns hier darauf beschränkt, das grundsätzliche Vorgehen zu demonstrieren. In der
 Praxis wäre es natürlich in beiden Beispielen sinnvoll, Fehler abzufangen, zum Beispiel
-für den Fall, dass sich die eingegebene Anzahl der Wiederholungen nicht in einen Integer
+für den Fall, dass sich die eingegebene Anzahl der Wiederholungen nicht in eine Integer
 umwandeln lässt.
 
 ```{admonition} Weiterführender Hinweis
 Möchte man Parameter nicht auf der Kommandozeile oder allgemein in einem Terminalfenster
-eingeben, sondern über eine graphische Benutzeroberfläche, so kann man sich in Python
+eingeben, sondern über eine grafische Benutzeroberfläche, so kann man sich in Python
 Unterstützung in der Standardbibliothek in Form des
 [`tkinter`-Moduls](https://docs.python.org/3/library/tkinter.html) holen.
 ```
@@ -166,7 +166,7 @@ Nachdem wir uns bis jetzt auf die Eingabe konzentriert haben, wollen wir uns abs
 noch kurz der Ausgabe mit Hilfe der {func}`print`-Funktion zuwenden. Diese Funktion 
 haben wir schon bei verschiedensten Gelegenheiten verwendet. Im {numref}`formatierung`
 hatten wir unter anderem auch gesehen, dass der standardmäßige Zeilenumbruch am Ende
-der Ausgabe, durch den Parameter `end` durch eine andere Ausgabe ersetzt werden kann.
+der Ausgabe durch den Parameter `end` durch eine andere Ausgabe ersetzt werden kann.
 
 Wir wollen die print-Funktion nun nutzen, um einen allgemeinen Aspekt der
 Ausgabe von Daten zu besprechen, der in der Praxis gelegentlich wichtig sein
@@ -215,7 +215,7 @@ Teil numerische Information enthält.
 
 Genauso wie man ein Buch, nachdem man Teile oder den gesamten Inhalt gelesen hat, wieder
 zuschlägt, sollte man auch eine Datei schließen. Im Prinzip wird dies von modernen
-Betriebssystemen notfalls erledigt, aber es ist keine gute Praxis darauf zu hoffen,
+Betriebssystemen notfalls erledigt, aber es ist keine gute Praxis, darauf zu hoffen,
 dass jemand anderes für einen die Aufräumarbeit erledigt. Problematisch würde dies vor
 allem, wenn man viele Bücher gleichzeitig aufschlägt oder viele Dateien gleichzeitig
 öffnet.
@@ -252,9 +252,9 @@ in der `open`-Anweisung tun. Da der Default aber der Lesezugriff ist, ist dies
 nicht unbedingt erforderlich.
 
 Schließlich ist noch die Textkodierung festgelegt. Standardmäßig wird die vom
-Betriebssystem bevorzugte Kodierung verwendet, die in unserem Fall die
-UTF-8-Kodierung ist, wie es heutzutage auf den meisten Systemen der Fall sein
-dürfte. Sollte der zu lesende Text in einer anderen Kodierung vorliegen, so muss
+Betriebssystem bevorzugte Codierung verwendet, die in unserem Fall die
+UTF-8-Codierung ist, wie es heutzutage auf den meisten Systemen der Fall sein
+dürfte. Sollte der zu lesende Text in einer anderen Codierung vorliegen, so muss
 man das `encoding`-Argument in der `open`-Anweisung entsprechend setzen.
 
 Der Versuch, eine Datei zum Lesen zu öffnen, die überhaupt nicht existiert, führt
@@ -279,9 +279,9 @@ inhalt
 Wie wir sehen, wird der gesamte Inhalt in eine Zeichenkette geladen, wobei
 die Zeilenumbrüche jeweils an dem Steuerzeichen `\n` erkennbar sind. Um diese
 Steuerzeichen deutlich zu machen, haben wir hier nicht die {func}`print`-Funktion
-zu Ausgabe verwendet.
+zur Ausgabe verwendet.
 
-Eine bequeme Methode, um diese Zeichenkette in einzelnen Zeilen zu zerlegen
+Eine bequeme Methode, um diese Zeichenkette in einzelne Zeilen zu zerlegen
 stellt die {func}`splitlines`-Methode bereit.
 ```{code-cell} python
 print(inhalt.splitlines())
@@ -305,7 +305,7 @@ aber diese Möglichkeiten werden bei Textdateien eigentlich nicht benötigt, da
 wir ja die gesamte Datei bereits eingelesen haben und damit arbeiten können.
 
 Da wir noch weitere Möglichkeiten demonstrieren wollen, Daten einzulesen, schließen
-wir zunächst die Datei wieder um sie dann erneut zu öffnen.
+wir zunächst die Datei wieder, um sie dann erneut zu öffnen.
 ```{code-cell} python
 datei.close()
 print(datei.closed)
@@ -337,7 +337,7 @@ with open('foo.dat') as datei:
 Wir erkennen die gewohnte Struktur mit einem Schlüsselwort, das hier `with` lautet,
 und einem Doppelpunkt am Ende der Zeile. Der darauf folgende eingerückte Block
 läuft unter Kontrolle des Kontext-Managers, und es ist sichergestellt, dass am
-Ende des Blocks die Datei geschlossen wird. Neu ist in der erste Zeile die
+Ende des Blocks die Datei geschlossen wird. Neu ist in der ersten Zeile die
 Konstruktion, die das Ergebnis der `open`-Anweisung mit Hilfe des Schlüsselworts
 `as` der Variablen `datei` zuweist.
 
@@ -375,12 +375,12 @@ diesem Fall konkret auf das
 [`csv`-Modul](https://docs.python.org/3/library/csv.html). Eine
 Programmbibliothek, die diverse Eingabeformate einlesen kann und für das
 Verarbeiten von strukturierten Daten in Python besonders gut geeignet ist, ist
-[Pandas](https://pandas.pydata.org/).
+[pandas](https://pandas.pydata.org/).
 
 ```{admonition} Weiterführender Hinweis
 Große Mengen strukturierter Daten werden heute häufig im HDF5-Format gespeichert.
-Dieses kann von [Pandas](https://pandas.pydata.org/) gelesen werden. Wenn man
-Pandas jedoch nicht zur Weiterverarbeitung der Daten verwenden möchte, ist es
+Dieses kann von [pandas](https://pandas.pydata.org/) gelesen werden. Wenn man
+pandas jedoch nicht zur Weiterverarbeitung der Daten verwenden möchte, ist es
 sinnvoll, sich das [`h5py`-Paket](https://www.h5py.org/) anzusehen.
 
 Anstatt Parameter wie in {numref}`commandline` beschrieben an ein Programm zu
@@ -391,8 +391,8 @@ zur Verfügung.
 
 Beliebte Formate für den Datenaustausch sind unter anderem XML (*eXtensible
 Markup Language*) und JSON (*JavaScript Object Notation*). Auch diese
-unterstützt Python in der Standardbibliothek mit einer Reihe von [XML
-verarbeitenden Modulen](https://docs.python.org/3/library/xml.html)
+unterstützt Python in der Standardbibliothek mit einer Reihe von
+[XML-verarbeitenden Modulen](https://docs.python.org/3/library/xml.html)
 beziehungsweise dem
 [`json`-Modul](https://docs.python.org/3/library/json.html).
 
@@ -404,7 +404,7 @@ sondern auch das Schreiben.
 
 Genauso wie für das Lesen aus Dateien muss man zum Schreiben in eine
 Datei diese zunächst öffnen. Hat man das Schreiben beendet, so sollte
-die Datei wieder geschlossen werden. In Python macht man dies am Einfachsten
+die Datei wieder geschlossen werden. In Python macht man dies am einfachsten
 im Rahmen eines `with`-Kontexts, wie wir ihn schon beim Lesen aus Dateien
 kennengelernt haben.
 
@@ -521,7 +521,7 @@ mehrere Parametersätze durchführen möchte, sollte man im Hinterkopf behalten,
 dass es sich bei dem Namen, der beim Öffnen der Datei angegeben werden muss, 
 einfach um eine Zeichenkette handelt, die entsprechend konstruiert werden 
 kann. So hat man die Möglichkeit, entweder Parameter im Dateinamen unterzubringen
-oder die Dateien durchzunummerieren. Wir wollen letzteres an einem Beispiel
+oder die Dateien durchzunummerieren. Wir wollen Letzteres an einem Beispiel
 demonstrieren.
 ```{code-cell} python
 for n in range(1, 16):
@@ -536,7 +536,7 @@ für die Nummer der Datei ein hinreichend breites Feld vorzusehen und die
 freien Stellen mit Nullen zu füllen.
 
 Ganz unabhängig davon, wie man den Dateinamen wählt, ist es sinnvoll,
-Informationen, die erforderlich sind um die Daten zu erzeugen, zu Beginn der
+Informationen, die erforderlich sind, um die Daten zu erzeugen, zu Beginn der
 Datei abzuspeichern. Dazu gehören nicht nur die verwendeten Parameter, sondern
 auch Information über die verwendete Programmversion. Damit lässt sich im Fall
 eines Fehlers im Programm auch im Nachhinein entscheiden, ob die Daten hiervon

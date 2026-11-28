@@ -7,12 +7,12 @@ Viele Geräte, mit denen wir es im modernen Leben zu tun haben, werden von
 Computern gesteuert, seien es Autos, Fernseher oder Smartphones, um nur ein
 paar Beispiele zu nennen. Um Auto fahren zu können, benötigt man sicherlich
 keine Computerkenntnisse und muss keine Programmiersprache beherrschen.
-Ein Smartphone kann man benutzen ohne selbst die zugehörigen Apps zu
+Ein Smartphone kann man benutzen, ohne selbst die zugehörigen Apps zu
 programmieren, auch wenn dies durchaus eine interessante und produktive
 Tätigkeit sein kann.
 
 Ein weiteres Alltagsgerät, das nicht ohne Computer auskommt, ist die Digitalkamera,
-ganz gleich ob als eigenständiger Fotoapparat oder als Teil eines Smartphones.
+ganz gleich, ob als eigenständiger Fotoapparat oder als Teil eines Smartphones.
 Man kann sich vorstellen, dass man das digitale Bild weiterbearbeiten möchte.
 Für viele Bildbearbeitungsaufgaben sind geeignete Programme verfügbar, aber
 es kann auch Fälle geben, in denen man selbst programmieren muss, zum Beispiel
@@ -52,13 +52,13 @@ unter Umständen Softwarelösungen, meistens kommerzieller Art, zur Verfügung.
 Andererseits ist es häufig sinnvoll oder sogar erforderlich, die Verarbeitung
 der Daten mit einem eigenen Programm vorzunehmen. Damit hat man den Workflow
 unter Kontrolle. Gerade mit der in dieser Vorlesung verwendeten Programmiersprache
-Python steht mit dem Jupyter-Notebook auch ein Werkzeug zur Verfügung, dass für
+Python steht mit dem Jupyter-Notebook auch ein Werkzeug zur Verfügung, das für
 die Dokumentation der Datenanalyse hervorragend geeignet ist.
 
 Ein solches Vorgehen, bei dem man selbst programmiert, schließt keineswegs aus,
 dass man auf Bausteine von anderen zurückgreift. Es ist nicht nötig und meistens
 auch nicht sinnvoll, das Rad neu zu erfinden. Will man beispielsweise seine
-Daten graphisch darstellen, so wird man ein Programm schreiben, um die Daten
+Daten grafisch darstellen, so wird man ein Programm schreiben, um die Daten
 geeignet aufzubereiten und die Abbildung in der gewünschten Form zu erhalten,
 aber man wird deswegen nicht gleich ein eigenes Programmpaket zur Erzeugung
 von Abbildungen schreiben. Wir werden im Lauf der Vorlesung ein paar ausgewählte
@@ -95,10 +95,10 @@ der Computer auch nicht, wenn er uns lästige Arbeit abnehmen muss, indem er zum
 Beispiel zuverlässig immer wieder die gleichen Programmanweisungen abarbeitet.
 
 Programmierarbeit wird in neuerer Zeit auch durch auf künstlicher Intelligenz (KI)
-basierender Werkzeuge unterstützt. Dabei werden große Sprachmodelle, sogenannte
+basierenden Werkzeugen unterstützt. Dabei werden große Sprachmodelle, sogenannte
 *large language models*, mit umfangreichem Programmcode, also den Ergebnissen
 menschlicher Intelligenz, trainiert. Allerdings versteht die künstliche
-Intelligenz das Programmieren nicht auf die gleiche Weise wie wir das als Menschen
+Intelligenz das Programmieren nicht auf die gleiche Weise, wie wir das als Menschen
 tun, sondern führt eine statistische Analyse durch. Auch wenn die Ergebnisse
 häufig sehr beeindruckend sein können, muss man sich immer bewusst sein, dass
 künstliche Intelligenz aufgrund ihres statistischen Charakters auch ziemlichen
@@ -135,7 +135,7 @@ erwartet wird. Leider verstehen Computer nur Nullen und Einsen. Auch wenn
 es durchaus möglich ist, auf dieser Ebene ein Programm zu schreiben, ist es doch
 recht mühsam. Stattdessen gibt es eine Vielzahl von Programmiersprachen
 [^languages], die es für den Menschen mehr oder weniger leicht machen, ein
-Programm zu schreiben. Dieses wird dann entweder mit Hilfe eines so genannten
+Programm zu schreiben. Dieses wird dann entweder mit Hilfe eines sogenannten
 Interpreters oder mit Hilfe eines Compilers in eine maschinenlesbare Form
 übersetzt. 
 
@@ -144,7 +144,7 @@ auf Wikipedia](https://de.wikipedia.org/wiki/Liste_von_Programmiersprachen).
 
 Einige dieser Programmiersprachen, aber bei weitem nicht alle, sind im
 naturwissenschaftlichen Bereich besonders gebräuchlich. Beispielhaft seien
-Fortran, C, C++, Python und Julia genannt. Diesen Sprachen haben grundlegende
+Fortran, C, C++, Python und Julia genannt. Diese Sprachen haben grundlegende
 Sprachelemente gemeinsam, die zwar in den verschiedenen Sprachen unterschiedlich
 dargestellt werden, aber die gleiche Funktionalität besitzen. Wir werden dies
 später an einzelnen Beispielen noch sehen.
@@ -176,19 +176,19 @@ Gründe für diese Wahl der Programmiersprache sind unter anderem:
   und dem maschinellen Lernen bzw. der künstlichen Intelligenz.
 
 Bei den beiden physikalischen Beobachtungen, die in den letzten Jahren die
-Aufmerksamkeit einer breiten Öffentlichkeit erregten, nämlich die Beobachtung
-von Gravitationswellen [^prd93] und die Aufnahme des Abbilds eines schwarzen
+Aufmerksamkeit einer breiten Öffentlichkeit erregten, nämlich der Beobachtung
+von Gravitationswellen [^prd93] und der Aufnahme des Abbilds eines schwarzen
 Loches ({numref}`fig:eso1907a`) [^ApJL875L1], spielte Python bei der Datenanalyse
 eine wichtige Rolle. Die Verarbeitung der Bilddaten des schwarzen Loches
 erfolgte unter Verwendung wissenschaftlicher Programmpakete von Python wie
 [NumPy](https://numpy.org/), [SciPy](https://www.scipy.org),
-[Pandas](https://pandas.pydata.org), [Jupyter](https://jupyter.org), und
+[pandas](https://pandas.pydata.org), [Jupyter](https://jupyter.org) und
 [Matplotlib](https://matplotlib.org) [^ApJL875L3].
 
 [^prd93]: B. P. Abbott *et al.*, [Phys. Rev. D **93**, 122003
 (2016)](https://doi.org/10.1103/PhysRevD.93.122003). Das Analysepaket PyCBC
 basiert auf Python und auch das Analysepaket GstLAL enthält einige
-Pythonskripte.
+Python-Skripte.
 [^ApJL875L1]: The Event Horizon Telescope Collaboration, [Astrophys. J. Lett.
 **875**, L1 (2019)](https://doi.org/10.3847/2041-8213/ab0ec7).
 [^ApJL875L3]: The Event Horizon Telescope Collaboration, [Astrophys. J. Lett.
@@ -212,35 +212,35 @@ Forschungseinrichtungen sowie der Finanz- und Filmindustrie verwendet wird [^psf
 
 - Peter Norvig, Google    
  
-  «Python has been an important part of Google since the beginning, and remains
+  »Python has been an important part of Google since the beginning, and remains
   so as the system grows and evolves. Today dozens of Google engineers use
-  Python, and we're looking for more people with skills in this language.»
+  Python, and we're looking for more people with skills in this language.«
 
 - Cuong Do, YouTube.com    
  
-  «Python is fast enough for our site and allows us to produce maintainable
-  features in record times, with a minimum of developers.»
+  »Python is fast enough for our site and allows us to produce maintainable
+  features in record times, with a minimum of developers.«
 
 - Benedikt Hegner, CERN    
  
-  «Most developers in the CMS experiment are physics students looking
+  »Most developers in the CMS experiment are physics students looking
   for new physics in the data. Usually they don’t have any formal IT training.
   Python allows them to be productive from the very start and to dedicate
-  most of their time on the research they want to carry out.»
+  most of their time on the research they want to carry out.«
 
 - Holger Joukl, Manuela Kälberer, Rainer Kluger,
   Landesbank Baden-Württemberg IT Financial Markets
 
-  «There are lots of other programming languages with outstanding features.
+  »There are lots of other programming languages with outstanding features.
   We don’t know of any other programming language with features
-  and a syntax as elegant and concise as Python, though.»
+  and a syntax as elegant and concise as Python, though.«
 
 - Tommy Burnette, Lucasfilm    
  
-  «Python plays a key role in our production pipeline. Without it a project
+  »Python plays a key role in our production pipeline. Without it a project
   the size of The Avengers would have been very difficult to pull off.
   From crowd rendering to batch processing to compositing, Python
-  binds all things together.»
+  binds all things together.«
 
 ## Einige Zutaten
 
@@ -259,9 +259,10 @@ und auf der Computerhardware ausführen lässt.
 
 Grundsätzlich kann man die aktuellste Version des Python-Interpreters von der
 [offiziellen Python-Webseite](http://www.python.org/)
-herunterladen. Zum Zeitpunkt der Erstellung dieses Manuskripts war die Version
-3.12.0 aktuell. Wie weiter unten noch kurz diskutiert wird, ist im Rahmen dieser
-Vorlesung jede Version ab Python 3.8 brauchbar.
+herunterladen. Zum Zeitpunkt der letzten Überarbeitung dieses Manuskripts war
+die Version 3.15 aktuell. Wie weiter unten noch kurz diskutiert wird, kann im
+Rahmen dieser Vorlesung aber jede noch mit Aktualisierungen unterstützte
+Python-Version verwendet werden.
 
 Neben dem eigentlichen Python-Interpreter werden wir für wissenschaftliche
 Anwendungen häufig noch weitere Software benötigen, wie zum Beispiel die frei
@@ -277,14 +278,14 @@ Programmbibliotheken zusätzlich installiert werden.
 Die aktuelle Standard-Distribution für Python im wissenschaftlichen Bereich ist
 die [Anaconda-Distribution](https://www.anaconda.com/products/individual), die
 für die gängigen Betriebssysteme Windows, MacOS und Linux frei verfügbar ist.
-Damit erhält man auf sehr einfach Weise eine sehr umfangreiche Sammlung an
+Damit erhält man auf sehr einfache Weise eine sehr umfangreiche Sammlung an
 Programmpaketen, muss aber 3-4 GB freien Plattenplatz investieren. Alternativ
 kann man sich [miniconda](https://docs.conda.io/en/latest/miniconda.html)
 installieren, muss dann aber alle benötigten Programmpakete mit Hilfe von
 [conda](https://docs.conda.io/projects/conda/en/latest/user-guide/index.html)
 separat installieren.
 
-Kommen wir nun zu dem oben als erstes genannten Punkt: Wie sage ich es meinem
+Kommen wir nun zu dem oben als Erstes genannten Punkt: Wie sage ich es meinem
 Computer? Offenbar muss man das Python-Programm in irgendeiner Form dem
 Computer mitteilen. Hierfür gibt es eine Reihe von Möglichkeiten, die je nach
 Anwendungszweck geeignet sind und im Folgenden kurz beschrieben werden sollen.
@@ -323,13 +324,13 @@ name: fig:ipythonshell
 Eine komfortablere Python-Shell bietet IPython, unter anderem mit *Syntax Highlighting*.
 ```
 
-Interessant ist die Verwendung von so genannten Jupyter-Notebooks, die es
+Interessant ist die Verwendung von sogenannten Jupyter-Notebooks, die es
 erlauben, interaktiv mit Python unter Verwendung von Jupyterlab in einem
 Browser zu arbeiten. Wie die {numref}`fig:jupyterlab` zeigt, gibt es hier neben
 Codezellen auch Textzellen, die sogar Formeln enthalten können, und von
 ausgeführtem Code erzeugte Resultate werden ebenfalls in das Notebook
 integriert. Dabei kann es sich, wie in {numref}`fig:jupyterlab`
-dargestellt, beispielsweise auch um graphische Darstellungen handeln. Das
+dargestellt, beispielsweise auch um grafische Darstellungen handeln. Das
 Jupyter-Notebook eignet sich unter anderem hervorragend dafür, die Schritte
 einer Datenanalyse zu dokumentieren, um sie auch später nachvollziehen zu
 können.
@@ -339,31 +340,31 @@ können.
 width: 15cm
 name: fig:jupyterlab
 ---
-Beispiel eines Jupyter-Notebooks in Jupyterlab. Das graphische Ergebnis
+Beispiel eines Jupyter-Notebooks in Jupyterlab. Das grafische Ergebnis
 einer der beiden Codezellen wird innerhalb des Notebooks dargestellt.
 In Textzellen lassen sich auch Formeln einbetten.
 ```
 
-Da Notebookzellen mehrzeiligen Code enthalten können, sind IPython-Notebooks
+Da Notebookzellen mehrzeiligen Code enthalten können, sind Jupyter-Notebooks
 prinzipiell auch dafür geeignet, etwas umfangreicheren Code damit zu
 entwickeln. Für größere Programmierprojekte bieten sich allerdings bessere
 Werkzeuge an. Eine Möglichkeit ist die Verwendung von Editoren wie
 [{program}`EMACS`](http://www.gnu.org/software/emacs/)
 oder [{program}`Vim`](http://www.vim.org/), die zur Erstellung jeglicher Art von
-Textdateien und damit auch zum Erstellen von Pythonprogrammen verwendbar sind.
+Textdateien und damit auch zum Erstellen von Python-Programmen verwendbar sind.
 Diese Editoren sind sehr mächtig und erfordern daher etwas Einarbeitung, die
 sich aber auf längere Sicht durchaus lohnen kann. Wer die Mühe der Einarbeitung
 scheut, kann für die Programmentwicklung auch zu einer der verschiedenen
-verfügbaren graphischen Entwicklungsumgebungen greifen.
+verfügbaren grafischen Entwicklungsumgebungen greifen.
 
 Python stellt eine relativ einfache Entwicklungsumgebung namens
 [IDLE](https://docs.python.org/3/library/idle.html) zur Verfügung. Daneben gibt
 es eine Reihe von freien wie auch von kostenpflichtigen Entwicklungsumgebungen.
-In der Anaconda-Distribution wird die graphische Entwicklungsumgebung
+In der Anaconda-Distribution wird die grafische Entwicklungsumgebung
 [Spyder](https://www.spyder-ide.org/) [^spyder] mitgeliefert, die in {numref}`fig:spyder`
 gezeigt ist.
 
-[^spyder]: Spyder steht für «Scientific PYthon Development EnviRonment»
+[^spyder]: Spyder steht für »Scientific PYthon Development EnviRonment«
 
 Das Spyder-Fenster besteht aus verschiedenen Teilfenstern. In dem in
 {numref}`fig:spyder` gezeigten Beispiel befindet sich links ein Editorfenster,
@@ -394,13 +395,13 @@ Python-Entwicklungsumgebung Spyder
 
   Dies ist die offizielle Python-Webseite. Dort gibt es z.B. die Software zum Herunterladen, 
   eine umfangreiche [Dokumentation der Programmiersprache](https://docs.python.org/3/), insbesondere ihrer
-  [Standardbibliothek](https://docs.python.org/3/library/index.html) sowie
+  [Standardbibliothek](https://docs.python.org/3/library/index.html), sowie
   Verweise auf [einführende Literatur](https://wiki.python.org/moin/PythonBooks) und einiges mehr.
 
 - Michael Weigend, *Python GE-PACKT* (MITP-Verlag, 2020) 
 
    Dieses Buch eignet sich als kompaktes Nachschlagewerk. Die 8. Auflage berücksichtigt
-   die Python-Version 3.8.
+   die Python-Version 3.8, ist aber auch für aktuellere Python-Versionen nützlich.
 
 - Hans Petter Langtangen, *A Primer on Scientific Programming with Python* (Springer, 2012)
 
@@ -408,7 +409,9 @@ Python-Entwicklungsumgebung Spyder
 
 Python befindet sich in aktiver Entwicklung, wobei jährlich eine neue Unterversion
 veröffentlicht wird. Jede Version wird über fünf Jahre bei Bedarf mit Fehlerkorrekturen
-versorgt. Aktuell ist Python 3.8 die älteste Version, die noch unterstützt wird. Von
-ganz wenigen Ausnahmen abgesehen, auf die dann besonders hingewiesen wird, ist der
-Code zu dieser Vorlesung unter Python 3.8 lauffähig, aber es spricht natürlich auch
-nichts dagegen, eine neuere Version wie zum Beispiel Python 3.11 oder 3.12 zu verwenden.
+versorgt. Aktuell ist Python 3.11 die älteste Version, die noch unterstützt wird.
+Es wird empfohlen, die aktuellste Python-Version zu verwenden, auch wenn die Codebeispiele
+in diesem Manuskript auch mit älteren Python-Versionen lauffähig sein sollten.
+
+## Danke
+an Fabian Pauly für Korrekturhinweise.
